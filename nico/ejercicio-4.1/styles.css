@@ -1,0 +1,171 @@
+/* =========================================================
+   EJERCICIO 4.1
+   ESTILO INICIAL
+   Voy creando la identidad visual de la página
+   ========================================================= */
+
+/* Selector de elemento: afecta a toda la página */
+body {
+    /* Quito el margen que pone el navegador por defecto */
+    margin: 0;
+
+    /* Color general del texto */
+    color: #e9eef8;
+
+    /* Fondo oscuro para dar aspecto espacial */
+    background-color: #07111f;
+
+    /* Fuente normal para los textos */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Separación entre líneas para que se lea mejor */
+    line-height: 1.6;
+}
+
+/* Agrupación de selectores:
+   los tres títulos tendrán el mismo estilo */
+h1,
+h2,
+h3 {
+    color: #ffffff;
+
+    /* Uso otra familia para diferenciar los títulos */
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Selector por ID */
+#portada {
+    /* Le doy una altura mínima a la portada */
+    min-height: 420px;
+}
+
+/* Fondo principal de la cabecera */
+.hero {
+    padding: 90px 24px;
+
+    background-color: #0b1b33;
+
+    /* Fondo con un degradado oscuro encima de la imagen */
+    background-image:
+        linear-gradient(#06101dcc, #06101dcc),
+        url("../img/estrellas.webp");
+
+    /* Evito que la imagen se repita */
+    background-repeat: no-repeat;
+
+    /* Centro la imagen */
+    background-position: center;
+
+    /* Hago que ocupe todo el espacio disponible */
+    background-size: cover;
+}
+
+/* Limito el ancho del contenido para que no ocupe toda la pantalla */
+.hero-content {
+    width: 90%;
+    max-width: 1000px;
+
+    /* Auto centra el bloque */
+    margin: 0 auto;
+}
+
+/* Título principal */
+.hero h1 {
+    margin: 0 0 10px;
+    font-size: 3.3rem;
+}
+
+/* Texto pequeño de arriba */
+.eyebrow {
+    color: #68c7ff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.16rem;
+}
+
+/* Color del pequeño icono */
+.icono {
+    color: #ffb84d;
+}
+
+/* Texto debajo del título */
+.subtitulo {
+    max-width: 680px;
+    font-size: 1.2rem;
+}
+
+/* Estilo general de las secciones */
+.seccion {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #0d1a2b;
+}
+
+/* Texto que quiero destacar */
+.destacado {
+    padding: 12px 16px;
+    color: #ffffff;
+    background-color: #122b46;
+}
+
+/* Centro los bloques principales */
+.juego-info,
+.personaje {
+    text-align: center;
+}
+
+/* Cada bloque se coloca uno al lado de otro */
+.bloque {
+    display: inline-block;
+
+    width: 30%;
+    min-width: 220px;
+
+    margin: 1%;
+    padding: 18px;
+
+    vertical-align: top;
+    text-align: left;
+
+    background-color: #12233a;
+}
+
+/* Imagen y texto del personaje se muestran en línea */
+.personaje-imagen,
+.personaje-texto {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Tamaño del bloque de la imagen */
+.personaje-imagen {
+    width: 32%;
+    min-width: 220px;
+}
+
+/* Imagen adaptada a su contenedor */
+.personaje-imagen img {
+    width: 100%;
+    max-width: 320px;
+}
+
+/* Parte del texto del personaje */
+.personaje-texto {
+    width: 62%;
+    min-width: 280px;
+    padding: 20px;
+    text-align: left;
+}
+
+/* El rol va en cursiva para diferenciarlo */
+.rol {
+    color: #ffb84d;
+    font-style: italic;
+}
+
+/* Color general de los enlaces */
+a {
+    color: #68c7ff;
+}
