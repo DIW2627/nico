@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula Frontier</title>
+
+    <!-- Enlazamos el archivo CSS donde vamos haciendo todos los estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Portada principal de la web -->
+    <header id="portada" class="hero">
+        <div class="hero-content">
+
+            <!-- Texto pequeño que sirve como etiqueta -->
+            <p class="eyebrow">
+                <span class="icono" aria-hidden="true">✦</span>
+                ORBITAL GAMES
+            </p>
+
+            <!-- Título principal -->
+            <h1>Nebula Frontier</h1>
+
+            <!-- Texto de presentación -->
+            <p class="subtitulo">
+                Explora mundos desconocidos, descubre civilizaciones olvidadas
+                y decide el destino de la frontera.
+            </p>
+        </div>
+    </header>
+
+    <!-- Aquí empieza el contenido principal -->
+    <main>
+
+        <!-- Navegación del ejercicio 4.4. -->
+        <nav class="navegacion">
+            <ul>
+                <li><a href="#portada">Inicio</a></li>
+                <li><a href="#juego">El juego</a></li>
+                <li><a href="#personaje">Personaje</a></li>
+                <li><a href="#coleccion">Descubrimientos</a></li>
+                <li><a href="#inventario">Inventario</a></li>
+                <li><a href="#noticias">Inventario</a></li>
+                <li><a href="#noticias">Escena</a></li>
+            </ul>
+        </nav>
+        <!-- Sección de presentación -->
+        <section id="presentacion" class="seccion">
+            <h2>Bienvenido a la frontera</h2>
+
+            <p>
+                Nebula Frontier es una aventura de exploración espacial
+                en la que cada decisión puede cambiar el rumbo de la historia.
+            </p>
+
+            <!-- Este párrafo lo destacamos con CSS -->
+            <p class="destacado">
+                La galaxia no tiene un único camino.
+            </p>
+
+            <p>
+                Viaja entre planetas, comercia con distintas colonias,
+                descubre nuevas tecnologías y enfréntate a otros exploradores.
+            </p>
+        </section>
+
+        <!-- Sección del juego -->
+        <section id="juego" class="seccion">
+            <h2>El juego</h2>
+
+            <div class="juego-info">
+
+                <!-- Bloque 1 -->
+                <article class="bloque">
+                    <h3>Exploración</h3>
+                    <p>
+                        Descubre sistemas solares y localiza lugares
+                        que todavía no aparecen en los mapas.
+                    </p>
+                </article>
+
+                <!-- Bloque 2 -->
+                <article class="bloque">
+                    <h3>Combate</h3>
+                    <p>
+                        Prepara tu nave, analiza al enemigo
+                        y elige cómo afrontar cada enfrentamiento.
+                    </p>
+                </article>
+
+                <!-- Bloque 3 -->
+                <article class="bloque">
+                    <h3>Decisiones</h3>
+                    <p>
+                        Tus elecciones modifican las relaciones
+                        entre las diferentes facciones.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección del personaje principal -->
+        <section id="personaje" class="seccion">
+            <article class="personaje">
+
+                <!-- Imagen del personaje -->
+                <div class="personaje-imagen">
+                    <img src="../img/capitan.jpg" alt="Capitana Lyra Voss">
+                </div>
+
+                <!-- Información del personaje -->
+                <div class="personaje-texto">
+                    <p class="eyebrow">PERSONAJE PRINCIPAL</p>
+
+                    <h2>Capitana Lyra Voss</h2>
+
+                    <p class="rol">
+                        Exploradora independiente
+                    </p>
+
+                    <p>
+                        Lyra comenzó su carrera
+                        cartografiando regiones desconocidas
+                        de la galaxia. Ahora comanda una pequeña
+                        nave y acepta misiones de todo tipo.
+                    </p>
+
+                    <!-- Lista que pide el ejercicio 4.3 -->
+                    <ul class="caracteristicas">
+                        <li>Experta en navegación</li>
+                        <li>Alta capacidad de supervivencia</li>
+                        <li>Especialista en exploración</li>
+                        <li>Acceso a rutas desconocidas</li>
+                    </ul>
+
+                    <!-- Enlace que vamos a convertir en botón con CSS -->
+                    <a href="https://example.com">
+                        Más información
+                    </a>
+                </div>
+
+            </article>
+        </section>
+
+        <!-- Ejercicio 4.2: sección de descubrimientos -->
+        <section id="coleccion" class="seccion">
+            <h2>Descubrimientos</h2>
+
+            <div class="coleccion">
+
+                <!-- Tarjeta 1 -->
+                <article id="tarjeta1" class="tarjeta">
+                    <img src="../img/planeta.jpg" alt="Planeta Eos">
+
+                    <h3>Planeta Eos</h3>
+
+                    <p>
+                        Un mundo cubierto por océanos
+                        y grandes tormentas eléctricas.
+                    </p>
+
+                    <p class="dato">
+                        Nivel de peligro: medio
+                    </p>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article id="tarjeta2" class="tarjeta">
+                    <img src="../img/estacion.webp" alt="Estación Helix">
+
+                    <h3>Estación Helix</h3>
+
+                    <p>
+                        Un importante punto de comercio
+                        situado en los límites de la galaxia.
+                    </p>
+
+                    <p class="dato">
+                        Nivel de peligro: bajo
+                    </p>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article id="tarjeta3" class="tarjeta">
+                    <img src="../img/nave.png" alt="Nave Horizon">
+
+                    <h3>Nave Horizon</h3>
+
+                    <p>
+                        Una nave experimental equipada
+                        para viajes de larga distancia.
+                    </p>
+
+                    <p class="dato">
+                        Nivel de peligro: alto
+                    </p>
+                </article>
+
+            </div>
+        </section>
+        <section id="inventario" class="seccion">
+            <h2>
+                Inventario de la expedición
+            </h2>
+            <ul                                             
+            </ul>
+            <table class="inventario">
+                <thead>
+                    <tr>
+                        <th>Objeto</th>
+                        <th>Categoría</th>
+                        <th>Cantidad</th>
+                        <th>Rareza</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Generador de escudos</td>
+                        <td>Tecnología</td>
+                        <td>2</td>
+                        <td>Rara</td>
+                    </tr>
+                    <tr>
+                        <td>Cristal de plasma</td>
+                        <td>Recursos</td>
+                        <td>14</td>
+                        <td>Común</td>
+                    </tr>
+                    <tr>
+                        <td>Motor gravitacional</td>
+                        <td>Vehículos</td>
+                        <td>1</td>
+                        <td>Épica</td>
+                    </tr>
+                    <tr>
+                        <td>Rifle de pulsos</td>
+                        <td>Armas</td>
+                        <td>3</td>
+                        <td>Rara</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="mensaje-extra">
+                Datos actualizados después de la última misión.
+            </p>
+        </section>
+    </main>
+
+</body>
+
+</html>
