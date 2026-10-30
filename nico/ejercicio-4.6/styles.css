@@ -1,0 +1,582 @@
+/* =========================================================
+   EJERCICIO 4.1
+   ESTILO INICIAL
+   Voy creando la identidad visual de la página
+   ========================================================= */
+
+/* Selector de elemento: afecta a toda la página */
+body {
+    /* Quito el margen que pone el navegador por defecto */
+    margin: 0;
+
+    /* Color general del texto */
+    color: #e9eef8;
+
+    /* Fondo oscuro para dar aspecto espacial */
+    background-color: #07111f;
+
+    /* Fuente normal para los textos */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Separación entre líneas para que se lea mejor */
+    line-height: 1.6;
+}
+
+/* Agrupación de selectores:
+   los tres títulos tendrán el mismo estilo */
+h1,
+h2,
+h3 {
+    color: #ffffff;
+
+    /* Uso otra familia para diferenciar los títulos */
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Selector por ID */
+#portada {
+    /* Le doy una altura mínima a la portada */
+    min-height: 420px;
+}
+
+/* Fondo principal de la cabecera */
+.hero {
+    padding: 90px 24px;
+
+    background-color: #0b1b33;
+
+    /* Fondo con un degradado oscuro encima de la imagen */
+    background-image:
+        linear-gradient(#06101dcc, #06101dcc),
+        url("../img/estrellas.webp");
+
+    /* Evito que la imagen se repita */
+    background-repeat: no-repeat;
+
+    /* Centro la imagen */
+    background-position: center;
+
+    /* Hago que ocupe todo el espacio disponible */
+    background-size: cover;
+}
+
+/* Limito el ancho del contenido para que no ocupe toda la pantalla */
+.hero-content {
+    width: 90%;
+    max-width: 1000px;
+
+    /* Auto centra el bloque */
+    margin: 0 auto;
+}
+
+/* Título principal */
+.hero h1 {
+    margin: 0 0 10px;
+    font-size: 3.3rem;
+}
+
+/* Texto pequeño de arriba */
+.eyebrow {
+    color: #68c7ff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.16rem;
+}
+
+/* Color del pequeño icono */
+.icono {
+    color: #ffb84d;
+}
+
+/* Texto debajo del título */
+.subtitulo {
+    max-width: 680px;
+    font-size: 1.2rem;
+}
+
+/* Estilo general de las secciones */
+.seccion {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #0d1a2b;
+}
+
+/* Texto que quiero destacar */
+.destacado {
+    padding: 12px 16px;
+    color: #ffffff;
+    background-color: #122b46;
+}
+
+/* Centro los bloques principales */
+.juego-info,
+.personaje {
+    text-align: center;
+}
+
+/* Cada bloque se coloca uno al lado de otro */
+.bloque {
+    display: inline-block;
+
+    width: 30%;
+    min-width: 220px;
+
+    margin: 1%;
+    padding: 18px;
+
+    vertical-align: top;
+    text-align: left;
+
+    background-color: #12233a;
+}
+
+/* Imagen y texto del personaje se muestran en línea */
+.personaje-imagen,
+.personaje-texto {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Tamaño del bloque de la imagen */
+.personaje-imagen {
+    width: 32%;
+    min-width: 220px;
+}
+
+/* Imagen adaptada a su contenedor */
+.personaje-imagen img {
+    width: 100%;
+    max-width: 320px;
+}
+
+/* Parte del texto del personaje */
+.personaje-texto {
+    width: 62%;
+    min-width: 280px;
+    padding: 20px;
+    text-align: left;
+}
+
+/* El rol va en cursiva para diferenciarlo */
+.rol {
+    color: #ffb84d;
+    font-style: italic;
+}
+
+/* Color general de los enlaces */
+a {
+    color: #68c7ff;
+}
+
+
+/* =========================================================
+   EJERCICIO 4.2
+   BORDER - OUTLINE - BOX MODEL
+   ========================================================= */
+
+/* Le pongo borde a las secciones */
+.seccion {
+    border: 1px solid #1e3a5f;
+
+    /* Redondeo las esquinas */
+    border-radius: 14px;
+}
+
+/* Borde solo a la izquierda para destacar este párrafo */
+.destacado {
+    border-left: 4px solid #68c7ff;
+}
+
+/* Redondeo la imagen del personaje */
+.personaje-imagen img {
+    border-radius: 12px;
+}
+
+/* Centro las tarjetas */
+.coleccion {
+    text-align: center;
+}
+
+/* Tarjeta de descubrimientos */
+.tarjeta {
+    display: inline-block;
+
+    /* El width es el ancho principal */
+    width: 30%;
+
+    /* Con min-width evito que sea demasiado pequeña */
+    min-width: 230px;
+
+    /* Con max-width evito que sea demasiado grande */
+    max-width: 320px;
+
+    /* Altura mínima para que las tarjetas se parezcan */
+    min-height: 420px;
+
+    /* Margin separa las tarjetas por fuera */
+    margin: 1%;
+
+    /* Padding da espacio por dentro */
+    padding: 18px;
+
+    vertical-align: top;
+    text-align: left;
+
+    background-color: #12233a;
+
+    /* Border forma parte del Box Model */
+    border: 2px solid #28476d;
+
+    border-radius: 14px;
+}
+
+/* Imagen de cada tarjeta */
+.tarjeta img {
+    display: block;
+
+    width: 100%;
+    height: 180px;
+
+    /* Recorta la imagen sin deformarla */
+    object-fit: cover;
+
+    border-radius: 9px;
+}
+
+/* Dato del nivel de peligro */
+.tarjeta .dato {
+    margin-top: 18px;
+    padding: 8px 10px;
+
+    color: #b9dfff;
+    background-color: #0a1727;
+
+    border-radius: 6px;
+}
+
+/* Esta tarjeta queda destacada como pide el ejercicio */
+#tarjeta2 {
+    /* Outline no ocupa espacio dentro del Box Model */
+    outline: 3px solid #ffb84d;
+
+    /* Separo el outline un poco del borde */
+    outline-offset: 5px;
+}
+
+
+/* =========================================================
+   EJERCICIO 4.3
+   TEXT - LINKS
+   ========================================================= */
+
+/* Título del personaje */
+.personaje-texto h2 {
+    margin-bottom: 4px;
+
+    /* Cambio el tamaño para dar jerarquía visual */
+    font-size: 2rem;
+
+    /* Separo un poco las letras */
+    letter-spacing: 0.03rem;
+}
+
+/* Alineo los párrafos a la izquierda */
+.personaje-texto p {
+    text-align: left;
+}
+
+/* Lista de características */
+.caracteristicas {
+    margin: 20px 0;
+    padding-left: 24px;
+}
+
+/* Separo cada elemento de la lista */
+.caracteristicas li {
+    margin-bottom: 8px;
+}
+
+/* Cambio el color del marcador de la lista */
+.caracteristicas li::marker {
+    color: #68c7ff;
+}
+
+/* Convierto el enlace en un botón */
+.personaje-texto a {
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    color: #07111f;
+    background-color: #68c7ff;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    /* Quito el subrayado normal */
+    text-decoration: none;
+}
+
+/* Cuando paso el ratón encima cambia */
+.personaje-texto a:hover {
+    color: #07111f;
+    background-color: #ffb84d;
+
+    /* Aquí vuelvo a poner decoración */
+    text-decoration: underline;
+}
+
+/* =========================================================
+   EJERCICIO 4.3
+   TEXT - LINKS
+   ========================================================= */
+
+.navegacion {
+    width: 100%;
+    /*ocupamos todo el ancho*/
+    padding: auto;
+    text-align: center;
+    /*centra el contenido*/
+    background-color: #091729;
+    border-bottom: 1px solid #28476d;
+    /*añade una linea inferior a cada palabra*/
+    list-style-type: none;
+    /*Quitamos los puntos o viñetas de <ul>*/
+    margin: 0;
+    position: sticky; /*hacemos que el menú se queda arriba al hacer scroll*/
+    top: 0; /*Que se queda pegado a 0px en parte superior*/
+    z-index: 100;
+}
+
+/* Vamos a poner los elementos del menú en línea*/
+.navegacion li {
+    display: inline-block;
+    margin: 4px 7px;
+}
+
+/*Editamos enlaces del menú*/
+.navegacion a {
+    display: inline-block;
+    padding: 7px 10px;
+    color: #e9eef8;
+    text-decoration: none;
+    border-radius: 6px
+}
+
+/*Cambio al pasar el cursor*/
+.navegacion a:hover {
+    color: #ffffff;
+    background-color: #68c7ff;
+    border-radius: 6px;
+}
+
+
+/* =========================================================
+   EJERCICIO 4.4
+   CATEGORIAS DEL INVENTARIO
+   ========================================================= */
+
+.categorias {
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+/*Trabajamos display y border*/
+
+
+categorias li {
+    display: inline-block;
+    margin: 5px;
+    padding: 7px 14px;
+    background-color: #12233a;
+    border: 1px solid #28476d;
+    border-radius: 20px;
+}
+
+/*Vamos a dar estilo a la tabla*/
+
+/* =========================================================
+   EJERCICIO 4.4
+   TABLA DEL INVENTARIO
+   ========================================================= */
+
+table.inventario {
+    width: 100%;
+    max-width: 900px;
+    /*tamaño limite de la tabla*/
+    margin: 0 auto;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/*Agrupamos selectores*/
+.inventarios th,
+.inventarios td:nth-child(3) {
+    /*centramos la cantidad*/
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #36557e;
+}
+
+.inventario th {
+    color: #07111f;
+    background-color: #68c7ff;
+    text-align: center;
+}
+
+.mensaje-extra {
+    display: none;
+    /*ocultamos el mensaje .html como lo pide el ejercicio*/
+}
+
+/* =========================================================
+   EJERCICIO 4.5
+   MISIÓN
+   ========================================================= */
+
+.escena {
+    position: relative; /*creamos una referencia para colocar elementos 'absolute' dentro "NUEVO"*/
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #12233a;
+    border: 1px solid #28476d;
+    border-radius: 12px;
+}
+
+/*solo estilizamos imagen*/
+.escena-imagen {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.etiqueta {
+    position: absolute;
+    top: 35px; /*Coordenadas*/
+    right: 35px; /*Coordenadas*/
+    padding: 7px 14px;
+    color: #07111f;
+    background-color: #ffb84d; /*"NUEVO" debe estar superpuesto a la imagen*/
+    border-radius: 6px; 
+    font-weight: bold;
+    z-index: 10; /*controlamos que elementos aparece por encima de otro*/
+}
+
+/*vamos con la info de la misión*/
+
+.escena-info {
+    position: relative;
+    z-index: 2;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #0d1a2b;
+    border-radius: 8px;
+}
+
+/*overflow*/
+
+.escena detalles {
+    max-width: 420px;
+    height: 130px;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #091729;
+    border: 1px solid #36557e;
+    border-radius: 8px;
+    overflow: auto; /*añadimos overflow, si los datos no caben en la caja, permite desplazarse dentro de ella*/
+}
+
+/*separación de datos*/
+.escena detalles p {
+
+    margin: 6px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #28476d;
+}
+
+/*botón fijo en pantalla*/
+.volver {
+    position: fixed; 
+    right: 25px;    
+    bottom: 25px;
+    padding: 10px 15px;
+    color: #07111f;
+    background-color: #68c7ff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 200; /*Debe existir una situación en la que z-index sea necesario.*/
+}
+
+.volver:hover {
+    background-color: #ffb84d;
+}
+
+/* =========================================================
+   EJERCICIO 4.6
+   NOTICIAS DE LA FRONTERA
+   ========================================================= */
+
+   /*Se pide que la imagen de la noticia principal flote a la izquierda*/
+
+   /*primer combinador, seleccionamos imagen que esté dentro de noticia-principal*/
+   .noticia-principal img {
+    float: left; /*float* - colocamos imagen a la izq y permite que el texto fluja alrededor*/ 
+    width: 40%;
+    max-width: 300px;
+    margin: 0 20px 15px 0;
+    border-radius: 10px;
+   }
+
+   .noticia-principal::after {
+    content: "";
+    display: block;
+    clear: both; /*evitamos que los elemento osteriores sigan afectados por float*/
+   }
+
+   .noticia-principal{
+        padding: 20px;
+        margin-bottom: 30px;
+        background-color: #12233a;
+        border: 1px solid #28476d;
+        border-radius: 12px;
+        text-align: left;
+   }
+
+   .noticias-secundarias .noticia {
+        display: inline-block; /*ya que no puede utilizar flex...*/
+        width: 30%;
+        min-width: 220px;
+        margin: 1%;
+        padding: 18px;
+        vertical-align: top;
+        text-align: left;
+        background-color: #12233a;
+        border: 1px solid #28476d;
+        border-radius: 10px;
+   }
+
+      /*Combinador de hijo directo
+      selecciona únicamente las .noticia que sean hijas directas 
+      */
+
+    .noticias-secundarias > .noticia {
+        min-height: 150px;
+    }
+
+    /*Combinador adyacente*/
+
+    #noticias h2 + .noticia-principal {
+        margin-top: 20px;
+    }
+    
+    .noticias-secundarias .noticia h3 {
+        color: #ffffff;
+    }
