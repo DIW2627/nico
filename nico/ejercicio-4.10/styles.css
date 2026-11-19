@@ -897,3 +897,24 @@ table.inventario {
 .galeria a:focus img {
     outline: 2px solid #68c7ff;
 }
+
+/* =========================================
+   EJERCICIO 4.11
+   CODIGO ORDENADO - CSS COUNTERS
+   ========================================= */
+
+/* Creamos el contador de las secciones */
+main {
+    counter-reset: numero-seccion;
+}
+
+/* Cada encabezado h2 aumenta el contador */
+main h2 {
+    counter-increment: numero-seccion;
+}
+
+/* Mostramos el numero antes del titulo */
+main h2::before {
+    content: counter(numero-seccion) ". ";
+    color: #68c7ff;
+}
