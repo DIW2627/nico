@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula Frontier</title>
+
+    <!-- Enlazamos el archivo CSS donde vamos haciendo todos los estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Portada principal de la web -->
+    <header id="portada" class="hero">
+        <div class="hero-content">
+
+            <!-- Texto pequeño que sirve como etiqueta -->
+            <p class="eyebrow">
+                <span class="icono" aria-hidden="true">✦</span>
+                ORBITAL GAMES
+            </p>
+
+            <!-- Título principal -->
+            <h1>Nebula Frontier</h1>
+
+            <!-- Texto de presentación -->
+            <p class="subtitulo">
+                Explora mundos desconocidos, descubre civilizaciones olvidadas
+                y decide el destino de la frontera.
+            </p>
+        </div>
+    </header>
+
+    <!-- Navegación del ejercicio 4.4. -->
+        <nav class="navegacion">
+            <ul>
+                <li><a href="#portada">Inicio</a></li>
+                <li><a href="#juego">El juego</a></li>
+
+                <!-- Menú desplegable de Personaje -->
+                <li class="menu-personaje">
+                    <a href="javascript:void(0)">Personaje</a>
+
+                    <ul class="sub-personaje">
+                        <li><a href="#capitana">Capitana</a></li>
+                        <li><a href="#comandante">Comandante</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#coleccion">Descubrimientos</a></li>
+                <li><a href="#inventario">Inventario</a></li>
+                <li><a href="#noticias">Noticias</a></li>
+            </ul>
+        </nav>
+
+    <!-- Aquí empieza el contenido principal -->
+    <main>
+
+        <section id="configuracion" class="seccion">
+
+            <h2>Configuración de la expedición</h2>
+
+            <form class="formulario">
+
+                <!-- Nombre del comandante -->
+                <div class="campo">
+
+                    <label for="nombre">
+                        Nombre del comandante
+                    </label>
+
+                    <input type="text" id="nombre" name="nombre">
+
+                </div>
+
+                <!-- Correo electrónico -->
+                <div class="campo">
+
+                    <label for="email">
+                        Correo electrónico
+                    </label>
+
+                    <input type="email" id="email" name="email">
+
+                </div>
+
+                <!-- Selección de nave -->
+                <div class="campo">
+
+                    <label for="nave">
+                        Nave principal
+                    </label>
+
+                    <select id="nave" name="nave">
+
+                        <option value="">
+                            Selecciona una nave
+                        </option>
+
+                        <option value="horizon">
+                            Horizon
+                        </option>
+
+                        <option value="specter">
+                            Specter
+                        </option>
+
+                        <option value="orion">
+                            Orion
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- Tipo de explorador -->
+                <fieldset>
+
+                    <legend>Tipo de explorador</legend>
+
+                    <label>
+                        <input type="radio" name="tipo" value="explorador">
+                        Explorador
+                    </label>
+
+                    <label>
+                        <input type="radio" name="tipo" value="comerciante">
+                        Comerciante
+                    </label>
+
+                    <label>
+                        <input type="radio" name="tipo" value="militar">
+                        Militar
+                    </label>
+
+                </fieldset>
+
+                <!-- Aceptación de condiciones -->
+                <label class="check">
+
+                    <input type="checkbox" name="acepto">
+
+                    Acepto las condiciones de la misión
+
+                </label>
+
+                <!-- Botón para enviar -->
+                <button type="submit">
+                    Confirmar expedición
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Sección de presentación -->
+        <section id="presentacion" class="seccion">
+            <h2>Bienvenido a la frontera</h2>
+
+            <p>
+                Nebula Frontier es una aventura de exploración espacial
+                en la que cada decisión puede cambiar el rumbo de la historia.
+            </p>
+
+            <!-- Este párrafo lo destacamos con CSS -->
+            <p class="destacado">
+                La galaxia no tiene un único camino.
+            </p>
+
+            <p>
+                Viaja entre planetas, comercia con distintas colonias,
+                descubre nuevas tecnologías y enfréntate a otros exploradores.
+            </p>
+        </section>
+
+        <!-- Sección del juego -->
+        <section id="juego" class="seccion">
+            <h2>El juego</h2>
+
+            <div class="juego-info">
+
+                <!-- Bloque 1 -->
+                <article class="bloque">
+                    <h3>Exploración</h3>
+                    <p>
+                        Descubre sistemas solares y localiza lugares
+                        que todavía no aparecen en los mapas.
+                    </p>
+                </article>
+
+                <!-- Bloque 2 -->
+                <article class="bloque">
+                    <h3>Combate</h3>
+                    <p>
+                        Prepara tu nave, analiza al enemigo
+                        y elige cómo afrontar cada enfrentamiento.
+                    </p>
+                </article>
+
+                <!-- Bloque 3 -->
+                <article class="bloque">
+                    <h3>Decisiones</h3>
+                    <p>
+                        Tus elecciones modifican las relaciones
+                        entre las diferentes facciones.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección del personaje principal -->
+        <section id="personaje" class="seccion">
+            <article id="capitana" class="personaje">
+
+                <!-- Imagen del personaje -->
+                <div class="personaje-imagen">
+                    <img src="../img/capitan.jpg" alt="Capitana Lyra Voss">
+                </div>
+
+                <!-- Información del personaje -->
+                <div class="personaje-texto">
+                    <p class="eyebrow">PERSONAJE PRINCIPAL</p>
+
+                    <h2>Capitana Lyra Voss</h2>
+
+                    <p class="rol">
+                        Exploradora independiente
+                    </p>
+
+                    <p>
+                        Lyra comenzó su carrera
+                        cartografiando regiones desconocidas
+                        de la galaxia. Ahora comanda una pequeña
+                        nave y acepta misiones de todo tipo.
+                    </p>
+
+                    <!-- Lista que pide el ejercicio 4.3 -->
+                    <ul class="caracteristicas">
+                        <li>Experta en navegación</li>
+                        <li>Alta capacidad de supervivencia</li>
+                        <li>Especialista en exploración</li>
+                        <li>Acceso a rutas desconocidas</li>
+                    </ul>
+
+                    <!-- Enlace que vamos a convertir en botón con CSS -->
+                    <a href="https://example.com">
+                        Más información
+                    </a>
+                </div>
+
+            </article>
+        </section>
+
+        <!-- Ejercicio 4.2: sección de descubrimientos -->
+        <section id="coleccion" class="seccion">
+            <h2>Descubrimientos</h2>
+
+            <div class="coleccion">
+
+                <!-- Tarjeta 1 -->
+                <article id="tarjeta1" class="tarjeta">
+                    <img src="../img/planeta.jpg" alt="Planeta Eos">
+
+                    <h3>Planeta Eos</h3>
+
+                    <p>
+                        Un mundo cubierto por océanos
+                        y grandes tormentas eléctricas.
+                    </p>
+
+                    <p class="dato">
+                        Nivel de peligro: medio
+                    </p>
+
+
+                    <!-- Enlace de la primera tarjeta -->
+                    <a href="#">Explorar</a>
+
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article id="tarjeta2" class="tarjeta">
+                    <img src="../img/estacion.webp" alt="Estación Helix">
+
+                    <h3>Estación Helix</h3>
+
+                    <p>
+                        Un importante punto de comercio
+                        situado en los límites de la galaxia.
+                    </p>
+
+                    <p class="dato">
+                        Nivel de peligro: bajo
+                    </p>
+
+                    <!-- Enlace de la segunda tarjeta -->
+                    <a href="#">Visitar</a>
+
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article id="tarjeta3" class="tarjeta">
+                    <img src="../img/nave.png" alt="Nave Horizon">
+
+                    <h3>Nave Horizon</h3>
+
+                    <p>
+                        Una nave experimental equipada
+                        para viajes de larga distancia.
+                    </p>
+
+                    <p class="dato">
+                        Nivel de peligro: alto
+                    </p>
+
+                    <!-- Enlace de la tercera tarjeta -->
+                    <a href="#">Mejorar</a>
+
+                </article>
+
+            </div>
+        </section>
+
+        <section id="inventario" class="seccion">
+            <h2>
+                Inventario de la expedición
+            </h2>
+            <ul </ul>
+                <table class="inventario">
+                    <thead>
+                        <tr>
+                            <th>Objeto</th>
+                            <th>Categoría</th>
+                            <th>Cantidad</th>
+                            <th>Rareza</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Generador de escudos</td>
+                            <td>Tecnología</td>
+                            <td>2</td>
+                            <td>Rara</td>
+                        </tr>
+                        <tr>
+                            <td>Cristal de plasma</td>
+                            <td>Recursos</td>
+                            <td>14</td>
+                            <td>Común</td>
+                        </tr>
+                        <tr>
+                            <td>Motor gravitacional</td>
+                            <td>Vehículos</td>
+                            <td>1</td>
+                            <td>Épica</td>
+                        </tr>
+                        <tr>
+                            <td>Rifle de pulsos</td>
+                            <td>Armas</td>
+                            <td>3</td>
+                            <td>Rara</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="mensaje-extra">
+                    Datos actualizados después de la última misión.
+                </p>
+        </section>
+        <!-- Ejercicio 4.5. -->
+        <section id="escena" class="seccion">
+            <h2>
+                Una misión en la estación Khepri
+            </h2>
+            <div class="escena">
+                <img src="../img/senial.jpg" alt="Señal de origen desconocido" class="escena-imagen">
+                <span class="etiqueta">
+                    NUEVO
+                </span>
+                <div class="escena-info">
+                    <h3>
+                        Misión secundaria
+                    </h3>
+                    <p>
+                        La estación ha detectado una señal
+                        desconocida. Tu tripulación debe decidir
+                        si investigar su origen.
+                    </p>
+                </div>
+                <div class="escena-detalles">
+                    <p>Tripulación: 4</p>
+                    <p>Duración estimada: 3 h</p>
+                    <p>Dificultad: alta</p>
+                    <p>Suministros: 250 packs</p>
+                    <p>Armamento: 4 x misil balístico</p>
+                    <p>Tecnología: DR2max</p>
+                    <p>Conocimientos: exploración</p>
+                    <p>Recompensa: 2500 créditos</p>
+                    <p>Reputación: +15</p>
+                </div>
+            </div>
+            <a class="volver" href="#portada">
+                ↑ Volver arriba
+            </a>
+        </section>
+        <!-- Ejercicio 4.6. -->
+        <section id="noticias" class="seccion">
+            <h2>
+                Noticias de la frontera
+            </h2>
+            <article class="noticia-principal">
+                <img src="img/combate.jpg" alt="Nave durante un combate">
+                <h3>
+                    La guerra de los corredores comerciales
+                </h3>
+                <p>
+                    Las principales facciones de la frontera
+                    han comenzado a disputar varias rutas
+                    comerciales estratégicas.
+                </p>
+                <p>
+                    Los exploradores independientes deberán
+                    elegir con cuidado qué territorios atraviesan.
+                </p>
+            </article>
+            <div class="noticias-secundarias">
+                <article class="noticia">
+                    <h3>
+                        Nueva estación orbital
+                    </h3>
+                    <p>
+                        Una nueva estación comenzará
+                        a operar este mes.
+                    </p>
+                </article>
+                <article class="noticia">
+                    <h3>
+                        Planeta descubierto
+                    </h3>
+                    <p>
+                        Un equipo de exploradores ha localizado
+                        un nuevo planeta.
+                    </p>
+                </article>
+                <article class="noticia">
+                    <h3>
+                        Actualización 2.4
+                    </h3>
+                    <p>
+                        El juego recibe nuevas rutas y misiones.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="seccion">
+
+            <h2>Galería de imágenes</h2>
+
+            <div class="galeria">
+
+                <!-- Imagen 1: Nave Horizon -->
+                <figure>
+
+                    <a href="../img/nave.png" target="_blank" rel="noopener noreferrer">
+
+                        <img src="../img/nave.png" alt="Nave Horizon">
+
+                    </a>
+
+                    <figcaption>
+                        Nave Horizon
+                    </figcaption>
+
+                </figure>
+
+                <!-- Imagen 2: Planeta Eos -->
+                <figure>
+
+                    <a href="../img/planeta.jpg" target="_blank" rel="noopener noreferrer">
+
+                        <img src="../img/planeta.jpg" alt="Planeta Eos">
+
+                    </a>
+
+                    <figcaption>
+                        Planeta Eos
+                    </figcaption>
+
+                </figure>
+
+                <!-- Imagen 3: Estación Helix -->
+                <figure>
+
+                    <a href="../img/estacion.webp" target="_blank" rel="noopener noreferrer">
+
+                        <img src="../img/estacion.webp" alt="Estación Helix">
+
+                    </a>
+
+                    <figcaption>
+                        Estación Helix
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
