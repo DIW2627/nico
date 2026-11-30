@@ -1799,8 +1799,12 @@ table.inventario {
         animation: none;
     }
 }
-
-
+/* Ajusto las celdas del inventario */
+.inventario th,
+.inventario td {
+    padding: 0.75rem;
+    border: 1px solid #36557e;
+}
 
 
 
