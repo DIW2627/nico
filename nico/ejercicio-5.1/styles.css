@@ -1,0 +1,301 @@
+/* Colores de la página */
+:root {
+    --color-texto: #203e33;
+    --color-fondo: #f8f6ef;
+    --color-suave: #eee9dd;
+    --color-oscuro: #203e33;
+    --color-acento: #315a49;
+    --color-arena: #e6c48f;
+    --color-tarjeta: #fffef9;
+    --color-borde: #e7dece;
+}
+
+/* Aspecto general */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+h1,
+h2 {
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+}
+
+section,
+footer {
+    scroll-margin-top: 1rem;
+}
+
+/* Cabecera */
+.cabecera {
+    background-color: var(--color-tarjeta);
+
+    --bs-navbar-color: var(--color-texto);
+    --bs-navbar-hover-color: var(--color-acento);
+    --bs-navbar-brand-color: var(--color-texto);
+    --bs-navbar-brand-hover-color: var(--color-acento);
+}
+
+.cabecera .nav-link {
+    border-radius: 0.5rem;
+    padding-inline: 0.75rem;
+}
+
+.cabecera .nav-link:hover,
+.cabecera .nav-link:focus-visible {
+    color: var(--color-oscuro);
+    background-color: var(--color-suave);
+}
+
+/* Presentación */
+.presentacion,
+.destacados,
+.bestsellers {
+    background-color: var(--color-suave);
+}
+
+.sobretitulo {
+    color: var(--color-acento);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.titulo-principal {
+    max-width: 13ch;
+    margin-inline: auto;
+
+    font-size: clamp(2.1rem, 3.5vw, 3rem);
+    line-height: 1.1;
+}
+
+.imagen-presentacion {
+    display: block;
+
+    width: 100%;
+    height: clamp(16rem, 65vw, 24.5rem);
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 12rem 12rem 1rem 1rem;
+    filter: grayscale(100%);
+}
+
+/* Personalizamos los botones de Bootstrap */
+.btn-libro {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--color-acento);
+    --bs-btn-border-color: var(--color-acento);
+
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: var(--color-oscuro);
+    --bs-btn-hover-border-color: var(--color-oscuro);
+
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: var(--color-oscuro);
+    --bs-btn-active-border-color: var(--color-oscuro);
+
+    --bs-btn-focus-shadow-rgb: 49, 90, 73;
+
+    border-radius: 0.75rem;
+}
+
+.btn-borde {
+    --bs-btn-color: var(--color-acento);
+    --bs-btn-border-color: var(--color-acento);
+
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: var(--color-acento);
+    --bs-btn-hover-border-color: var(--color-acento);
+
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: var(--color-oscuro);
+    --bs-btn-active-border-color: var(--color-oscuro);
+
+    --bs-btn-focus-shadow-rgb: 49, 90, 73;
+
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+/* Tarjetas de libros */
+.libro {
+    color: var(--color-texto);
+    background-color: var(--color-tarjeta);
+
+    border: 1px solid var(--color-borde);
+    border-radius: 0.85rem;
+
+    overflow: hidden;
+}
+
+.portada {
+    padding: 1rem 1rem 0;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.portada img {
+    display: block;
+
+    width: auto;
+    max-width: 100%;
+    height: 15rem;
+
+    margin-inline: auto;
+
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+.libro .card-body {
+    padding: 1.25rem;
+}
+
+.libro h3 {
+    font-size: 1.05rem;
+    line-height: 1.4;
+}
+
+#catalogo .libro h3 {
+    font-weight: 700;
+}
+
+.autor {
+    margin-bottom: 0.75rem;
+    font-size: 0.85rem;
+}
+
+.generos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+}
+
+.generos .badge {
+    color: var(--color-texto);
+    background-color: var(--color-suave);
+    font-weight: 400;
+}
+
+/* Dejamos un poco de espacio alrededor de las diapositivas */
+.carousel-item {
+    padding: 0.5rem;
+}
+
+/* Tabla de libros */
+.table {
+    --bs-table-color: var(--color-texto);
+    --bs-table-bg: var(--color-fondo);
+    --bs-table-striped-color: var(--color-texto);
+    --bs-table-striped-bg: #e9e9df;
+    --bs-table-border-color: var(--color-borde);
+
+    min-width: 30rem;
+}
+
+.table thead {
+    --bs-table-color: #ffffff;
+    --bs-table-bg: var(--color-oscuro);
+}
+
+.table th,
+.table td {
+    padding: 0.75rem;
+}
+
+/* Suscripción y contacto */
+.suscripcion,
+.pie {
+    color: #ffffff;
+    background-color: var(--color-oscuro);
+}
+
+.suscripcion a,
+.pie a {
+    color: #ffffff;
+}
+
+.suscripcion a:hover,
+.suscripcion a:focus-visible,
+.pie a:hover,
+.pie a:focus-visible {
+    color: var(--color-arena);
+    text-decoration: underline;
+}
+
+.form-control {
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    background-color: var(--color-fondo);
+}
+
+.form-control:focus {
+    border-color: var(--color-arena);
+    box-shadow: 0 0 0 0.2rem rgb(230 196 143 / 25%);
+}
+
+.btn-suscribir {
+    --bs-btn-color: var(--color-oscuro);
+    --bs-btn-bg: var(--color-arena);
+    --bs-btn-border-color: var(--color-arena);
+
+    --bs-btn-hover-color: var(--color-oscuro);
+    --bs-btn-hover-bg: #d7b17c;
+    --bs-btn-hover-border-color: #d7b17c;
+
+    --bs-btn-active-color: var(--color-oscuro);
+    --bs-btn-active-bg: #cfa46b;
+    --bs-btn-active-border-color: #cfa46b;
+
+    --bs-btn-focus-shadow-rgb: 230, 196, 143;
+
+    border-radius: 0.75rem;
+}
+
+/* Pie */
+.titulo-pie {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+}
+
+.pie li {
+    margin-bottom: 0.3rem;
+}
+
+.copyright {
+    border-top: 1px solid rgb(255 255 255 / 45%);
+}
+
+/* En escritorio el título se alinea con el resto del texto */
+@media (min-width: 992px) {
+    .titulo-principal {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+/* Respetamos la preferencia de reducir el movimiento */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
