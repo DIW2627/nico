@@ -7,46 +7,44 @@
 
     <title>LibreBooks - Tu Librería Online</title>
 
-    <!-- Primero cargamos Bootstrap y después nuestros estilos -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-        crossorigin="anonymous"
-    >
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
 
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../styles.css">
 </head>
 
 <body>
 
-    <!-- El menú se recoge cuando la pantalla es pequeña -->
+    <!-- Menú de navegación -->
     <nav class="navbar navbar-expand-md cabecera shadow-sm"
          aria-label="Navegación principal">
 
         <div class="container-fluid">
 
-            <a class="navbar-brand fw-bold" href="#inicio">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-1" href="#inicio">
+                <svg class="icono marca-icono" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2 5q5-2 9 .5v15q-4-2.5-9-.5Zm20 0q-5-2-9 .5v15q4-2.5 9-.5Z"/>
+                </svg>
                 LibreBooks
             </a>
 
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menuPrincipal"
-                aria-controls="menuPrincipal"
-                aria-expanded="false"
-                aria-label="Abrir o cerrar el menú"
-            >
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir o cerrar el menú">
+
                 <span class="navbar-toggler-icon"></span>
+
             </button>
 
             <div class="collapse navbar-collapse" id="menuPrincipal">
 
-                <h2 class="visually-hidden">Navegación</h2>
-
                 <ul class="navbar-nav ms-auto gap-md-3">
+
                     <li class="nav-item">
                         <a class="nav-link" href="#inicio">Inicio</a>
                     </li>
@@ -56,18 +54,19 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#bestsellers">
-                            Bestsellers
-                        </a>
+                        <a class="nav-link" href="#bestsellers">Bestsellers</a>
                     </li>
 
                     <li class="nav-item">
                         <a class="nav-link" href="#contacto">Contacto</a>
                     </li>
+
                 </ul>
 
             </div>
+
         </div>
+
     </nav>
 
     <main>
@@ -103,11 +102,9 @@
 
                     <div class="col-12 col-lg-6">
 
-                        <img
-                            class="imagen-presentacion shadow-sm"
-                            src="img/biblioteca.jpg"
-                            alt="Estanterías de una biblioteca"
-                        >
+                        <img class="imagen-presentacion shadow-sm"
+                             src="img/biblioteca.jpg"
+                             alt="Una lectora y su reflejo en una biblioteca">
 
                     </div>
 
@@ -117,38 +114,29 @@
 
         </section>
 
-        <!-- Cada diapositiva contiene tres libros -->
-        <section class="destacados pb-4" aria-labelledby="tituloDestacados">
+        <!-- Libros destacados -->
+        <section class="destacados pt-3 pb-3">
 
             <div class="container">
 
-                <h2 id="tituloDestacados" class="text-center mb-4">
-                    Destacados
-                </h2>
+                <h2 class="text-center mb-2">Destacados</h2>
 
-                <div
-                    id="carruselDestacados"
-                    class="carousel slide"
-                    data-bs-interval="false"
-                    role="region"
-                    aria-label="Libros destacados"
-                >
+                <div id="carruselDestacados"
+                     class="carousel slide"
+                     data-bs-interval="false">
 
                     <div class="carousel-inner">
 
+                        <!-- Primer grupo de libros -->
                         <div class="carousel-item active">
 
-                            <div class="row row-cols-1 row-cols-md-3 g-3">
+                            <div class="row row-cols-1 row-cols-md-3 g-2 g-md-4">
 
                                 <article class="col">
-
                                     <div class="card libro h-100">
 
                                         <div class="portada">
-                                            <img
-                                                src="img/quijote.jpg"
-                                                alt="Cubierta de El Quijote"
-                                            >
+                                            <img src="img/quijote.jpg" alt="Cubierta de El Quijote">
                                         </div>
 
                                         <div class="card-body">
@@ -157,18 +145,13 @@
                                         </div>
 
                                     </div>
-
                                 </article>
 
                                 <article class="col">
-
                                     <div class="card libro h-100">
 
                                         <div class="portada">
-                                            <img
-                                                src="img/1984.jpg"
-                                                alt="Cubierta de 1984"
-                                            >
+                                            <img src="img/1984.jpg" alt="Cubierta de 1984">
                                         </div>
 
                                         <div class="card-body">
@@ -177,48 +160,37 @@
                                         </div>
 
                                     </div>
-
                                 </article>
 
                                 <article class="col">
-
                                     <div class="card libro h-100">
 
                                         <div class="portada">
-                                            <img
-                                                src="img/orgullo.jpg"
-                                                alt="Cubierta de Orgullo y Prejuicio"
-                                            >
+                                            <img src="img/orgullo.jpg" alt="Cubierta de Orgullo y Prejuicio">
                                         </div>
 
                                         <div class="card-body">
-                                            <h3 class="h5">
-                                                Orgullo y Prejuicio
-                                            </h3>
+                                            <h3 class="h5">Orgullo y Prejuicio</h3>
                                             <p class="mb-0">Romance clásico</p>
                                         </div>
 
                                     </div>
-
                                 </article>
 
                             </div>
 
                         </div>
 
+                        <!-- Segundo grupo de libros -->
                         <div class="carousel-item">
 
-                            <div class="row row-cols-1 row-cols-md-3 g-3">
+                            <div class="row row-cols-1 row-cols-md-3 g-2 g-md-4">
 
                                 <article class="col">
-
                                     <div class="card libro h-100">
 
                                         <div class="portada">
-                                            <img
-                                                src="img/dune.jpg"
-                                                alt="Cubierta de Dune"
-                                            >
+                                            <img src="img/dune.jpg" alt="Cubierta de Dune">
                                         </div>
 
                                         <div class="card-body">
@@ -227,18 +199,13 @@
                                         </div>
 
                                     </div>
-
                                 </article>
 
                                 <article class="col">
-
                                     <div class="card libro h-100">
 
                                         <div class="portada">
-                                            <img
-                                                src="img/neuromante.jpg"
-                                                alt="Cubierta de Neuromante"
-                                            >
+                                            <img src="img/neuromante.jpg" alt="Cubierta de Neuromante">
                                         </div>
 
                                         <div class="card-body">
@@ -247,18 +214,13 @@
                                         </div>
 
                                     </div>
-
                                 </article>
 
                                 <article class="col">
-
                                     <div class="card libro h-100">
 
                                         <div class="portada">
-                                            <img
-                                                src="img/hobbit.jpg"
-                                                alt="Cubierta de El Hobbit"
-                                            >
+                                            <img src="img/hobbit.jpg" alt="Cubierta de El Hobbit">
                                         </div>
 
                                         <div class="card-body">
@@ -267,7 +229,6 @@
                                         </div>
 
                                     </div>
-
                                 </article>
 
                             </div>
@@ -276,26 +237,21 @@
 
                     </div>
 
-                    <div class="d-flex justify-content-center gap-2 mt-4">
+                    <!-- Controles del carrusel -->
+                    <div class="d-flex justify-content-center gap-2 mt-4 controles">
 
-                        <button
-                            class="btn btn-borde"
-                            type="button"
-                            data-bs-target="#carruselDestacados"
-                            data-bs-slide="prev"
-                            aria-label="Ver el grupo anterior de libros"
-                        >
-                            <span aria-hidden="true">&lsaquo;</span>
+                        <button class="btn btn-borde" type="button"
+                                data-bs-target="#carruselDestacados"
+                                data-bs-slide="prev"
+                                aria-label="Grupo anterior">
+                            &lsaquo;
                         </button>
 
-                        <button
-                            class="btn btn-borde"
-                            type="button"
-                            data-bs-target="#carruselDestacados"
-                            data-bs-slide="next"
-                            aria-label="Ver el siguiente grupo de libros"
-                        >
-                            <span aria-hidden="true">&rsaquo;</span>
+                        <button class="btn btn-borde" type="button"
+                                data-bs-target="#carruselDestacados"
+                                data-bs-slide="next"
+                                aria-label="Grupo siguiente">
+                            &rsaquo;
                         </button>
 
                     </div>
@@ -306,56 +262,50 @@
 
         </section>
 
-        <!-- Las columnas cambian según el ancho de la pantalla -->
-        <section id="catalogo" class="py-4">
+        <!-- Catálogo de libros -->
+        <section id="catalogo" class="py-3">
 
             <div class="container">
 
-                <h2 class="text-center mb-4">Nuestro Catálogo</h2>
+                <h2 class="text-center mb-2">Nuestro Catálogo</h2>
 
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/casa-espiritus.jpg"
-                                    alt="Cubierta de La Casa de los Espíritus"
-                                    loading="lazy"
-                                >
+                                <img src="img/casa-espiritus.jpg"
+                                     alt="Cubierta de La Casa de los Espíritus"
+                                     loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">La Casa de los Espíritus</h3>
                                 <p class="autor">Isabel Allende</p>
 
                                 <p class="generos mb-0">
                                     <span class="badge rounded-pill">Ficción</span>
-                                    <span class="badge rounded-pill">
-                                        Realismo Mágico
-                                    </span>
+                                    <span class="badge rounded-pill">Realismo Mágico</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/nombre-viento.jpg"
-                                    alt="Cubierta de El Nombre del Viento"
-                                    loading="lazy"
-                                >
+                                <img src="img/nombre-viento.jpg"
+                                     alt="Cubierta de El Nombre del Viento"
+                                     loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">El Nombre del Viento</h3>
                                 <p class="autor">Patrick Rothfuss</p>
 
@@ -363,53 +313,45 @@
                                     <span class="badge rounded-pill">Fantasía</span>
                                     <span class="badge rounded-pill">Aventura</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/dune.jpg"
-                                    alt="Cubierta de Dune"
-                                    loading="lazy"
-                                >
+                                <img src="img/dune.jpg" alt="Cubierta de Dune" loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">Dune</h3>
                                 <p class="autor">Frank Herbert</p>
 
                                 <p class="generos mb-0">
-                                    <span class="badge rounded-pill">
-                                        Ciencia Ficción
-                                    </span>
+                                    <span class="badge rounded-pill">Ciencia Ficción</span>
                                     <span class="badge rounded-pill">Épica</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/crimen-castigo.jpg"
-                                    alt="Cubierta de Crimen y Castigo"
-                                    loading="lazy"
-                                >
+                                <img src="img/crimen-castigo.jpg"
+                                     alt="Cubierta de Crimen y Castigo"
+                                     loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">Crimen y Castigo</h3>
                                 <p class="autor">Fiódor Dostoyevski</p>
 
@@ -417,25 +359,21 @@
                                     <span class="badge rounded-pill">Clásico</span>
                                     <span class="badge rounded-pill">Misterio</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/hobbit.jpg"
-                                    alt="Cubierta de El Hobbit"
-                                    loading="lazy"
-                                >
+                                <img src="img/hobbit.jpg" alt="Cubierta de El Hobbit" loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">El Hobbit</h3>
                                 <p class="autor">J.R.R. Tolkien</p>
 
@@ -443,53 +381,47 @@
                                     <span class="badge rounded-pill">Fantasía</span>
                                     <span class="badge rounded-pill">Aventura</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/neuromante.jpg"
-                                    alt="Cubierta de Neuromante"
-                                    loading="lazy"
-                                >
+                                <img src="img/neuromante.jpg"
+                                     alt="Cubierta de Neuromante"
+                                     loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">Neuromante</h3>
                                 <p class="autor">William Gibson</p>
 
                                 <p class="generos mb-0">
-                                    <span class="badge rounded-pill">
-                                        Ciencia Ficción
-                                    </span>
+                                    <span class="badge rounded-pill">Ciencia Ficción</span>
                                     <span class="badge rounded-pill">Cyberpunk</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/codigo-davinci.jpg"
-                                    alt="Cubierta de El Código Da Vinci"
-                                    loading="lazy"
-                                >
+                                <img src="img/codigo-davinci.jpg"
+                                     alt="Cubierta de El Código Da Vinci"
+                                     loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">El Código Da Vinci</h3>
                                 <p class="autor">Dan Brown</p>
 
@@ -497,25 +429,23 @@
                                     <span class="badge rounded-pill">Thriller</span>
                                     <span class="badge rounded-pill">Misterio</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                     <article class="col">
-
                         <div class="card libro h-100 shadow-sm">
 
                             <div class="portada">
-                                <img
-                                    src="img/1984.jpg"
-                                    alt="Cubierta de 1984"
-                                    loading="lazy"
-                                >
+                                <img src="img/1984.jpg"
+                                     alt="Cubierta de 1984"
+                                     loading="lazy">
                             </div>
 
                             <div class="card-body">
+
                                 <h3 class="h5">1984</h3>
                                 <p class="autor">George Orwell</p>
 
@@ -523,10 +453,10 @@
                                     <span class="badge rounded-pill">Clásico</span>
                                     <span class="badge rounded-pill">Distopía</span>
                                 </p>
+
                             </div>
 
                         </div>
-
                     </article>
 
                 </div>
@@ -535,19 +465,15 @@
 
         </section>
 
-        <!-- La tabla puede desplazarse si no cabe en una pantalla pequeña -->
-        <section id="bestsellers" class="bestsellers py-4">
+        <!-- Tabla de los libros más vendidos -->
+        <section id="bestsellers" class="bestsellers pt-3 pb-4">
 
             <div class="container">
 
-                <h2 class="text-center mb-4">Bestsellers del Mes</h2>
+                <h2 class="text-center mb-2">Bestsellers del Mes</h2>
 
-                <div
-                    class="table-responsive"
-                    tabindex="0"
-                    role="region"
-                    aria-label="Tabla de libros más vendidos"
-                >
+                <div class="table-responsive" tabindex="0"
+                     role="region" aria-label="Libros más vendidos">
 
                     <table class="table table-striped align-middle mb-0">
 
@@ -566,45 +492,47 @@
                         </thead>
 
                         <tbody>
+
                             <tr>
-                                <td>1</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">1</span></td>
                                 <th scope="row">El Nombre del Viento</th>
                                 <td>Patrick Rothfuss</td>
-                                <td>Fantasía</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">Fantasía</span></td>
                                 <td>Consultar</td>
                             </tr>
 
                             <tr>
-                                <td>2</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">2</span></td>
                                 <th scope="row">Dune</th>
                                 <td>Frank Herbert</td>
-                                <td>Ciencia Ficción</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">Ciencia Ficción</span></td>
                                 <td>Consultar</td>
                             </tr>
 
                             <tr>
-                                <td>3</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">3</span></td>
                                 <th scope="row">El Hobbit</th>
                                 <td>J.R.R. Tolkien</td>
-                                <td>Fantasía</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">Fantasía</span></td>
                                 <td>Consultar</td>
                             </tr>
 
                             <tr>
-                                <td>4</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">4</span></td>
                                 <th scope="row">1984</th>
                                 <td>George Orwell</td>
-                                <td>Clásico</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">Clásico</span></td>
                                 <td>Consultar</td>
                             </tr>
 
                             <tr>
-                                <td>5</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">5</span></td>
                                 <th scope="row">La Casa de los Espíritus</th>
                                 <td>Isabel Allende</td>
-                                <td>Ficción</td>
+                                <td><span class="badge rounded-pill tabla-etiqueta">Ficción</span></td>
                                 <td>Consultar</td>
                             </tr>
+
                         </tbody>
 
                     </table>
@@ -615,8 +543,8 @@
 
         </section>
 
-        <!-- Suscripción y contacto -->
-        <section id="suscripcion" class="suscripcion py-4">
+        <!-- Newsletter y contacto -->
+        <section id="contacto" class="suscripcion py-3">
 
             <div class="container">
 
@@ -624,13 +552,13 @@
 
                     <div class="col-12 col-lg-6">
 
-                        <h2 class="h3">Suscríbete a Nuestro Newsletter</h2>
+                        <h2 class="h3 fw-normal">
+                            Suscríbete a Nuestro Newsletter
+                        </h2>
 
-                        <p>
-                            Recibe recomendaciones exclusivas y ofertas especiales
-                        </p>
+                        <p>Recibe recomendaciones exclusivas y ofertas especiales</p>
 
-                        <form action="#suscripcion" method="get">
+                        <form action="#contacto" method="get">
 
                             <label for="correo" class="visually-hidden">
                                 Tu correo electrónico
@@ -638,21 +566,23 @@
 
                             <div class="input-group">
 
-                                <input
-                                    class="form-control"
-                                    type="email"
-                                    id="correo"
-                                    name="correo"
-                                    placeholder="Tu correo electrónico"
-                                    autocomplete="email"
-                                    required
-                                >
+                                <input class="form-control"
+                                       type="email"
+                                       id="correo"
+                                       name="correo"
+                                       placeholder="Tu correo electrónico"
+                                       autocomplete="email"
+                                       required>
 
-                                <button
-                                    class="btn btn-suscribir"
-                                    type="submit"
-                                >
+                                <button class="btn btn-suscribir" type="submit">
+
+                                    <svg class="icono contorno" viewBox="0 0 24 24"
+                                         stroke-width="1.5" aria-hidden="true">
+                                        <path d="M22 2 2 10l8 4 4 8ZM10 14 22 2"/>
+                                    </svg>
+
                                     Suscribirse
+
                                 </button>
 
                             </div>
@@ -663,21 +593,34 @@
 
                     <div class="col-12 col-lg-6">
 
-                        <h2 class="h3">Contacto Rápido</h2>
+                        <h2 class="h3 fw-normal">Contacto Rápido</h2>
 
                         <p>
                             <a href="tel:+34915555555">
+                                <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M5 2h3l3 6-3 3q2 3 5 5l3-3 6 3v3q0 3-4 3C10 22 2 14 2 6q0-4 3-4Z"/>
+                                </svg>
                                 +34 915 55 55 55
                             </a>
                         </p>
 
                         <p>
                             <a href="mailto:info@librebooks.es">
+                                <svg class="icono contorno" viewBox="0 0 24 24"
+                                     stroke-width="2" aria-hidden="true">
+                                    <rect x="2" y="5" width="20" height="14" rx="1"/>
+                                    <path d="m2 6 10 8 10-8"/>
+                                </svg>
                                 info@librebooks.es
                             </a>
                         </p>
 
                         <p class="mb-0">
+                            <svg class="icono contorno" viewBox="0 0 24 24"
+                                 stroke-width="2" aria-hidden="true">
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/>
+                                <circle cx="12" cy="10" r="2.5"/>
+                            </svg>
                             Calle Principal, 123, Madrid
                         </p>
 
@@ -689,32 +632,58 @@
 
         </section>
 
-        <!-- Los servicios se apilan en móvil -->
-        <section class="servicios py-5" aria-label="Servicios de LibreBooks">
+        <!-- Servicios de la librería -->
+        <section class="servicios py-4" aria-label="Servicios">
 
             <div class="container">
 
                 <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
 
                     <div class="col">
-                        <h2 class="h5">Envío Rápido</h2>
+
+                        <svg class="icono-servicio icono-verde" viewBox="0 0 32 32"
+                             stroke-width="1.7" aria-hidden="true">
+                            <path d="M5 23H2V6h18v17H11m9-12h5l5 6v6h-3m-7 0h1"/>
+                            <circle cx="8" cy="23" r="3"/>
+                            <circle cx="24" cy="23" r="3"/>
+                        </svg>
+
+                        <h2 class="h6">Envío Rápido</h2>
+
                         <p class="mb-0">
                             Entrega en 24-48 horas a toda España
                         </p>
+
                     </div>
 
                     <div class="col">
-                        <h2 class="h5">Pago Seguro</h2>
+
+                        <svg class="icono-servicio icono-seguro" viewBox="0 0 32 32"
+                             stroke-width="1.7" aria-hidden="true">
+                            <path d="M16 2 4 6q0 18 12 24Q28 24 28 6ZM11 15l4 4 7-8"/>
+                        </svg>
+
+                        <h2 class="h6">Pago Seguro</h2>
+
                         <p class="mb-0">
                             Todas las transacciones están protegidas
                         </p>
+
                     </div>
 
                     <div class="col">
-                        <h2 class="h5">Atención 24/7</h2>
+
+                        <svg class="icono-servicio icono-azul" viewBox="0 0 32 32"
+                             stroke-width="1.7" aria-hidden="true">
+                            <path d="M4 20v-6a12 12 0 0 1 24 0v9q0 5-6 5h-6M4 15h5v9H4zm19 0h5v9h-5z"/>
+                        </svg>
+
+                        <h2 class="h6">Atención 24/7</h2>
+
                         <p class="mb-0">
                             Soporte al cliente disponible siempre
                         </p>
+
                     </div>
 
                 </div>
@@ -725,20 +694,30 @@
 
     </main>
 
-    <footer id="contacto" class="pie pt-4 pb-3">
+    <!-- Pie de página -->
+    <footer id="pie" class="pie pt-4 pb-3">
 
         <div class="container">
 
             <div class="row row-cols-1 row-cols-md-4 g-4">
 
                 <div class="col">
-                    <h2 class="h5">LibreBooks</h2>
+
+                    <h2 class="h6">
+                        <svg class="icono marca-icono" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2 5q5-2 9 .5v15q-4-2.5-9-.5Zm20 0q-5-2-9 .5v15q4-2.5 9-.5Z"/>
+                        </svg>
+                        LibreBooks
+                    </h2>
+
                     <p class="small">
                         Tu librería online de confianza con miles de títulos
                     </p>
+
                 </div>
 
                 <div class="col">
+
                     <h3 class="titulo-pie">Navegación</h3>
 
                     <ul class="list-unstyled small">
@@ -747,9 +726,11 @@
                         <li><a href="#bestsellers">Bestsellers</a></li>
                         <li><a href="#contacto">Contacto</a></li>
                     </ul>
+
                 </div>
 
                 <div class="col">
+
                     <h3 class="titulo-pie">Información</h3>
 
                     <ul class="list-unstyled small">
@@ -758,24 +739,53 @@
                         <li><a href="#">Política de Privacidad</a></li>
                         <li><a href="#">Devoluciones</a></li>
                     </ul>
+
                 </div>
 
                 <div class="col">
+
                     <h3 class="titulo-pie">Síguenos</h3>
 
-                    <ul class="list-unstyled small">
-                        <li><a href="#">Facebook</a></li>
-                        <li><a href="#">Twitter</a></li>
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">YouTube</a></li>
-                    </ul>
+                    <div class="d-flex flex-wrap gap-2">
+
+                        <a class="red" href="https://www.facebook.com/" aria-label="Facebook">
+                            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M14 22v-9h3l.6-4H14V7q0-2 2-2h2V2h-4q-5 0-5 5v2H6v4h3v9Z"/>
+                            </svg>
+                        </a>
+
+                        <a class="red" href="https://x.com/" aria-label="Twitter">
+                            <svg class="icono contorno" viewBox="0 0 24 24"
+                                 stroke-width="2" aria-hidden="true">
+                                <path d="M3 3h5l13 18h-5ZM20 3l-7 8M4 21l7-8"/>
+                            </svg>
+                        </a>
+
+                        <a class="red" href="https://www.instagram.com/" aria-label="Instagram">
+                            <svg class="icono contorno" viewBox="0 0 24 24"
+                                 stroke-width="2" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="6"/>
+                                <circle cx="12" cy="12" r="4.5"/>
+                                <circle cx="18" cy="6" r="0.5"/>
+                            </svg>
+                        </a>
+
+                        <a class="red" href="https://www.youtube.com/" aria-label="YouTube">
+                            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="1" y="4" width="22" height="16" rx="5"/>
+                                <path fill="#233f33" d="M10 8v8l6-4Z"/>
+                            </svg>
+                        </a>
+
+                    </div>
+
                 </div>
 
             </div>
 
             <p class="copyright small text-center mt-4 pt-3 mb-0">
-                &copy; 2024 LibreBooks. Todos los derechos reservados.
-                | Sitio educativo de ejemplo con Bootstrap 5.3
+                &copy; 2026 LibreBooks. Todos los derechos reservados.
+                | Sitio educativo de ejemplo con Bootstrap 5.3 - Nicolás Pardo Campos (2DAW)
             </p>
 
         </div>
@@ -783,11 +793,10 @@
     </footer>
 
     <!-- Bootstrap controla el menú y el carrusel -->
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-        crossorigin="anonymous"
-    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous">
+    </script>
 
 </body>
 

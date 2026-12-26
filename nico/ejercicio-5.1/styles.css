@@ -1,13 +1,13 @@
 /* Colores de la página */
 :root {
-    --color-texto: #203e33;
-    --color-fondo: #f8f6ef;
-    --color-suave: #eee9dd;
-    --color-oscuro: #203e33;
-    --color-acento: #315a49;
-    --color-arena: #e6c48f;
-    --color-tarjeta: #fffef9;
-    --color-borde: #e7dece;
+    --color-texto: #263a32;
+    --color-fondo: #f8f5ee;
+    --color-suave: #eee8dc;
+    --color-oscuro: #233f33;
+    --color-acento: #315746;
+    --color-arena: #e5c28e;
+    --color-tarjeta: #fffdf8;
+    --color-borde: #e7dfd1;
 }
 
 /* Aspecto general */
@@ -18,7 +18,7 @@ html {
 body {
     color: var(--color-texto);
     background-color: var(--color-fondo);
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
 h1,
@@ -41,7 +41,7 @@ footer {
     scroll-margin-top: 1rem;
 }
 
-/* Cabecera */
+/* Cabecera y menú */
 .cabecera {
     background-color: var(--color-tarjeta);
 
@@ -49,6 +49,18 @@ footer {
     --bs-navbar-hover-color: var(--color-acento);
     --bs-navbar-brand-color: var(--color-texto);
     --bs-navbar-brand-hover-color: var(--color-acento);
+}
+
+.navbar {
+    min-height: 56px;
+}
+
+.navbar-brand {
+    font-size: 1rem;
+}
+
+.navbar-toggler {
+    border: 0;
 }
 
 .cabecera .nav-link {
@@ -62,7 +74,7 @@ footer {
     background-color: var(--color-suave);
 }
 
-/* Presentación */
+/* Presentación de la librería */
 .presentacion,
 .destacados,
 .bestsellers {
@@ -80,24 +92,25 @@ footer {
     max-width: 13ch;
     margin-inline: auto;
 
-    font-size: clamp(2.1rem, 3.5vw, 3rem);
-    line-height: 1.1;
+    font-size: clamp(2.2rem, 4.2vw, 2.6rem);
+    line-height: 1.16;
 }
 
 .imagen-presentacion {
     display: block;
 
     width: 100%;
-    height: clamp(16rem, 65vw, 24.5rem);
+    height: clamp(16rem, 62vw, 24.5rem);
 
     object-fit: cover;
     object-position: center;
 
     border-radius: 12rem 12rem 1rem 1rem;
+
     filter: grayscale(100%);
 }
 
-/* Personalizamos los botones de Bootstrap */
+/* Botón del catálogo */
 .btn-libro {
     --bs-btn-color: #ffffff;
     --bs-btn-bg: var(--color-acento);
@@ -116,6 +129,7 @@ footer {
     border-radius: 0.75rem;
 }
 
+/* Botones del carrusel */
 .btn-borde {
     --bs-btn-color: var(--color-acento);
     --bs-btn-border-color: var(--color-acento);
@@ -130,11 +144,19 @@ footer {
 
     --bs-btn-focus-shadow-rgb: 49, 90, 73;
 
-    min-width: 2.75rem;
-    min-height: 2.75rem;
+    min-width: 2.5rem;
+    min-height: 2.5rem;
 
     font-size: 1.4rem;
     line-height: 1;
+}
+
+.carousel-item {
+    padding: 0;
+}
+
+.controles {
+    padding-top: 0.5rem;
 }
 
 /* Tarjetas de libros */
@@ -150,6 +172,7 @@ footer {
 
 .portada {
     padding: 1rem 1rem 0;
+
     border-bottom: 1px solid var(--color-borde);
 }
 
@@ -184,32 +207,30 @@ footer {
     font-size: 0.85rem;
 }
 
+/* Géneros de los libros */
 .generos {
     display: flex;
     flex-wrap: wrap;
     gap: 0.3rem;
 }
 
-.generos .badge {
+.generos .badge,
+.tabla-etiqueta {
     color: var(--color-texto);
     background-color: var(--color-suave);
+
     font-weight: 400;
 }
 
-/* Dejamos un poco de espacio alrededor de las diapositivas */
-.carousel-item {
-    padding: 0.5rem;
-}
-
-/* Tabla de libros */
+/* Tabla de los libros más vendidos */
 .table {
     --bs-table-color: var(--color-texto);
     --bs-table-bg: var(--color-fondo);
     --bs-table-striped-color: var(--color-texto);
-    --bs-table-striped-bg: #e9e9df;
+    --bs-table-striped-bg: #edece4;
     --bs-table-border-color: var(--color-borde);
 
-    min-width: 30rem;
+    min-width: 0;
 }
 
 .table thead {
@@ -219,14 +240,18 @@ footer {
 
 .table th,
 .table td {
-    padding: 0.75rem;
+    padding: 0.5rem;
 }
 
-/* Suscripción y contacto */
+/* Newsletter y contacto */
 .suscripcion,
 .pie {
     color: #ffffff;
     background-color: var(--color-oscuro);
+}
+
+.suscripcion h2 {
+    font-weight: 400;
 }
 
 .suscripcion a,
@@ -242,17 +267,22 @@ footer {
     text-decoration: underline;
 }
 
+/* Campo de correo electrónico */
 .form-control {
-    padding: 0.75rem 1rem;
+    padding: 0.6rem 1rem;
+
     border-radius: 0.75rem;
+
     background-color: var(--color-fondo);
 }
 
 .form-control:focus {
     border-color: var(--color-arena);
+
     box-shadow: 0 0 0 0.2rem rgb(230 196 143 / 25%);
 }
 
+/* Botón de suscripción */
 .btn-suscribir {
     --bs-btn-color: var(--color-oscuro);
     --bs-btn-bg: var(--color-arena);
@@ -271,31 +301,131 @@ footer {
     border-radius: 0.75rem;
 }
 
-/* Pie */
+/* Iconos de la página */
+.icono {
+    width: 1rem;
+    height: 1rem;
+
+    vertical-align: -0.15em;
+
+    fill: currentColor;
+}
+
+.marca-icono {
+    width: 1.15rem;
+    height: 1.15rem;
+}
+
+.icono.contorno {
+    stroke: currentColor;
+    fill: none;
+}
+
+/* Iconos de los servicios */
+.icono-servicio {
+    width: 2rem;
+    height: 2rem;
+
+    margin-bottom: 0.5rem;
+
+    stroke: currentColor;
+    fill: none;
+}
+
+.icono-verde {
+    color: var(--color-acento);
+}
+
+.icono-seguro {
+    color: #198754;
+}
+
+.icono-azul {
+    color: #0c8db6;
+}
+
+/* Pie de página */
 .titulo-pie {
     font-size: 0.95rem;
     text-transform: uppercase;
 }
 
 .pie li {
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.15rem;
+}
+
+.pie ul {
+    margin-bottom: 0;
 }
 
 .copyright {
     border-top: 1px solid rgb(255 255 255 / 45%);
 }
 
-/* En escritorio el título se alinea con el resto del texto */
+/* Redes sociales */
+.pie .red {
+    display: inline-flex;
+
+    width: 2rem;
+    height: 2rem;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--color-arena);
+    border-radius: 0.4rem;
+
+    color: var(--color-arena);
+}
+
+.pie .red:hover,
+.pie .red:focus-visible {
+    background-color: var(--color-arena);
+    color: var(--color-oscuro);
+}
+
+/* Ajustamos la presentación en escritorio */
 @media (min-width: 992px) {
+
     .titulo-principal {
         margin-left: 0;
         margin-right: 0;
     }
+
+}
+
+/* Limitamos el ancho del contenido */
+@media (min-width: 1200px) {
+
+    .container {
+        max-width: 1200px;
+    }
+
+}
+
+/* Aprovechamos mejor las pantallas grandes */
+@media (min-width: 1536px) {
+
+    .container {
+        max-width: 1440px;
+    }
+
+}
+
+/* La tabla se puede desplazar en móviles pequeños */
+@media (max-width: 479px) {
+
+    .table {
+        min-width: 30rem;
+    }
+
 }
 
 /* Respetamos la preferencia de reducir el movimiento */
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
+
 }
