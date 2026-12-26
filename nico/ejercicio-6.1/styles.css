@@ -1,1 +1,87 @@
 @import url("styles-base.css");
+
+
+/* Ejercicio 6.1 - Mapa de misión */
+
+
+/* Centro el mapa dentro del formulario */
+
+.mapa-mision {
+    margin: 1.5rem auto;
+    min-width: 0;
+    text-align: center;
+}
+
+
+/* Título del mapa */
+
+.mapa-mision figcaption {
+    margin-bottom: 0.75rem;
+    color: var(--color-acento);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+/* Mantengo el canvas cuadrado y adaptable */
+
+#mapaMision {
+    display: block;
+
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+
+    aspect-ratio: 1 / 1;
+
+    margin: 0 auto;
+
+    box-sizing: border-box;
+
+    background-color: var(--color-fondo);
+
+    border: 2px solid var(--color-borde);
+    border-radius: 12px;
+}
+
+
+/* Leyenda de los elementos */
+
+.mapa-leyenda {
+    display: flex;
+
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 0.5rem 1rem;
+
+    margin: 0.75rem 0 0;
+
+    font-size: 0.9rem;
+}
+
+
+/* Colores de Nebula Frontier */
+
+.marca-nave {
+    color: var(--color-acento);
+}
+
+.marca-planeta {
+    color: var(--color-secundario);
+}
+
+.marca-estacion {
+    color: var(--color-texto);
+}
+
+
+/* Información sobre la carga del mapa */
+
+.estado-mapa {
+    margin: 0.35rem 0 0;
+
+    color: var(--color-texto);
+
+    font-size: 0.85rem;
+}

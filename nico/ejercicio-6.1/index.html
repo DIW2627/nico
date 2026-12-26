@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nebula Frontier</title>
+    <title>Nebula Frontier - Mapa de misión</title>
 
     <!-- Enlazo el archivo de estilos -->
     <link rel="stylesheet" href="styles.css">
@@ -501,6 +501,46 @@
 
                 </fieldset>
 
+                <!-- Ejercicio 6.1 - Mapa de misión -->
+
+                <figure class="mapa-mision">
+
+                    <figcaption>
+                        Mapa de misión · Sector Orión
+                    </figcaption>
+
+                    <canvas id="mapaMision"
+                            width="400"
+                            height="400"
+                            role="img"
+                            aria-label="Mapa espacial con la nave, un planeta y una estación orbital">
+
+                        Tu navegador no permite mostrar el mapa de misión.
+
+                    </canvas>
+
+                    <p class="mapa-leyenda">
+
+                        <span class="marca-nave">Nave</span>
+
+                        <span class="marca-planeta">Planeta</span>
+
+                        <span class="marca-estacion">Estación</span>
+
+                    </p>
+
+                    <p id="estadoMapa"
+                       class="estado-mapa"
+                       role="status">
+
+                        Cargando mapa de misión…
+
+                    </p>
+
+                </figure>
+
+                <!-- Fin del ejercicio 6.1 -->
+
                 <label class="check">
                     <input type="checkbox" name="acepto">
                     Acepto las condiciones de la misión
@@ -618,6 +658,7 @@
     </dialog>
 
     <script src="galeria.js"></script>
+    <script src="mapa.js"></script>
 
 </body>
 </html>
