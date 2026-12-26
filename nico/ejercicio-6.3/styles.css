@@ -112,3 +112,87 @@
 
     aspect-ratio: auto;
 }
+
+/* =========================================
+   Ejercicio 6.3 - Optimización de imágenes
+   ========================================= */
+
+
+/* Mantengo la distribución de las imágenes con picture */
+
+.galeria picture,
+.tarjeta picture,
+.personaje-imagen picture {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+}
+
+
+/* La miniatura sigue ocupando su espacio en la galería */
+
+.galeria figure picture img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+
+/* Coloco picture en la columna de la noticia */
+
+.noticia-principal .imagen-noticia {
+    display: block;
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    min-width: 0;
+    min-height: 12rem;
+}
+
+
+/* La imagen llena su columna sin deformarse */
+
+.noticia-principal .imagen-noticia img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* Dejo espacio arriba para el botón del modal */
+
+.modal-galeria {
+    padding-top: 2.5rem;
+}
+
+
+#imagen-modal picture {
+    display: block;
+}
+
+
+#imagen-modal img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 70vh;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+
+@media (max-width: 44rem) {
+
+    .noticia-principal .imagen-noticia {
+        grid-column: auto;
+        grid-row: auto;
+        min-height: 0;
+    }
+
+    .noticia-principal .imagen-noticia img {
+        height: 14rem;
+    }
+
+}

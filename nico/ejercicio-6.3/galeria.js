@@ -1,56 +1,125 @@
+// Ejercicio 6.3 - Galería optimizada
 
-/* =========================================
-   EJERCICIO 4.13
-   MODAL DE LA GALERIA
-   ========================================= */
-
-// Seleccionamos los elementos del modal
 const modal = document.getElementById("modal-galeria");
-const imagenModal = document.getElementById("imagen-modal");
+const marcoImagen = document.getElementById("imagen-modal");
 const tituloModal = document.getElementById("titulo-modal");
 const botonCerrar = document.querySelector(".cerrar-modal");
 
-// Buscamos los enlaces de las cuatro imágenes
 const enlaces = document.querySelectorAll(".galeria figure > a");
 
-// Recorremos cada enlace de la galería
-enlaces.forEach(function(enlace) {
 
-    enlace.addEventListener("click", function(evento) {
+// Creo una fuente para cada formato y tamaño de pantalla.
 
-        // Evitamos abrir la imagen en otra página
+function crearFuente(tipo, ruta, media) {
+
+    const fuente = document.createElement("source");
+
+    fuente.type = tipo;
+    fuente.srcset = ruta;
+
+    if (media) {
+        fuente.media = media;
+    }
+
+    return fuente;
+
+}
+
+
+// Solo preparo la imagen ampliada cuando se abre el modal.
+
+function mostrarImagen(enlace) {
+
+    const nombre = enlace.dataset.imagen;
+    const ruta = "img-optimizada/" + nombre;
+    const pantallaGrande = "(min-width: 48rem)";
+
+    const miniatura = enlace.querySelector("img");
+    const figura = enlace.closest("figure");
+
+    const picture = document.createElement("picture");
+
+    // WebP tiene prioridad, primero para pantallas grandes.
+
+    picture.appendChild(
+        crearFuente("image/webp", ruta + "-grande.webp", pantallaGrande)
+    );
+
+    picture.appendChild(
+        crearFuente("image/webp", ruta + "-movil.webp")
+    );
+
+    // Si WebP no es compatible, utilizo el formato JPG.
+
+    picture.appendChild(
+        crearFuente("image/jpeg", ruta + "-grande.jpg", pantallaGrande)
+    );
+
+    const imagen = document.createElement("img");
+
+    imagen.alt = miniatura.alt;
+    imagen.decoding = "async";
+
+    picture.appendChild(imagen);
+    marcoImagen.replaceChildren(picture);
+
+    // Esta es la alternativa JPG para pantallas pequeñas.
+
+    imagen.src = ruta + "-movil.jpg";
+
+    tituloModal.textContent =
+        figura.querySelector("figcaption").textContent.trim();
+
+    modal.showModal();
+
+}
+
+
+// Abro el modal al seleccionar una miniatura.
+
+enlaces.forEach(function (enlace) {
+
+    enlace.addEventListener("click", function (evento) {
+
+        if (typeof modal.showModal !== "function") {
+            return;
+        }
+
         evento.preventDefault();
 
-        // Obtenemos la imagen seleccionada
-        const imagen = enlace.querySelector("img");
-
-        // Mostramos la imagen dentro del modal
-        imagenModal.src = enlace.href;
-        imagenModal.alt = imagen.alt;
-
-        // Mostramos el nombre debajo de la imagen
-        const figura = enlace.closest("figure");
-        const titulo = figura.querySelector("figcaption");
-
-        tituloModal.textContent = titulo.textContent.trim();
-
-        // Abrimos el modal
-        modal.showModal();
+        mostrarImagen(enlace);
 
     });
 
 });
 
-// Cerramos el modal al pulsar el botón
-botonCerrar.addEventListener("click", function() {
+
+// Cierro el modal con el botón o pulsando fuera de la imagen.
+
+botonCerrar.addEventListener("click", function () {
+
     modal.close();
+
 });
 
-// Cerramos también al hacer clic fuera de la imagen
-modal.addEventListener("click", function(evento) {
+
+modal.addEventListener("click", function (evento) {
 
     if (evento.target === modal) {
+
         modal.close();
+
     }
+
+});
+
+
+// Retiro la imagen cuando se cierra, también con Escape.
+
+modal.addEventListener("close", function () {
+
+    marcoImagen.replaceChildren();
+
+    tituloModal.textContent = "";
 
 });

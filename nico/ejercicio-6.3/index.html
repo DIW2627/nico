@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nebula Frontier - Mapa de misión</title>
+    <title>Nebula Frontier - Galería optimizada</title>
 
     <!-- Enlazo el archivo de estilos -->
     <link rel="stylesheet" href="styles.css">
@@ -167,8 +167,16 @@
             <article id="comandante" class="personaje">
 
                 <div class="personaje-imagen">
-                    <img src="../img/comandante.jpg"
-                         alt="Comandante de la expedición">
+                    <picture>
+                        <source type="image/webp"
+                                srcset="img-optimizada/comandante-movil.webp">
+                        <img src="img-optimizada/comandante-movil.jpg"
+                             alt="Comandante de la expedición"
+                             width="600"
+                             height="1123"
+                             loading="lazy"
+                             decoding="async">
+                    </picture>
                 </div>
 
                 <div class="personaje-texto">
@@ -203,7 +211,16 @@
                 <!-- Tarjeta 1 -->
                 <article id="tarjeta1" class="tarjeta">
 
-                    <img src="../img/planeta.jpg" alt="Planeta Eos">
+                    <picture>
+                        <source type="image/webp"
+                                srcset="img-optimizada/planeta-mini.webp">
+                        <img src="img-optimizada/planeta-mini.jpg"
+                             alt="Planeta Eos"
+                             width="320"
+                             height="180"
+                             loading="lazy"
+                             decoding="async">
+                    </picture>
 
                     <h3>Planeta Eos</h3>
 
@@ -223,7 +240,16 @@
                 <!-- Tarjeta 2 -->
                 <article id="tarjeta2" class="tarjeta">
 
-                    <img src="../img/estacion.webp" alt="Estación Helix">
+                    <picture>
+                        <source type="image/webp"
+                                srcset="img-optimizada/estacion-mini.webp">
+                        <img src="img-optimizada/estacion-mini.jpg"
+                             alt="Estación Helix"
+                             width="400"
+                             height="225"
+                             loading="lazy"
+                             decoding="async">
+                    </picture>
 
                     <h3>Estación Helix</h3>
 
@@ -243,7 +269,16 @@
                 <!-- Tarjeta 3 -->
                 <article id="tarjeta3" class="tarjeta">
 
-                    <img src="../img/nave.png" alt="Nave Horizon">
+                    <picture>
+                        <source type="image/webp"
+                                srcset="img-optimizada/nave-mini.webp">
+                        <img src="img-optimizada/nave-mini.jpg"
+                             alt="Nave Horizon"
+                             width="400"
+                             height="400"
+                             loading="lazy"
+                             decoding="async">
+                    </picture>
 
                     <h3>Nave Horizon</h3>
 
@@ -377,8 +412,28 @@
 
             <article class="noticia-principal">
 
-                <img src="../img/combate.jpg"
-                     alt="Nave durante un combate">
+                <picture class="imagen-noticia">
+
+                    <source type="image/webp"
+                            srcset="img-optimizada/combate-movil.webp 400w,
+                                    img-optimizada/combate-grande.webp 960w"
+                            sizes="(max-width: 44rem) 86vw,
+                                   (max-width: 70rem) 42vw,
+                                   480px">
+
+                    <img src="img-optimizada/combate-movil.jpg"
+                         srcset="img-optimizada/combate-movil.jpg 400w,
+                                 img-optimizada/combate-grande.jpg 960w"
+                         sizes="(max-width: 44rem) 86vw,
+                                (max-width: 70rem) 42vw,
+                                480px"
+                         alt="Nave durante un combate"
+                         width="400"
+                         height="225"
+                         loading="lazy"
+                         decoding="async">
+
+                </picture>
 
                 <h3>La guerra de los corredores comerciales</h3>
 
@@ -562,24 +617,54 @@
             <div class="galeria">
 
                 <figure>
-                    <a href="../img/nave.png">
-                        <img src="../img/nave.png" alt="Nave Horizon">
+                    <a href="img-optimizada/nave-grande.jpg"
+                       data-imagen="nave">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="img-optimizada/nave-mini.webp">
+                            <img src="img-optimizada/nave-mini.jpg"
+                                 alt="Nave Horizon"
+                                 width="400"
+                                 height="400"
+                                 loading="lazy"
+                                 decoding="async">
+                        </picture>
                     </a>
 
                     <figcaption>Nave Horizon</figcaption>
                 </figure>
 
                 <figure>
-                    <a href="../img/planeta.jpg">
-                        <img src="../img/planeta.jpg" alt="Planeta Eos">
+                    <a href="img-optimizada/planeta-grande.jpg"
+                       data-imagen="planeta">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="img-optimizada/planeta-mini.webp">
+                            <img src="img-optimizada/planeta-mini.jpg"
+                                 alt="Planeta Eos"
+                                 width="320"
+                                 height="180"
+                                 loading="lazy"
+                                 decoding="async">
+                        </picture>
                     </a>
 
                     <figcaption>Planeta Eos</figcaption>
                 </figure>
 
                 <figure>
-                    <a href="../img/estacion.webp">
-                        <img src="../img/estacion.webp" alt="Estación Helix">
+                    <a href="img-optimizada/estacion-grande.jpg"
+                       data-imagen="estacion">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="img-optimizada/estacion-mini.webp">
+                            <img src="img-optimizada/estacion-mini.jpg"
+                                 alt="Estación Helix"
+                                 width="400"
+                                 height="225"
+                                 loading="lazy"
+                                 decoding="async">
+                        </picture>
                     </a>
 
                     <figcaption>Estación Helix</figcaption>
@@ -588,9 +673,18 @@
                 <!-- Cuarta imagen con tooltip -->
                 <figure class="imagen-destacada">
 
-                    <a href="../img/comandante.jpg">
-                        <img src="../img/comandante.jpg"
-                             alt="Comandante de la expedición">
+                    <a href="img-optimizada/comandante-grande.jpg"
+                       data-imagen="comandante">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="img-optimizada/comandante-mini.webp">
+                            <img src="img-optimizada/comandante-mini.jpg"
+                                 alt="Comandante de la expedición"
+                                 width="400"
+                                 height="749"
+                                 loading="lazy"
+                                 decoding="async">
+                        </picture>
                     </a>
 
                     <figcaption>
@@ -643,7 +737,9 @@
     </footer>
 
     <!-- Modal de la galería -->
-    <dialog id="modal-galeria" class="modal-galeria">
+    <dialog id="modal-galeria"
+            class="modal-galeria"
+            aria-labelledby="titulo-modal">
 
         <button type="button"
                 class="cerrar-modal"
@@ -651,7 +747,7 @@
             &times;
         </button>
 
-        <img id="imagen-modal" src="" alt="">
+        <div id="imagen-modal"></div>
 
         <p id="titulo-modal"></p>
 
