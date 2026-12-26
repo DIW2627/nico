@@ -69,11 +69,11 @@
 
     .contenedor {
         @apply mx-auto w-full px-3
-               sm:max-w-[540px]
-               md:max-w-[720px]
-               lg:max-w-[960px]
-               xl:max-w-[1200px]
-               2xl:max-w-[1440px];
+               sm:max-w-135
+               md:max-w-180
+               lg:max-w-240
+               xl:max-w-300
+               2xl:max-w-360;
     }
 
 

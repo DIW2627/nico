@@ -610,19 +610,19 @@
     width: 100%;
     padding-inline: calc(var(--spacing) * 3);
     @media (width >= 36rem) {
-      max-width: 540px;
+      max-width: calc(var(--spacing) * 135);
     }
     @media (width >= 48rem) {
-      max-width: 720px;
+      max-width: calc(var(--spacing) * 180);
     }
     @media (width >= 62rem) {
-      max-width: 960px;
+      max-width: calc(var(--spacing) * 240);
     }
     @media (width >= 80rem) {
-      max-width: 1200px;
+      max-width: calc(var(--spacing) * 300);
     }
     @media (width >= 96rem) {
-      max-width: 1440px;
+      max-width: calc(var(--spacing) * 360);
     }
   }
   .enlace-menu {
