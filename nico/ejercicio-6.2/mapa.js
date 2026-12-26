@@ -1,35 +1,19 @@
-// Ejercicio 6.1 - Mapa de misión
-
 const lienzo = document.getElementById("mapaMision");
 const contexto = lienzo.getContext("2d");
 const estadoMapa = document.getElementById("estadoMapa");
 
-const radio = 32;
-
-
-// Elementos del mapa y sus colores
 
 const elementos = [
-
-    {
-        ruta: "img-mapa/nave.svg",
-        color: "#68c7ff"
-    },
-
-    {
-        ruta: "img-mapa/planeta.svg",
-        color: "#ffb84d"
-    },
-
-    {
-        ruta: "img-mapa/estacion.svg",
-        color: "#e9eef8"
-    }
-
+    { ruta: "img-mapa/nave.svg", color: "#68c7ff" },
+    { ruta: "img-mapa/planeta.svg", color: "#ffb84d" },
+    { ruta: "img-mapa/estacion.svg", color: "#e9eef8" }
 ];
 
 
-// Cargo las imágenes antes de dibujarlas
+let imagenes = [];
+
+
+// Cargo las imágenes una sola vez.
 
 function cargarImagen(ruta) {
 
@@ -50,31 +34,23 @@ function cargarImagen(ruta) {
 }
 
 
-// Genero posiciones distintas para cada elemento
+// Divido el mapa en nueve zonas y elijo tres distintas.
 
 function generarPosiciones() {
 
-    const centros = [76, 200, 324];
-
     const celdas = [];
-
     const posiciones = [];
 
+    for (let fila = 0; fila < 3; fila++) {
 
-    // Divido el mapa en nueve zonas
+        for (let columna = 0; columna < 3; columna++) {
 
-    for (const x of centros) {
-
-        for (const y of centros) {
-
-            celdas.push({ x, y });
+            celdas.push({ fila, columna });
 
         }
 
     }
 
-
-    // Selecciono tres zonas distintas
 
     for (let i = 0; i < elementos.length; i++) {
 
@@ -84,15 +60,17 @@ function generarPosiciones() {
 
         const celda = celdas.splice(indice, 1)[0];
 
+        posiciones.push({
 
-        // Desplazo un poco el centro de cada elemento
+            fila: celda.fila,
 
-        const x = celda.x + Math.floor(Math.random() * 41) - 20;
+            columna: celda.columna,
 
-        const y = celda.y + Math.floor(Math.random() * 41) - 20;
+            desplazamientoX: (Math.random() - 0.5) * 0.4,
 
+            desplazamientoY: (Math.random() - 0.5) * 0.4
 
-        posiciones.push({ x, y });
+        });
 
     }
 
@@ -101,9 +79,64 @@ function generarPosiciones() {
 }
 
 
-// Dibujo una cuadrícula sobre la imagen de fondo
+// Mantengo las mismas zonas al cambiar el tamaño de la ventana.
 
-function dibujarCuadricula() {
+const posiciones = generarPosiciones();
+
+
+// Calculo el recorte de la imagen para cubrir todo el canvas.
+
+function dibujarFondo(imagen, ancho, alto) {
+
+    const escala = Math.max(
+
+        ancho / imagen.naturalWidth,
+
+        alto / imagen.naturalHeight
+
+    );
+
+
+    const anchoRecorte = ancho / escala;
+
+    const altoRecorte = alto / escala;
+
+
+    const origenX =
+        (imagen.naturalWidth - anchoRecorte) / 2;
+
+    const origenY =
+        (imagen.naturalHeight - altoRecorte) / 2;
+
+
+    contexto.drawImage(
+
+        imagen,
+
+        origenX,
+
+        origenY,
+
+        anchoRecorte,
+
+        altoRecorte,
+
+        0,
+
+        0,
+
+        ancho,
+
+        alto
+
+    );
+
+}
+
+
+// La cuadrícula se adapta al tamaño disponible.
+
+function dibujarCuadricula(ancho, alto) {
 
     contexto.save();
 
@@ -111,51 +144,97 @@ function dibujarCuadricula() {
 
     contexto.lineWidth = 1;
 
+    contexto.beginPath();
 
-    for (let i = 40; i < 400; i += 40) {
 
-        contexto.beginPath();
+    for (let x = 40; x < ancho; x += 40) {
 
-        contexto.moveTo(i, 0);
+        contexto.moveTo(x, 0);
 
-        contexto.lineTo(i, 400);
-
-        contexto.moveTo(0, i);
-
-        contexto.lineTo(400, i);
-
-        contexto.stroke();
+        contexto.lineTo(x, alto);
 
     }
+
+
+    for (let y = 40; y < alto; y += 40) {
+
+        contexto.moveTo(0, y);
+
+        contexto.lineTo(ancho, y);
+
+    }
+
+
+    contexto.stroke();
 
     contexto.restore();
 
 }
 
 
-// Dibujo cada elemento dentro de un círculo
+// Calculo la posición y el radio según el tamaño de cada zona.
+
+function calcularPosicion(posicion, ancho, alto) {
+
+    const anchoCelda = ancho / 3;
+
+    const altoCelda = alto / 3;
+
+
+    const x = (
+        posicion.columna + 0.5 + posicion.desplazamientoX
+    ) * anchoCelda;
+
+
+    const y = (
+        posicion.fila + 0.5 + posicion.desplazamientoY
+    ) * altoCelda;
+
+
+    const radio = Math.min(
+
+        32,
+
+        anchoCelda * 0.25,
+
+        altoCelda * 0.25
+
+    );
+
+
+    return { x, y, radio };
+
+}
+
+
+// Dibujo el círculo y centro el SVG sin estirarlo.
 
 function dibujarElemento(imagen, posicion, color) {
+
+    const { x, y, radio } = posicion;
+
 
     contexto.beginPath();
 
     contexto.arc(
-        posicion.x,
-        posicion.y,
+
+        x,
+
+        y,
+
         radio,
+
         0,
+
         Math.PI * 2
+
     );
 
-
-    // Relleno con una opacidad de 0.8
 
     contexto.fillStyle = "rgba(7, 17, 31, 0.8)";
 
     contexto.fill();
 
-
-    // Borde del círculo
 
     contexto.strokeStyle = color;
 
@@ -164,20 +243,123 @@ function dibujarElemento(imagen, posicion, color) {
     contexto.stroke();
 
 
-    // Coloco el SVG en el centro
+    const lado = radio * 1.125;
+
 
     contexto.drawImage(
+
         imagen,
-        posicion.x - 18,
-        posicion.y - 18,
-        36,
-        36
+
+        x - lado / 2,
+
+        y - lado / 2,
+
+        lado,
+
+        lado
+
     );
 
 }
 
 
-// Construyo el mapa completo
+// Ajusto el tamaño interno del canvas al que se ve en pantalla.
+
+function dibujarMapa() {
+
+    const ancho = lienzo.clientWidth;
+
+    const alto = lienzo.clientHeight;
+
+
+    if (
+
+        ancho === 0 ||
+
+        alto === 0 ||
+
+        imagenes.length === 0
+
+    ) {
+
+        return;
+
+    }
+
+
+    // También tengo en cuenta las pantallas Retina.
+
+    const dpr = window.devicePixelRatio || 1;
+
+
+    const anchoReal = Math.round(ancho * dpr);
+
+    const altoReal = Math.round(alto * dpr);
+
+
+    if (lienzo.width !== anchoReal) {
+
+        lienzo.width = anchoReal;
+
+    }
+
+
+    if (lienzo.height !== altoReal) {
+
+        lienzo.height = altoReal;
+
+    }
+
+
+    contexto.setTransform(
+
+        lienzo.width / ancho, 0,
+
+        0, lienzo.height / alto,
+
+        0, 0
+
+    );
+
+
+    contexto.clearRect(0, 0, ancho, alto);
+
+
+    dibujarFondo(imagenes[0], ancho, alto);
+
+
+    dibujarCuadricula(ancho, alto);
+
+
+    elementos.forEach((elemento, i) => {
+
+        const posicion = calcularPosicion(
+
+            posiciones[i],
+
+            ancho,
+
+            alto
+
+        );
+
+
+        dibujarElemento(
+
+            imagenes[i + 1],
+
+            posicion,
+
+            elemento.color
+
+        );
+
+    });
+
+}
+
+
+// Cargo los recursos y escucho los cambios de tamaño.
 
 async function crearMapa() {
 
@@ -193,9 +375,7 @@ async function crearMapa() {
 
     try {
 
-        // Espero a que todas las imágenes estén cargadas
-
-        const imagenes = await Promise.all([
+        imagenes = await Promise.all([
 
             cargarImagen("img-mapa/fondo-mapa.webp"),
 
@@ -206,50 +386,31 @@ async function crearMapa() {
         ]);
 
 
-        // Limpio el canvas
-
-        contexto.clearRect(
-            0,
-            0,
-            lienzo.width,
-            lienzo.height
-        );
+        dibujarMapa();
 
 
-        // Dibujo el fondo
+        if ("ResizeObserver" in window) {
 
-        contexto.drawImage(
-            imagenes[0],
-            0,
-            0,
-            lienzo.width,
-            lienzo.height
-        );
-
-
-        dibujarCuadricula();
-
-
-        // Obtengo las posiciones de los elementos
-
-        const posiciones = generarPosiciones();
-
-
-        // Dibujo los tres elementos del mapa
-
-        elementos.forEach((elemento, i) => {
-
-            dibujarElemento(
-                imagenes[i + 1],
-                posiciones[i],
-                elemento.color
+            const observador = new ResizeObserver(
+                dibujarMapa
             );
 
-        });
+            observador.observe(lienzo);
+
+        }
+
+
+        window.addEventListener(
+
+            "resize",
+
+            dibujarMapa
+
+        );
 
 
         estadoMapa.textContent =
-            "Mapa actualizado. Recarga para cambiar las posiciones.";
+            "Mapa adaptable. Recarga para cambiar las posiciones.";
 
 
     } catch (error) {
@@ -263,7 +424,5 @@ async function crearMapa() {
 
 }
 
-
-// Ejecuto el mapa al cargar la página
 
 crearMapa();
