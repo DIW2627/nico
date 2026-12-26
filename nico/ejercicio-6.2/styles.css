@@ -67,9 +67,11 @@
     color: var(--color-acento);
 }
 
+
 .marca-planeta {
     color: var(--color-secundario);
 }
+
 
 .marca-estacion {
     color: var(--color-texto);
@@ -84,4 +86,29 @@
     color: var(--color-texto);
 
     font-size: 0.85rem;
+}
+
+
+/* ========================================
+   Ejercicio 6.2 - Canvas adaptable
+   ======================================== */
+
+
+/* El mapa ocupa todo el ancho del formulario */
+
+.mapa-mision {
+    width: 100%;
+}
+
+
+/* Adapto el ancho y la altura del canvas */
+
+#mapaMision {
+    width: 100%;
+
+    max-width: none;
+
+    height: clamp(16rem, 55vw, 25rem);
+
+    aspect-ratio: auto;
 }
