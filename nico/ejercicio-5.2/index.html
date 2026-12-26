@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="es" class="motion-safe:scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LibreBooks - Tu Librería Online</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+
+    <!-- Menú de navegación -->
+
+    <nav class="relative bg-papel shadow-md"
+         aria-label="Navegación principal">
+
+        <div class="mx-auto flex min-h-14 flex-wrap items-center justify-between px-3 py-1.5">
+
+            <a class="flex items-center gap-1 font-bold" href="#inicio">
+
+                <svg class="size-5 fill-verde" width="20" height="20"
+                     viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
+                    <path d="M2 5q5-2 9 .5v15q-4-2.5-9-.5Zm20 0q-5-2-9 .5v15q4-2.5 9-.5Z"/>
+                </svg>
+
+                LibreBooks
+            </a>
+
+            <button type="button"
+                    class="grid size-11 place-items-center rounded-lg hover:bg-crema md:hidden"
+                    id="botonMenu"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Menú principal">
+
+                <svg class="size-5 fill-none stroke-current" width="20" height="20"
+                     viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 6h18M3 12h18M3 18h18"/>
+                </svg>
+
+            </button>
+
+            <ul id="menuPrincipal"
+                class="hidden w-full gap-2 md:flex md:w-auto">
+
+                <li>
+                    <a class="enlace-menu" href="#inicio">Inicio</a>
+                </li>
+
+                <li>
+                    <a class="enlace-menu" href="#catalogo">Catálogo</a>
+                </li>
+
+                <li>
+                    <a class="enlace-menu" href="#bestsellers">Bestsellers</a>
+                </li>
+
+                <li>
+                    <a class="enlace-menu" href="#contacto">Contacto</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- Presentación -->
+
+        <section id="inicio" class="bg-crema py-12">
+
+            <div class="contenedor grid items-center gap-6 lg:grid-cols-2">
+
+                <div class="text-center lg:text-left">
+
+                    <p class="mb-4 text-sm font-bold text-verde uppercase">
+                        Tu próxima historia te espera
+                    </p>
+
+                    <h1 class="mx-auto max-w-[13ch] text-[2.2rem] leading-[1.16] font-bold md:text-[2.6rem] lg:ml-0">
+                        Un lugar para perderte entre libros.
+                    </h1>
+
+                    <p class="my-3">
+                        Descubre historias que merecen un lugar en tu
+                        estantería, desde clásicos inolvidables hasta
+                        nuevos favoritos.
+                    </p>
+
+                    <a class="inline-block rounded-xl bg-verde px-5 py-2.5 text-white hover:bg-oscuro"
+                       href="#catalogo">
+                        Ver Catálogo
+                    </a>
+
+                </div>
+
+                <img class="h-[clamp(16rem,62vw,24.5rem)] w-full rounded-t-[12rem] rounded-b-2xl object-cover shadow-md"
+                     src="img/biblioteca.jpg"
+                     alt="Una lectora y su reflejo entre las estanterías de una biblioteca">
+
+            </div>
+
+        </section>
+
+
+        <!-- Libros destacados -->
+
+        <section class="bg-crema pt-4 pb-4"
+                 aria-labelledby="destacados">
+
+            <div class="contenedor">
+
+                <h2 class="mb-2" id="destacados">
+                    Destacados
+                </h2>
+
+                <div id="carruselDestacados"
+                     role="region"
+                     aria-label="Libros destacados"
+                     aria-roledescription="carrusel">
+
+                    <!-- Primer grupo de libros -->
+
+                    <div class="grupo grid gap-2 md:grid-cols-3 md:gap-6">
+
+                        <article class="libro">
+
+                            <img src="img/quijote.jpg"
+                                 alt="Cubierta de El Quijote">
+
+                            <div>
+                                <h3>El Quijote</h3>
+                                <p>Clásico español</p>
+                            </div>
+
+                        </article>
+
+                        <article class="libro">
+
+                            <img src="img/1984.jpg"
+                                 alt="Cubierta de 1984">
+
+                            <div>
+                                <h3>1984</h3>
+                                <p>Distopía moderna</p>
+                            </div>
+
+                        </article>
+
+                        <article class="libro">
+
+                            <img src="img/orgullo.jpg"
+                                 alt="Cubierta de Orgullo y Prejuicio">
+
+                            <div>
+                                <h3>Orgullo y Prejuicio</h3>
+                                <p>Romance clásico</p>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Segundo grupo de libros -->
+
+                    <div class="grupo grid gap-2 md:grid-cols-3 md:gap-6"
+                         hidden>
+
+                        <article class="libro">
+
+                            <img src="img/dune.jpg"
+                                 alt="Cubierta de Dune">
+
+                            <div>
+                                <h3>Dune</h3>
+                                <p>Ciencia Ficción</p>
+                            </div>
+
+                        </article>
+
+                        <article class="libro">
+
+                            <img src="img/neuromante.jpg"
+                                 alt="Cubierta de Neuromante">
+
+                            <div>
+                                <h3>Neuromante</h3>
+                                <p>Cyberpunk</p>
+                            </div>
+
+                        </article>
+
+                        <article class="libro">
+
+                            <img src="img/hobbit.jpg"
+                                 alt="Cubierta de El Hobbit">
+
+                            <div>
+                                <h3>El Hobbit</h3>
+                                <p>Fantasía épica</p>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Controles del carrusel -->
+
+                <div class="mt-8 flex justify-center gap-2">
+
+                    <button class="flecha"
+                            id="anterior"
+                            type="button"
+                            aria-controls="carruselDestacados"
+                            aria-label="Grupo anterior">
+
+                        <svg class="size-5 fill-none stroke-current"
+                             width="20" height="20"
+                             viewBox="0 0 24 24"
+                             stroke-width="1.5"
+                             aria-hidden="true">
+
+                            <path d="m15 4-8 8 8 8"/>
+
+                        </svg>
+
+                    </button>
+
+                    <button class="flecha"
+                            id="siguiente"
+                            type="button"
+                            aria-controls="carruselDestacados"
+                            aria-label="Grupo siguiente">
+
+                        <svg class="size-5 fill-none stroke-current"
+                             width="20" height="20"
+                             viewBox="0 0 24 24"
+                             stroke-width="1.5"
+                             aria-hidden="true">
+
+                            <path d="m9 4 8 8-8 8"/>
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <p id="estado" class="sr-only" aria-live="polite">
+                    Grupo 1 de 2
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Catálogo de libros -->
+
+        <section id="catalogo" class="contenedor py-4">
+
+            <h2 class="mb-2">
+                Nuestro Catálogo
+            </h2>
+
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+
+                <!-- Libro 1 -->
+
+                <article class="libro">
+
+                    <img src="img/casa-espiritus.jpg"
+                         alt="Cubierta de La Casa de los Espíritus"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>La Casa de los Espíritus</h3>
+
+                        <p class="text-sm">Isabel Allende</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Ficción</span>
+                            <span class="etiqueta">Realismo Mágico</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Libro 2 -->
+
+                <article class="libro">
+
+                    <img src="img/nombre-viento.jpg"
+                         alt="Cubierta de El Nombre del Viento"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>El Nombre del Viento</h3>
+
+                        <p class="text-sm">Patrick Rothfuss</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Fantasía</span>
+                            <span class="etiqueta">Aventura</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Libro 3 -->
+
+                <article class="libro">
+
+                    <img src="img/dune.jpg"
+                         alt="Cubierta de Dune"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>Dune</h3>
+
+                        <p class="text-sm">Frank Herbert</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Ciencia Ficción</span>
+                            <span class="etiqueta">Épica</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Libro 4 -->
+
+                <article class="libro">
+
+                    <img src="img/crimen-castigo.jpg"
+                         alt="Cubierta de Crimen y Castigo"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>Crimen y Castigo</h3>
+
+                        <p class="text-sm">Fiódor Dostoyevski</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Clásico</span>
+                            <span class="etiqueta">Misterio</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Libro 5 -->
+
+                <article class="libro">
+
+                    <img src="img/hobbit.jpg"
+                         alt="Cubierta de El Hobbit"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>El Hobbit</h3>
+
+                        <p class="text-sm">J.R.R. Tolkien</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Fantasía</span>
+                            <span class="etiqueta">Aventura</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Libro 6 -->
+
+                <article class="libro">
+
+                    <img src="img/neuromante.jpg"
+                         alt="Cubierta de Neuromante"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>Neuromante</h3>
+
+                        <p class="text-sm">William Gibson</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Ciencia Ficción</span>
+                            <span class="etiqueta">Cyberpunk</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Libro 7 -->
+
+                <article class="libro">
+
+                    <img src="img/codigo-davinci.jpg"
+                         alt="Cubierta de El Código Da Vinci"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>El Código Da Vinci</h3>
+
+                        <p class="text-sm">Dan Brown</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Thriller</span>
+                            <span class="etiqueta">Misterio</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Libro 8 -->
+
+                <article class="libro">
+
+                    <img src="img/1984.jpg"
+                         alt="Cubierta de 1984"
+                         loading="lazy">
+
+                    <div>
+
+                        <h3>1984</h3>
+
+                        <p class="text-sm">George Orwell</p>
+
+                        <p class="generos">
+                            <span class="etiqueta">Clásico</span>
+                            <span class="etiqueta">Distopía</span>
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tabla de los libros más vendidos -->
+
+        <section id="bestsellers"
+                 class="bg-crema pt-4 pb-6"
+                 aria-labelledby="tituloVentas">
+
+            <div class="contenedor">
+
+                <h2 id="tituloVentas" class="mb-2">
+                    Bestsellers del Mes
+                </h2>
+
+                <div class="overflow-x-auto"
+                     role="region"
+                     tabindex="0"
+                     aria-label="Tabla de libros más vendidos">
+
+                    <table class="w-full bg-fondo max-[479px]:min-w-[30rem]">
+
+                        <caption class="sr-only">
+                            Los cinco libros más vendidos del mes
+                        </caption>
+
+                        <thead class="bg-oscuro text-white">
+
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col">Libro</th>
+                                <th scope="col">Autor</th>
+                                <th scope="col">Género</th>
+                                <th scope="col">Precio</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td><span class="etiqueta">1</span></td>
+                                <th scope="row">El Nombre del Viento</th>
+                                <td>Patrick Rothfuss</td>
+                                <td><span class="etiqueta">Fantasía</span></td>
+                                <td>Consultar</td>
+                            </tr>
+
+                            <tr>
+                                <td><span class="etiqueta">2</span></td>
+                                <th scope="row">Dune</th>
+                                <td>Frank Herbert</td>
+                                <td><span class="etiqueta">Ciencia Ficción</span></td>
+                                <td>Consultar</td>
+                            </tr>
+
+                            <tr>
+                                <td><span class="etiqueta">3</span></td>
+                                <th scope="row">El Hobbit</th>
+                                <td>J.R.R. Tolkien</td>
+                                <td><span class="etiqueta">Fantasía</span></td>
+                                <td>Consultar</td>
+                            </tr>
+
+                            <tr>
+                                <td><span class="etiqueta">4</span></td>
+                                <th scope="row">1984</th>
+                                <td>George Orwell</td>
+                                <td><span class="etiqueta">Clásico</span></td>
+                                <td>Consultar</td>
+                            </tr>
+
+                            <tr>
+                                <td><span class="etiqueta">5</span></td>
+                                <th scope="row">La Casa de los Espíritus</th>
+                                <td>Isabel Allende</td>
+                                <td><span class="etiqueta">Ficción</span></td>
+                                <td>Consultar</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Newsletter y contacto -->
+
+        <section id="contacto"
+                 class="contacto bg-oscuro py-4 text-white">
+
+            <div class="contenedor grid gap-4 lg:grid-cols-2">
+
+                <div>
+
+                    <h2 class="mb-2 text-left text-2xl font-normal md:text-[1.7rem]">
+                        Suscríbete a Nuestro Newsletter
+                    </h2>
+
+                    <p>
+                        Recibe recomendaciones exclusivas y ofertas especiales
+                    </p>
+
+                    <form id="formulario" class="mt-3">
+
+                        <label for="correo" class="sr-only">
+                            Tu correo electrónico
+                        </label>
+
+                        <div class="flex flex-col gap-2 min-[25rem]:flex-row min-[25rem]:gap-0">
+
+                            <input class="min-w-0 flex-1 rounded-xl bg-fondo px-4 py-2.5 text-tinta focus-visible:z-10 focus-visible:outline-arena min-[25rem]:rounded-r-none"
+                                   id="correo"
+                                   name="correo"
+                                   type="email"
+                                   placeholder="Tu correo electrónico"
+                                   autocomplete="email"
+                                   required>
+
+                            <button type="submit"
+                                    class="flex items-center justify-center gap-1.5 rounded-xl bg-arena px-4 py-2.5 text-tinta hover:bg-amber-100 min-[25rem]:rounded-l-none">
+
+                                <svg class="size-4 fill-none stroke-current"
+                                     width="16" height="16"
+                                     viewBox="0 0 24 24"
+                                     stroke-width="1.5"
+                                     aria-hidden="true">
+
+                                    <path d="M22 2 2 10l8 4 4 8ZM10 14 22 2"/>
+
+                                </svg>
+
+                                Suscribirse
+
+                            </button>
+
+                        </div>
+
+                        <p id="resultado" class="mt-2 text-sm" role="status"></p>
+
+                    </form>
+
+                </div>
+
+
+                <div>
+
+                    <h2 class="mb-2 text-left text-2xl font-normal md:text-[1.7rem]">
+                        Contacto Rápido
+                    </h2>
+
+                    <address class="space-y-3 pb-2 not-italic">
+
+                        <a class="flex w-fit items-center gap-1.5"
+                           href="tel:+34915555555">
+
+                            <svg class="size-4 fill-current"
+                                 width="16" height="16"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="1.5"
+                                 aria-hidden="true">
+
+                                <path d="M5 2h3l3 6-3 3q2 3 5 5l3-3 6 3v3q0 3-4 3C10 22 2 14 2 6q0-4 3-4Z"/>
+
+                            </svg>
+
+                            +34 915 55 55 55
+
+                        </a>
+
+                        <a class="flex w-fit items-center gap-1.5"
+                           href="mailto:info@librebooks.es">
+
+                            <svg class="size-4 fill-none stroke-current"
+                                 width="16" height="16"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="2"
+                                 aria-hidden="true">
+
+                                <rect x="2" y="5" width="20" height="14" rx="1"/>
+                                <path d="m2 6 10 8 10-8"/>
+
+                            </svg>
+
+                            info@librebooks.es
+
+                        </a>
+
+                        <p class="flex items-center gap-1.5">
+
+                            <svg class="size-4 fill-none stroke-current"
+                                 width="16" height="16"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="2"
+                                 aria-hidden="true">
+
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/>
+                                <circle cx="12" cy="10" r="2.5"/>
+
+                            </svg>
+
+                            Calle Principal, 123, Madrid
+
+                        </p>
+
+                    </address>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Servicios de la librería -->
+
+        <section class="contenedor grid gap-6 py-6 text-center md:grid-cols-3"
+                 aria-label="Servicios">
+
+            <div>
+
+                <svg class="mx-auto mb-2 size-8 fill-none stroke-current text-verde"
+                     width="32" height="32"
+                     viewBox="0 0 32 32"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+
+                    <path d="M5 23H2V6h18v17H11m9-12h5l5 6v6h-3m-7 0h1"/>
+                    <circle cx="8" cy="23" r="3"/>
+                    <circle cx="24" cy="23" r="3"/>
+
+                </svg>
+
+                <h2 class="mb-1 text-base font-normal">
+                    Envío Rápido
+                </h2>
+
+                <p>
+                    Entrega en 24-48 horas a toda España
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <svg class="mx-auto mb-2 size-8 fill-none stroke-current text-emerald-700"
+                     width="32" height="32"
+                     viewBox="0 0 32 32"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+
+                    <path d="M16 2 4 6q0 18 12 24Q28 24 28 6ZM11 15l4 4 7-8"/>
+
+                </svg>
+
+                <h2 class="mb-1 text-base font-normal">
+                    Pago Seguro
+                </h2>
+
+                <p>
+                    Todas las transacciones están protegidas
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <svg class="mx-auto mb-2 size-8 fill-none stroke-current text-sky-600"
+                     width="32" height="32"
+                     viewBox="0 0 32 32"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+
+                    <path d="M4 20v-6a12 12 0 0 1 24 0v9q0 5-6 5h-6M4 15h5v9H4zm19 0h5v9h-5z"/>
+
+                </svg>
+
+                <h2 class="mb-1 text-base font-normal">
+                    Atención 24/7
+                </h2>
+
+                <p>
+                    Soporte al cliente disponible siempre
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Pie de página -->
+
+    <footer class="bg-oscuro py-4 text-sm text-white">
+
+        <div class="contenedor">
+
+            <div class="grid gap-6 md:grid-cols-4">
+
+                <!-- Información de la librería -->
+
+                <div>
+
+                    <h2 class="mb-2 flex items-center gap-1 text-left text-base font-normal">
+
+                        <svg class="size-4 fill-current"
+                             width="16" height="16"
+                             viewBox="0 0 24 24"
+                             stroke-width="1.5"
+                             aria-hidden="true">
+
+                            <path d="M2 5q5-2 9 .5v15q-4-2.5-9-.5Zm20 0q-5-2-9 .5v15q4-2.5 9-.5Z"/>
+
+                        </svg>
+
+                        LibreBooks
+
+                    </h2>
+
+                    <p>
+                        Tu librería online de confianza con miles de títulos
+                    </p>
+
+                </div>
+
+
+                <!-- Navegación -->
+
+                <div>
+
+                    <h3 class="mb-2 font-bold uppercase">
+                        Navegación
+                    </h3>
+
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#catalogo">Catálogo</a></li>
+                        <li><a href="#bestsellers">Bestsellers</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Información adicional -->
+
+                <div>
+
+                    <h3 class="mb-2 font-bold uppercase">
+                        Información
+                    </h3>
+
+                    <details>
+                        <summary>Sobre Nosotros</summary>
+                        <p class="my-2 text-arena">
+                            LibreBooks es una librería ficticia para practicar diseño web.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Términos de Uso</summary>
+                        <p class="my-2 text-arena">
+                            El catálogo es de ejemplo y no permite realizar compras.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Política de Privacidad</summary>
+                        <p class="my-2 text-arena">
+                            La suscripción de prueba no guarda ni envía el correo.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Devoluciones</summary>
+                        <p class="my-2 text-arena">
+                            Esta demostración no gestiona pedidos ni devoluciones.
+                        </p>
+                    </details>
+
+                </div>
+
+
+                <!-- Redes sociales -->
+
+                <div>
+
+                    <h3 class="mb-2 font-bold uppercase">
+                        Síguenos
+                    </h3>
+
+                    <div class="flex flex-wrap gap-1.5">
+
+                        <a class="red"
+                           href="https://www.facebook.com/"
+                           aria-label="Facebook">
+
+                            <svg class="size-4 fill-current"
+                                 width="16" height="16"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="2"
+                                 aria-hidden="true">
+
+                                <path d="M14 22v-9h3l.6-4H14V7q0-2 2-2h2V2h-4q-5 0-5 5v2H6v4h3v9Z"/>
+
+                            </svg>
+
+                        </a>
+
+                        <a class="red"
+                           href="https://x.com/"
+                           aria-label="Twitter">
+
+                            <svg class="size-4 fill-none stroke-current"
+                                 width="16" height="16"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="2"
+                                 aria-hidden="true">
+
+                                <path d="M3 3h5l13 18h-5ZM20 3l-7 8M4 21l7-8"/>
+
+                            </svg>
+
+                        </a>
+
+                        <a class="red"
+                           href="https://www.instagram.com/"
+                           aria-label="Instagram">
+
+                            <svg class="size-4 fill-none stroke-current"
+                                 width="16" height="16"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="2"
+                                 aria-hidden="true">
+
+                                <rect x="2" y="2" width="20" height="20" rx="6"/>
+                                <circle cx="12" cy="12" r="4.5"/>
+                                <circle cx="18" cy="6" r="0.5"/>
+
+                            </svg>
+
+                        </a>
+
+                        <a class="red"
+                           href="https://www.youtube.com/"
+                           aria-label="YouTube">
+
+                            <svg class="size-4 fill-current"
+                                 width="16" height="16"
+                                 viewBox="0 0 24 24"
+                                 stroke-width="2"
+                                 aria-hidden="true">
+
+                                <rect x="1" y="4" width="22" height="16" rx="5"/>
+                                <path fill="#233f33" d="M10 8v8l6-4Z"/>
+
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="mt-7 border-t border-white/60 pt-4 text-center">
+
+                &copy; 2026 LibreBooks. Todos los derechos reservados. |
+                Sitio educativo de ejemplo con Tailwind CSS -
+                Nicolás Pardo Campos (2DAW)
+
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

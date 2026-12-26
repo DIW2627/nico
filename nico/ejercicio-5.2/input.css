@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+@source "./index.html";
+@source "./main.js";
+
+
+/* Colores y tamaños de LibreBooks */
+
+@theme {
+
+    --color-tinta: #263a32;
+    --color-oscuro: #233f33;
+    --color-rayado: #edece4;
+    --color-verde: #315746;
+
+    --color-fondo: #f8f5ee;
+    --color-crema: #eee8dc;
+    --color-papel: #fffdf8;
+    --color-arena: #e5c28e;
+    --color-linea: #e7dfd1;
+
+    --font-serif: Georgia, "Times New Roman", serif;
+
+    --breakpoint-sm: 36rem;
+    --breakpoint-md: 48rem;
+    --breakpoint-lg: 62rem;
+
+}
+
+
+/* Estilos generales */
+
+@layer base {
+
+    body {
+        @apply bg-fondo text-tinta font-sans leading-normal;
+    }
+
+    h1, h2, h3 {
+        @apply font-serif;
+    }
+
+    h2 {
+        @apply text-center text-[1.8rem] leading-tight font-bold md:text-[2rem];
+    }
+
+    svg {
+        flex-shrink: 0;
+    }
+
+    button, summary {
+        @apply cursor-pointer;
+    }
+
+    :focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 3px;
+    }
+
+}
+
+
+/* Estilos comunes de los componentes */
+
+@layer components {
+
+
+    /* Centramos el contenido de las secciones */
+
+    .contenedor {
+        @apply mx-auto w-full px-3
+               sm:max-w-[540px]
+               md:max-w-[720px]
+               lg:max-w-[960px]
+               xl:max-w-[1200px]
+               2xl:max-w-[1440px];
+    }
+
+
+    /* Enlaces del menú */
+
+    .enlace-menu {
+        @apply block rounded-lg px-3 py-2
+               hover:bg-crema
+               focus-visible:bg-crema;
+    }
+
+
+    /* Botones del carrusel */
+
+    .flecha {
+        @apply grid size-10 place-items-center
+               rounded-lg border border-verde
+               text-verde transition-colors
+               hover:bg-verde hover:text-white;
+    }
+
+
+    /* Tarjetas de libros */
+
+    .libro {
+        @apply flex min-w-0 flex-col
+               overflow-hidden rounded-xl
+               border border-linea bg-papel;
+    }
+
+
+    /* Mostramos las portadas sin deformarlas */
+
+    .libro img {
+        @apply h-64 w-full border-b
+               border-linea px-3 pt-4
+               object-contain object-bottom;
+    }
+
+
+    /* Contenido de las tarjetas */
+
+    .libro > div {
+        @apply p-5;
+    }
+
+    .libro h3 {
+        @apply mb-2 text-[1.05rem] leading-snug;
+    }
+
+
+    /* Tarjetas del catálogo */
+
+    #catalogo .libro {
+        @apply shadow-sm;
+    }
+
+    #catalogo h3 {
+        @apply font-bold;
+    }
+
+
+    /* Géneros de los libros */
+
+    .generos {
+        @apply mt-3 flex flex-wrap gap-1;
+    }
+
+    .etiqueta {
+        @apply inline-block rounded-full
+               bg-crema px-2 py-1
+               text-xs text-tinta;
+    }
+
+
+    /* Tabla de bestsellers */
+
+    th, td {
+        @apply p-2 text-left;
+    }
+
+    tbody tr {
+        @apply border-b border-linea odd:bg-rayado;
+    }
+
+
+    /* Enlaces del contacto y del pie */
+
+    .contacto a:hover,
+    footer a:hover,
+    footer summary:hover {
+        @apply text-arena underline;
+    }
+
+
+    /* Iconos de redes sociales */
+
+    .red {
+        @apply grid size-8 place-items-center
+               rounded-lg border border-arena
+               text-arena
+               hover:bg-arena hover:text-tinta;
+    }
+
+}
+
+
+/* Quitamos la marca de los desplegables del pie */
+
+footer summary {
+    list-style: none;
+}
+
+footer summary::-webkit-details-marker {
+    display: none;
+}
