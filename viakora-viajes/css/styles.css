@@ -1,0 +1,477 @@
+/* Fuentes e iconos de Google */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Montserrat+Alternates:wght@500;600;700;800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap');
+
+
+/* variables de colores, fuentes y tamaños */
+:root {
+    --color-primary: #10394b;
+    --color-secondary: #008fb8;
+    --color-acent: #f4b860;
+    --color-background: #f5f7f9;
+    --color-blank: #ffffff;
+    --color-boton: #006e66;
+
+    --color-text-primary: #253b46;
+    --color-text-secondary: #536873;
+    --color-border: #dce58e;
+    --color-soft: #e2f2ef;
+
+    --fuente-titulo: 'Montserrat Alternates', sans-serif;
+    --fuente-texto: 'Inter Tight', sans-serif;
+
+    --radius: 0.75rem;
+    --ancho-max: 76rem;
+}
+
+/* estilos generales */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+    line-height: 1.7rem;
+}
+
+/* estilo de encabezados y textos*/
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    font-family: var(--fuente-titulo);
+    line-height: 1.5rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+h4 {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+h5 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+h6 {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+p {
+    margin: 0 0 1rem 0;
+}
+
+/* Enlaces y botones */
+
+a {
+    color: var(--color-boton);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible, 
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--color-boton);
+    outline-offset: 3px;
+}
+
+/* Preparación de imágenes */
+
+img {
+    display: block;
+    max-width: 100%;
+    height:auto;
+}
+
+/* Contenedor principal */
+
+.contenedor {
+    width: 90%;
+    max-width: var(--ancho-max);
+
+    margin: 0 auto;
+}
+
+
+/* Espaciado de las secciones*/
+
+.seccion {
+    padding: 2.5rem 0;
+}
+
+.sobretitulo {
+    color: var(--color-boton);
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    letter-spacing: 0.08rem;
+    text-transform: uppercase;
+}
+
+.nota {
+    color: var(--color-texto-secondary);
+    font-size: 0.9rem;
+}
+
+/* Tratamiento de iconos de Google*/
+
+.material-symbols-outlined {
+    display: inline-block;
+
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 1.5rem;
+
+    line-height: 1;
+    letter-spacing:normal;
+    text-transform:none;
+
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+
+    font-feature-settings: 'liga';
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+
+    vertical-align: middle;
+}
+
+/* Estilos para el acceso/salto directo al contenido*/
+
+.salto-contenido {
+    position: absolute;
+    top: 0;
+    left: 1rem;
+
+    padding: 0.75rem 1rem;
+
+    background-color: var(--color-primary);
+    color: var(--color-blanco);
+
+    transform: translateY(-150%);
+}
+
+.salto-contenido:focus {
+    transform: translateY(0);
+    z-index:10;
+}
+
+/* Cabecera - Header*/
+
+.cabecera {
+    padding: 1.25rem 0;
+
+    background-color: var(--color-blanco);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.marca {
+    display: inline-block;
+
+    color: var(--color-primary);
+    font-family: var(--fuente-titulo);
+    font-size: 1.75rem;
+    font-weight: 800;
+}
+
+.marca span {
+    color: var(--color-boton);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Navegación Principal*/
+
+.navegacion ul {
+    display: inline-block;
+    margin: 1rem 0;
+    list-style: none;
+}
+
+.navegacion li {
+    display: inline-block;
+    margin: 0.25rem 1rem 0.25rem 0;    
+}
+
+.navegacion a {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.navegacion a:hover,
+.navegacion a:focus-visible,
+.navegacion a[aria-current="page"] {
+    color: var(--color-boton);
+    text-decoration: underline;
+}
+
+/* Botones */
+
+.boton {
+    display: inline-block;
+    padding: 0.8rem 1.3rem;
+    border: 0;
+    border-radius: var(--radius);
+
+    background-color: var(--color-boton);
+    color: var(--color-blank);
+
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: var(--color-blank) 0.2s ease;
+}
+
+.boton:hover,
+.boton:focus-visible {
+    background-color: var(--color-acent);
+    color: var(--color-blanco);
+
+    text-decoration: none;
+}
+
+.boton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Hero 1 y Hero 2: Portada y Campaña Promocional*/
+
+.portada,
+.promocion {
+    background-color: var(--color-primary);
+    color: var(--color-blank);
+}
+
+.portada {
+    padding: 4rem 0;
+}
+
+.portada h1,
+.promocion h2 {
+    color: var(--color-blank);
+}
+
+.descripcion-portada {
+    max-width: 40rem;
+    margin-bottom: 2rem;
+    font-size: 1.15rem;
+}
+
+.portada .boton,
+.promocion .boton {
+    background-color:  var(--color-acent);
+}
+
+.portada .boton:hover,
+.promocion .boton:hover {
+    background-color: var(--color-boton);
+}
+
+.portada a:focus-visible,
+.promocion a:focus-visible {
+    outline-color: var(--color-acent);
+}
+
+/* Buscador */
+
+.buscador {
+    background-color:  var(--color-blank);
+}
+
+/* Formulario */
+.formulario {
+    max-width: 34rem;
+}
+
+.campo {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+
+    padding: 0.8rem;
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+
+    background-color: var(--color-blank);
+    color: var(--color-text-primary);
+
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--color-boton);
+}
+
+form .nota {
+    margin-top: 1rem;
+}
+
+fieldset {
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+}
+
+legend {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+/*Tarjetas o cards*/
+
+.tarjeta-viaje, 
+.tarjeta-destino,
+.tarjeta-sesion,
+.ventaja {
+    max-width: 42rem;
+    
+    margin: 1.25rem 0;
+    padding: 1.25rem;
+
+    background-color: var(--color-blank);
+
+    border: 1px solid var(--color-blank);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radio);
+
+    box-shadow: 0 3px 12px rgba(16, 57, 75, 0.06)
+}
+
+
+/* Etiqueta de los viajes */
+
+.etiqueta {
+    display: inline-block;
+    padding: 0.3rem 0.75rem;
+    border-radius: 2rem;
+
+    background-color: var(--color-crema);
+    color: var(--color-boton);
+
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/*Precio*/ 
+
+.precio {
+    color: var(--color-primary);
+}
+
+.precio strong {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+/* Destinos y contacto*/
+
+.destinos,
+.contacto {
+    background-color: var(--color-blank);
+}
+
+/* Ventajas de la agencia */
+
+.ventaja .material-symbols-outlined {
+    margin-bottom: 0.75rem;
+
+    color: var(--color-boton);
+    font-size: 2rem;
+}
+
+/* Newsletter */
+
+.newsletter {
+    background-color: var(--color-crema);
+}
+
+/* Footer */
+.pie {
+    padding: 2.5rem 0;
+
+    background-color: var(--color-primary);
+    color: var(--color-blank);
+}
+
+.pie h2,
+.pie h3 {
+    color: var(--color-blank);
+}
+
+.pie ul {
+    padding: 0;
+    list-style: none;
+}
+
+.pie li {
+    margin-bottom: 0.5rem;
+}
+
+.pie a {
+    color: var(--color-blank);
+}
+
+.pie a:hover,
+.pie a:focus-visible {
+    color: var(--color-acent);
+    text-decoration: underline;
+}
+
+.pie a:focus-visible {
+    outline-color: var(--color-acent);
+}
