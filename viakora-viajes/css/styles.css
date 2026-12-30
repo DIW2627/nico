@@ -5,26 +5,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap');
 
 
-/* variables de colores, fuentes y tamaños */
+/* Identidad visual de ViaKora */
+
 :root {
-    --color-primary: #10394b;
-    --color-secondary: #008fb8;
-    --color-acent: #f4b860;
-    --color-background: #f5f7f9;
-    --color-blank: #ffffff;
+    --color-primario: #10394b;
+    --color-secundario: #008f83;
+    --color-acento: #f4b860;
+    --color-fondo: #f5f7f9;
+    --color-blanco: #ffffff;
     --color-boton: #006e66;
 
-    --color-text-primary: #253b46;
-    --color-text-secondary: #536873;
-    --color-border: #dce58e;
-    --color-soft: #e2f2ef;
+    --color-texto: #253b46;
+    --color-texto-secundario: #536873;
+    --color-borde: #dce5e8;
+    --color-suave: #e2f2ef;
 
-    --fuente-titulo: 'Montserrat Alternates', sans-serif;
-    --fuente-texto: 'Inter Tight', sans-serif;
+    --fuente-titulos: "Montserrat Alternates", sans-serif;
+    --fuente-texto: "Inter Tight", sans-serif;
 
-    --radius: 0.75rem;
-    --ancho-max: 76rem;
+    --radio: 0.75rem;
+    --ancho-maximo: 76rem;
 }
+
 
 /* estilos generales */
 
@@ -37,57 +39,48 @@
 body {
     margin: 0;
 
-    background-color: var(--color-background);
-    color: var(--color-text-primary);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
 
     font-family: var(--fuente-texto);
     font-size: 1rem;
-    line-height: 1.7rem;
+    line-height: 1.6;
 }
+
 
 /* estilo de encabezados y textos*/
 
-h1, h2, h3, h4, h5, h6 {
-    margin: 0;
-    font-family: var(--fuente-titulo);
-    line-height: 1.5rem;
+h1,
+h2,
+h3 {
+    margin-top: 0;
+
+    color: var(--color-primario);
+    font-family: var(--fuente-titulos);
+    line-height: 1.25;
 }
 
 h1 {
-    font-size: 2.5rem;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
     font-weight: 800;
 }
 
 h2 {
-    font-size: 2rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
     font-weight: 700;
 }
 
 h3 {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-weight: 600;
 }
 
-h4 {
-    font-size: 1.25rem;
-    font-weight: 500;
-}
-
-h5 {
-    font-size: 1rem;
-    font-weight: 500;
-}
-
-h6 {
-    font-size: 0.875rem;
-    font-weight: 500;
-}
-
 p {
-    margin: 0 0 1rem 0;
+    margin: 0 0 1rem;
 }
 
-/* Enlaces y botones */
+
+/* Enlaces */
 
 a {
     color: var(--color-boton);
@@ -98,7 +91,7 @@ a:hover {
     text-decoration: underline;
 }
 
-a:focus-visible, 
+a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 select:focus-visible {
@@ -106,19 +99,21 @@ select:focus-visible {
     outline-offset: 3px;
 }
 
+
 /* Preparación de imágenes */
 
 img {
     display: block;
     max-width: 100%;
-    height:auto;
+    height: auto;
 }
+
 
 /* Contenedor principal */
 
 .contenedor {
-    width: 90%;
-    max-width: var(--ancho-max);
+    width: 92%;
+    max-width: var(--ancho-maximo);
 
     margin: 0 auto;
 }
@@ -136,39 +131,41 @@ img {
     font-size: 0.85rem;
     font-weight: 700;
 
-    letter-spacing: 0.08rem;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
 .nota {
-    color: var(--color-texto-secondary);
+    color: var(--color-texto-secundario);
     font-size: 0.9rem;
 }
+
 
 /* Tratamiento de iconos de Google*/
 
 .material-symbols-outlined {
     display: inline-block;
 
-    font-family: 'Material Symbols Outlined';
+    font-family: "Material Symbols Outlined";
     font-weight: normal;
     font-style: normal;
-    font-size: 1.5rem;
+    font-size: 1.4rem;
 
     line-height: 1;
-    letter-spacing:normal;
-    text-transform:none;
+    letter-spacing: normal;
+    text-transform: none;
 
     white-space: nowrap;
     word-wrap: normal;
     direction: ltr;
 
-    font-feature-settings: 'liga';
-    -webkit-font-feature-settings: 'liga';
+    font-feature-settings: "liga";
+    -webkit-font-feature-settings: "liga";
     -webkit-font-smoothing: antialiased;
 
     vertical-align: middle;
 }
+
 
 /* Estilos para el acceso/salto directo al contenido*/
 
@@ -179,7 +176,7 @@ img {
 
     padding: 0.75rem 1rem;
 
-    background-color: var(--color-primary);
+    background-color: var(--color-primario);
     color: var(--color-blanco);
 
     transform: translateY(-150%);
@@ -187,8 +184,9 @@ img {
 
 .salto-contenido:focus {
     transform: translateY(0);
-    z-index:10;
+    z-index: 10;
 }
+
 
 /* Cabecera - Header*/
 
@@ -196,14 +194,15 @@ img {
     padding: 1.25rem 0;
 
     background-color: var(--color-blanco);
-    border-bottom: 1px solid var(--color-border);
+
+    border-bottom: 1px solid var(--color-borde);
 }
 
 .marca {
     display: inline-block;
 
-    color: var(--color-primary);
-    font-family: var(--fuente-titulo);
+    color: var(--color-primario);
+    font-family: var(--fuente-titulos);
     font-size: 1.75rem;
     font-weight: 800;
 }
@@ -214,21 +213,24 @@ img {
     font-weight: 600;
 }
 
+
 /* Navegación Principal*/
 
 .navegacion ul {
-    display: inline-block;
+    padding: 0;
     margin: 1rem 0;
+
     list-style: none;
 }
 
 .navegacion li {
     display: inline-block;
-    margin: 0.25rem 1rem 0.25rem 0;    
+
+    margin: 0.25rem 1rem 0.25rem 0;
 }
 
 .navegacion a {
-    color: var(--color-primary);
+    color: var(--color-primario);
     font-weight: 600;
 }
 
@@ -239,16 +241,19 @@ img {
     text-decoration: underline;
 }
 
+
 /* Botones */
 
 .boton {
     display: inline-block;
+
     padding: 0.8rem 1.3rem;
+
     border: 0;
-    border-radius: var(--radius);
+    border-radius: var(--radio);
 
     background-color: var(--color-boton);
-    color: var(--color-blank);
+    color: var(--color-blanco);
 
     font-family: var(--fuente-texto);
     font-size: 1rem;
@@ -259,12 +264,13 @@ img {
     text-decoration: none;
 
     cursor: pointer;
-    transition: var(--color-blank) 0.2s ease;
+
+    transition: background-color 0.2s ease;
 }
 
 .boton:hover,
 .boton:focus-visible {
-    background-color: var(--color-acent);
+    background-color: var(--color-primario);
     color: var(--color-blanco);
 
     text-decoration: none;
@@ -275,12 +281,13 @@ img {
     cursor: not-allowed;
 }
 
+
 /* Hero 1 y Hero 2: Portada y Campaña Promocional*/
 
 .portada,
 .promocion {
-    background-color: var(--color-primary);
-    color: var(--color-blank);
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
 }
 
 .portada {
@@ -289,37 +296,69 @@ img {
 
 .portada h1,
 .promocion h2 {
-    color: var(--color-blank);
+    color: var(--color-blanco);
+}
+
+.portada .sobretitulo,
+.promocion .sobretitulo {
+    color: var(--color-acento);
 }
 
 .descripcion-portada {
     max-width: 40rem;
+
     margin-bottom: 2rem;
+
     font-size: 1.15rem;
 }
 
 .portada .boton,
 .promocion .boton {
-    background-color:  var(--color-acent);
+    background-color: var(--color-acento);
+    color: var(--color-primario);
 }
 
 .portada .boton:hover,
 .promocion .boton:hover {
-    background-color: var(--color-boton);
+    background-color: var(--color-blanco);
 }
 
 .portada a:focus-visible,
 .promocion a:focus-visible {
-    outline-color: var(--color-acent);
+    outline-color: var(--color-acento);
 }
+
 
 /* Buscador */
 
 .buscador {
-    background-color:  var(--color-blank);
+    background-color: var(--color-blanco);
 }
 
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 0.8rem;
+
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+
+    background-color: var(--color-blanco);
+    color: var(--color-texto);
+
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+}
+
+
 /* Formulario */
+
 .formulario {
     max-width: 34rem;
 }
@@ -330,7 +369,9 @@ img {
 
 label {
     display: block;
-    margin-bottom: 0.5rem;
+
+    margin-bottom: 0.4rem;
+
     font-weight: 600;
 }
 
@@ -340,11 +381,11 @@ select {
 
     padding: 0.8rem;
 
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
 
-    background-color: var(--color-blank);
-    color: var(--color-text-primary);
+    background-color: var(--color-blanco);
+    color: var(--color-texto);
 
     font-family: var(--fuente-texto);
     font-size: 1rem;
@@ -368,28 +409,28 @@ fieldset {
 
 legend {
     margin-bottom: 0.5rem;
+
     font-weight: 600;
 }
 
+
 /*Tarjetas o cards*/
 
-.tarjeta-viaje, 
+.tarjeta-viaje,
 .tarjeta-destino,
 .tarjeta-sesion,
 .ventaja {
     max-width: 42rem;
-    
+
     margin: 1.25rem 0;
-    padding: 1.25rem;
+    padding: 1.5rem;
 
-    background-color: var(--color-blank);
+    background-color: var(--color-blanco);
 
-    border: 1px solid var(--color-blank);
-
-    border: 1px solid var(--color-border);
+    border: 1px solid var(--color-borde);
     border-radius: var(--radio);
 
-    box-shadow: 0 3px 12px rgba(16, 57, 75, 0.06)
+    box-shadow: 0 3px 12px rgba(16, 57, 75, 0.06);
 }
 
 
@@ -397,20 +438,23 @@ legend {
 
 .etiqueta {
     display: inline-block;
+
     padding: 0.3rem 0.75rem;
+
     border-radius: 2rem;
 
-    background-color: var(--color-crema);
+    background-color: var(--color-suave);
     color: var(--color-boton);
 
     font-size: 0.85rem;
     font-weight: 700;
 }
 
-/*Precio*/ 
+
+/*Precio*/
 
 .precio {
-    color: var(--color-primary);
+    color: var(--color-primario);
 }
 
 .precio strong {
@@ -418,12 +462,14 @@ legend {
     font-weight: 700;
 }
 
+
 /* Destinos y contacto*/
 
 .destinos,
 .contacto {
-    background-color: var(--color-blank);
+    background-color: var(--color-blanco);
 }
+
 
 /* Ventajas de la agencia */
 
@@ -434,23 +480,26 @@ legend {
     font-size: 2rem;
 }
 
+
 /* Newsletter */
 
 .newsletter {
-    background-color: var(--color-crema);
+    background-color: var(--color-suave);
 }
 
-/* Footer */
+
+/* Pie de página */
+
 .pie {
     padding: 2.5rem 0;
 
-    background-color: var(--color-primary);
-    color: var(--color-blank);
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
 }
 
 .pie h2,
 .pie h3 {
-    color: var(--color-blank);
+    color: var(--color-blanco);
 }
 
 .pie ul {
@@ -463,15 +512,15 @@ legend {
 }
 
 .pie a {
-    color: var(--color-blank);
+    color: var(--color-blanco);
 }
 
 .pie a:hover,
 .pie a:focus-visible {
-    color: var(--color-acent);
+    color: var(--color-acento);
     text-decoration: underline;
 }
 
 .pie a:focus-visible {
-    outline-color: var(--color-acent);
+    outline-color: var(--color-acento);
 }
