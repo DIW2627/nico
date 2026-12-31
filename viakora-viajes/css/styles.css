@@ -337,7 +337,8 @@ img {
 .navegacion a:focus-visible,
 .navegacion a[aria-current="page"],
 .menu-movil a:hover,
-.menu-movil a:focus-visible {
+.menu-movil a:focus-visible,
+.menu-movil a[aria-current="page"] {
     color: var(--color-boton);
 
     text-decoration: underline;
@@ -443,6 +444,11 @@ img {
     right: 0;
 
     width: min(90vw, 20rem);
+
+    max-height: calc(100vh - 7rem);
+    max-height: calc(100dvh - 7rem);
+
+    overflow-y: auto;
 
     padding: 1rem 1.25rem;
 
