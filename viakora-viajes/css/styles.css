@@ -24,7 +24,7 @@
     --fuente-texto: "Inter Tight", sans-serif;
 
     --radio: 0.75rem;
-    --ancho-maximo: 76rem;
+    --ancho-maximo: 90rem;
 }
 
 
@@ -53,7 +53,7 @@ body {
 h1,
 h2,
 h3 {
-    margin-top: 0;
+    margin-top: 0 0 0.75rem;
 
     color: var(--color-primario);
     font-family: var(--fuente-titulos);
@@ -94,7 +94,9 @@ a:hover {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
-select:focus-visible {
+select:focus-visible,
+summary:focus-visible,
+textarea:focus-visible {
     outline: 3px solid var(--color-boton);
     outline-offset: 3px;
 }
@@ -115,14 +117,18 @@ img {
     width: 92%;
     max-width: var(--ancho-maximo);
 
-    margin: 0 auto;
+    margin-inline: 0 auto;
 }
 
 
 /* Espaciado de las secciones*/
 
 .seccion {
-    padding: 2.5rem 0;
+    padding: 3rem 0;
+}
+
+.introduccion {
+    margin-bottom: 1.5rem;
 }
 
 .sobretitulo {
@@ -245,7 +251,11 @@ img {
 /* Botones */
 
 .boton {
-    display: inline-block;
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
 
     padding: 0.8rem 1.3rem;
 
@@ -335,28 +345,6 @@ img {
     background-color: var(--color-blanco);
 }
 
-label {
-    display: block;
-    margin-bottom: 0.4rem;
-    font-weight: 600;
-}
-
-input,
-select {
-    width: 100%;
-    padding: 0.8rem;
-
-    border: 1px solid var(--color-borde);
-    border-radius: var(--radio);
-
-    background-color: var(--color-blanco);
-    color: var(--color-texto);
-
-    font-family: var(--fuente-texto);
-    font-size: 1rem;
-}
-
-
 /* Formulario */
 
 .formulario {
@@ -365,6 +353,7 @@ select {
 
 .campo {
     margin-bottom: 1rem;
+    min-width: 0;
 }
 
 label {
@@ -375,8 +364,9 @@ label {
     font-weight: 600;
 }
 
-input,
-select {
+input:not([type="radio"]),
+select,
+textarea {
     width: 100%;
 
     padding: 0.8rem;
