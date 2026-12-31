@@ -2,6 +2,7 @@
 <html lang="es">
 
 <head>
+
     <meta charset="UTF-8">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,47 +13,160 @@
     <title>ViaKora Viajes | El mundo te está esperando</title>
 
     <link rel="stylesheet" href="css/styles.css">
+
 </head>
 
-<body>
+<body id="inicio">
 
     <a class="salto-contenido" href="#contenido">
         Saltar al contenido
     </a>
 
+
     <!-- Cabecera y menú principal -->
 
-    <header id="inicio" class="cabecera">
+    <header class="cabecera">
 
-        <div class="contenedor">
+        <!-- Franja superior de atención -->
 
-            <a class="marca" href="index.html" aria-label="ViaKora Viajes, inicio">
+        <div class="franja-atencion">
 
-                ViaKora
-                <span>Viajes</span>
+            <div class="contenedor franja-interior">
+
+                <span>
+                    Te ayudamos a planificar tu viaje
+                </span>
+
+                <a href="#contacto">
+                    Atención al viajero
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Contenido principal de la cabecera -->
+
+        <div class="contenedor cabecera-interior">
+
+            <!-- Marca de ViaKora -->
+
+            <a class="marca" href="#inicio"
+                aria-label="ViaKora Viajes, inicio">
+
+                <span class="marca-icono" aria-hidden="true">
+                    V
+                </span>
+
+                <span class="marca-texto">
+                    ViaKora
+                    <small>VIAJES</small>
+                </span>
 
             </a>
 
-            <nav class="navegacion" aria-label="Navegación principal">
+
+            <!-- Menú de escritorio -->
+
+            <nav class="navegacion"
+                aria-label="Navegación principal">
 
                 <ul>
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#viajes">Viajes</a></li>
-                    <li><a href="#destinos">Destinos</a></li>
-                    <li><a href="#ofertas">Ofertas</a></li>
-                    <li><a href="#nosotros">Nosotros</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
+
+                    <li>
+                        <a href="#inicio">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="#viajes">Viajes</a>
+                    </li>
+
+                    <li>
+                        <a href="#destinos">Destinos</a>
+                    </li>
+
+                    <li>
+                        <a href="#ofertas">Ofertas</a>
+                    </li>
+
+                    <li>
+                        <a href="#nosotros">Nosotros</a>
+                    </li>
+
+                    <li>
+                        <a href="#contacto">Contacto</a>
+                    </li>
+
                 </ul>
 
             </nav>
 
-            <a class="boton" href="#contacto">
+
+            <!-- Botón de presupuesto -->
+
+            <a class="boton boton-cabecera" href="#contacto">
                 Solicitar presupuesto
             </a>
+
+
+            <!-- Menú de tablet y móvil -->
+
+            <details class="menu-movil">
+
+                <summary aria-label="Menú de navegación">
+
+                    <span class="material-symbols-outlined"
+                        aria-hidden="true">
+                        menu
+                    </span>
+
+                </summary>
+
+                <nav aria-label="Navegación móvil">
+
+                    <ul>
+
+                        <li>
+                            <a href="#inicio">Inicio</a>
+                        </li>
+
+                        <li>
+                            <a href="#viajes">Viajes</a>
+                        </li>
+
+                        <li>
+                            <a href="#destinos">Destinos</a>
+                        </li>
+
+                        <li>
+                            <a href="#ofertas">Ofertas</a>
+                        </li>
+
+                        <li>
+                            <a href="#nosotros">Nosotros</a>
+                        </li>
+
+                        <li>
+                            <a href="#contacto">Contacto</a>
+                        </li>
+
+                        <li>
+                            <a href="#contacto">
+                                Solicitar presupuesto
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+            </details>
 
         </div>
 
     </header>
+
 
     <main id="contenido">
 
@@ -84,6 +198,7 @@
 
         </section>
 
+
         <!-- Buscador de viajes -->
 
         <section id="buscador" class="seccion buscador">
@@ -92,7 +207,8 @@
 
                 <h2>Encuentra tu próximo viaje</h2>
 
-                <form class="formulario" action="index.html#viajes" method="get">
+                <form class="formulario"
+                    action="index.html#viajes" method="get">
 
                     <div class="campo">
 
@@ -130,6 +246,7 @@
 
                     </div>
 
+
                     <div class="campo">
 
                         <label for="destino">Destino</label>
@@ -160,6 +277,7 @@
 
                     </div>
 
+
                     <div class="campo">
 
                         <label for="fecha">
@@ -170,29 +288,40 @@
 
                     </div>
 
+
                     <div class="campo">
 
                         <label for="viajeros">Viajeros</label>
 
                         <select id="viajeros" name="viajeros">
 
-                            <option value="1">1 viajero</option>
+                            <option value="1">
+                                1 viajero
+                            </option>
 
                             <option value="2" selected>
                                 2 viajeros
                             </option>
 
-                            <option value="3">3 viajeros</option>
+                            <option value="3">
+                                3 viajeros
+                            </option>
 
-                            <option value="4">4 viajeros</option>
+                            <option value="4">
+                                4 viajeros
+                            </option>
 
                         </select>
 
                     </div>
 
+
                     <button class="boton" type="submit">
 
-                        <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                        <span class="material-symbols-outlined"
+                            aria-hidden="true">
+                            search
+                        </span>
 
                         Buscar viajes
 
@@ -209,22 +338,28 @@
 
         </section>
 
+
         <!-- Selección de viajes destacados -->
 
         <section id="viajes" class="seccion">
 
             <div class="contenedor">
 
-                <p class="sobretitulo">Selección ViaKora</p>
+                <p class="sobretitulo">
+                    Selección ViaKora
+                </p>
 
                 <h2>Viajes destacados</h2>
 
-                <p>
+                <p class="introduccion">
                     Descubre nuestras propuestas
                     para tu próxima aventura.
                 </p>
 
+
                 <div class="coleccion-viajes">
+
+                    <!-- Viaje a Punta Cana -->
 
                     <article class="tarjeta-viaje">
 
@@ -235,11 +370,14 @@
                         <p>República Dominicana</p>
 
                         <p>
-                            <span class="material-symbols-outlined" aria-hidden="true">
+
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
                                 calendar_month
                             </span>
 
                             8 días / 7 noches
+
                         </p>
 
                         <p>
@@ -258,6 +396,9 @@
 
                     </article>
 
+
+                    <!-- Viaje a Grecia -->
+
                     <article class="tarjeta-viaje">
 
                         <p class="etiqueta">Europa</p>
@@ -267,11 +408,14 @@
                         <p>Grecia</p>
 
                         <p>
-                            <span class="material-symbols-outlined" aria-hidden="true">
+
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
                                 calendar_month
                             </span>
 
                             8 días / 7 noches
+
                         </p>
 
                         <p>
@@ -290,6 +434,9 @@
 
                     </article>
 
+
+                    <!-- Viaje a Japón -->
+
                     <article class="tarjeta-viaje">
 
                         <p class="etiqueta">Asia</p>
@@ -299,11 +446,14 @@
                         <p>Japón</p>
 
                         <p>
-                            <span class="material-symbols-outlined" aria-hidden="true">
+
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
                                 calendar_month
                             </span>
 
                             11 días / 9 noches
+
                         </p>
 
                         <p>
@@ -322,6 +472,9 @@
 
                     </article>
 
+
+                    <!-- Viaje a Marruecos -->
+
                     <article class="tarjeta-viaje">
 
                         <p class="etiqueta">África</p>
@@ -331,11 +484,14 @@
                         <p>Marruecos</p>
 
                         <p>
-                            <span class="material-symbols-outlined" aria-hidden="true">
+
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
                                 calendar_month
                             </span>
 
                             7 días / 6 noches
+
                         </p>
 
                         <p>
@@ -356,6 +512,7 @@
 
                 </div>
 
+
                 <p class="nota">
                     Productos y precios ilustrativos
                     utilizados para esta práctica académica.
@@ -365,36 +522,63 @@
 
         </section>
 
+
         <!-- Destinos -->
 
         <section id="destinos" class="seccion destinos">
 
             <div class="contenedor">
 
-                <p class="sobretitulo">Descubre el mundo</p>
+                <p class="sobretitulo">
+                    Descubre el mundo
+                </p>
 
                 <h2>¿A dónde quieres viajar?</h2>
+
 
                 <div class="coleccion-destinos">
 
                     <article class="tarjeta-destino">
+
                         <h3>Caribe</h3>
-                        <p>Playas, naturaleza y descanso.</p>
+
+                        <p>
+                            Playas, naturaleza y descanso.
+                        </p>
+
                     </article>
 
+
                     <article class="tarjeta-destino">
+
                         <h3>Europa</h3>
-                        <p>Historia, cultura y gastronomía.</p>
+
+                        <p>
+                            Historia, cultura y gastronomía.
+                        </p>
+
                     </article>
 
+
                     <article class="tarjeta-destino">
+
                         <h3>Asia</h3>
-                        <p>Tradición y nuevas experiencias.</p>
+
+                        <p>
+                            Tradición y nuevas experiencias.
+                        </p>
+
                     </article>
 
+
                     <article class="tarjeta-destino">
+
                         <h3>África</h3>
-                        <p>Naturaleza y paisajes únicos.</p>
+
+                        <p>
+                            Naturaleza y paisajes únicos.
+                        </p>
+
                     </article>
 
                 </div>
@@ -403,13 +587,16 @@
 
         </section>
 
+
         <!-- Campaña promocional -->
 
         <section id="ofertas" class="seccion promocion">
 
             <div class="contenedor">
 
-                <p class="sobretitulo">Inspiración viajera</p>
+                <p class="sobretitulo">
+                    Inspiración viajera
+                </p>
 
                 <h2>Islandia, una aventura diferente</h2>
 
@@ -427,21 +614,26 @@
 
         </section>
 
+
         <!-- Ventajas de viajar con ViaKora -->
 
         <section id="nosotros" class="seccion">
 
             <div class="contenedor">
 
-                <p class="sobretitulo">Viaja con nosotros</p>
+                <p class="sobretitulo">
+                    Viaja con nosotros
+                </p>
 
                 <h2>¿Por qué elegir ViaKora?</h2>
+
 
                 <div class="ventajas">
 
                     <article class="ventaja">
 
-                        <span class="material-symbols-outlined" aria-hidden="true">
+                        <span class="material-symbols-outlined"
+                            aria-hidden="true">
                             support_agent
                         </span>
 
@@ -455,9 +647,11 @@
 
                     </article>
 
+
                     <article class="ventaja">
 
-                        <span class="material-symbols-outlined" aria-hidden="true">
+                        <span class="material-symbols-outlined"
+                            aria-hidden="true">
                             travel_explore
                         </span>
 
@@ -471,9 +665,11 @@
 
                     </article>
 
+
                     <article class="ventaja">
 
-                        <span class="material-symbols-outlined" aria-hidden="true">
+                        <span class="material-symbols-outlined"
+                            aria-hidden="true">
                             verified_user
                         </span>
 
@@ -491,6 +687,7 @@
             </div>
 
         </section>
+
 
         <!-- Contacto -->
 
@@ -514,9 +711,11 @@
 
         </section>
 
+
         <!-- Newsletter -->
 
-        <section class="seccion newsletter" aria-labelledby="titulo-newsletter">
+        <section class="seccion newsletter"
+            aria-labelledby="titulo-newsletter">
 
             <div class="contenedor">
 
@@ -528,6 +727,7 @@
                     Descubre novedades, destinos
                     y experiencias ViaKora.
                 </p>
+
 
                 <form class="formulario">
 
@@ -541,7 +741,10 @@
                                 Correo electrónico
                             </label>
 
-                            <input type="email" id="correo" name="correo" placeholder="tu@email.com">
+                            <input type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="tu@email.com">
 
                         </div>
 
@@ -563,6 +766,7 @@
 
     </main>
 
+
     <!-- Pie de página -->
 
     <footer class="pie">
@@ -583,11 +787,15 @@
                 <ul>
 
                     <li>
-                        <a href="#inicio">Volver al inicio</a>
+                        <a href="#inicio">
+                            Volver al inicio
+                        </a>
                     </li>
 
                     <li>
-                        <a href="#contacto">Contacto</a>
+                        <a href="#contacto">
+                            Contacto
+                        </a>
                     </li>
 
                     <li>

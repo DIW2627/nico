@@ -28,7 +28,7 @@
 }
 
 
-/* estilos generales */
+/* Estilos generales */
 
 *,
 *::before,
@@ -48,12 +48,12 @@ body {
 }
 
 
-/* estilo de encabezados y textos*/
+/* Estilo de encabezados y textos */
 
 h1,
 h2,
 h3 {
-    margin-top: 0 0 0.75rem;
+    margin: 0 0 0.75rem;
 
     color: var(--color-primario);
     font-family: var(--fuente-titulos);
@@ -117,11 +117,11 @@ img {
     width: 92%;
     max-width: var(--ancho-maximo);
 
-    margin-inline: 0 auto;
+    margin-inline: auto;
 }
 
 
-/* Espaciado de las secciones*/
+/* Espaciado de las secciones */
 
 .seccion {
     padding: 3rem 0;
@@ -147,7 +147,7 @@ img {
 }
 
 
-/* Tratamiento de iconos de Google*/
+/* Tratamiento de los iconos de Google */
 
 .material-symbols-outlined {
     display: inline-block;
@@ -173,7 +173,7 @@ img {
 }
 
 
-/* Estilos para el acceso/salto directo al contenido*/
+/* Acceso directo al contenido */
 
 .salto-contenido {
     position: absolute;
@@ -190,60 +190,156 @@ img {
 
 .salto-contenido:focus {
     transform: translateY(0);
-    z-index: 10;
+
+    outline-color: var(--color-acento);
+
+    z-index: 20;
 }
 
 
-/* Cabecera - Header*/
+/* Cabecera - Header */
 
 .cabecera {
-    padding: 1.25rem 0;
+    position: relative;
+    z-index: 5;
 
     background-color: var(--color-blanco);
 
     border-bottom: 1px solid var(--color-borde);
 }
 
+
+/* Franja superior de atención */
+
+.franja-atencion {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+
+    font-size: 0.85rem;
+}
+
+.franja-interior {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0.35rem 0;
+    gap: 1rem;
+}
+
+.franja-atencion a {
+    color: var(--color-blanco);
+}
+
+.franja-atencion a:focus-visible {
+    outline-color: var(--color-acento);
+}
+
+
+/* Distribución de los elementos de la cabecera */
+
+.cabecera-interior {
+    position: relative;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: 5.125rem;
+    gap: 1rem;
+}
+
+
+/* Marca de ViaKora */
+
 .marca {
-    display: inline-block;
+    display: inline-flex;
+
+    align-items: center;
+    gap: 0.6rem;
 
     color: var(--color-primario);
     font-family: var(--fuente-titulos);
-    font-size: 1.75rem;
+    font-size: 1.65rem;
     font-weight: 800;
+    line-height: 1.1;
+
+    flex-shrink: 0;
 }
 
-.marca span {
+.marca:hover {
+    text-decoration: none;
+}
+
+.marca-texto small {
+    display: block;
+
     color: var(--color-boton);
-    font-size: 1rem;
-    font-weight: 600;
+
+    font-family: var(--fuente-texto);
+    font-size: 0.7rem;
+
+    letter-spacing: 0.18em;
 }
 
 
-/* Navegación Principal*/
+/* Símbolo de la marca */
+
+.marca-icono {
+    display: grid;
+
+    place-items: center;
+
+    width: 2.8rem;
+    height: 2.8rem;
+
+    flex-shrink: 0;
+
+    border-radius: 0.65rem;
+
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+
+/* Navegación principal */
+
+.navegacion ul,
+.menu-movil ul {
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
 
 .navegacion ul {
-    padding: 0;
-    margin: 1rem 0;
+    display: flex;
 
-    list-style: none;
+    align-items: center;
+
+    gap: 1.2rem;
 }
 
-.navegacion li {
-    display: inline-block;
+.navegacion a,
+.menu-movil a {
+    display: block;
 
-    margin: 0.25rem 1rem 0.25rem 0;
-}
+    padding: 0.5rem 0;
 
-.navegacion a {
     color: var(--color-primario);
+
     font-weight: 600;
 }
 
 .navegacion a:hover,
 .navegacion a:focus-visible,
-.navegacion a[aria-current="page"] {
+.navegacion a[aria-current="page"],
+.menu-movil a:hover,
+.menu-movil a:focus-visible {
     color: var(--color-boton);
+
     text-decoration: underline;
 }
 
@@ -288,11 +384,86 @@ img {
 
 .boton:disabled {
     opacity: 0.6;
+
     cursor: not-allowed;
 }
 
 
-/* Hero 1 y Hero 2: Portada y Campaña Promocional*/
+/* Botón de presupuesto de la cabecera */
+
+.boton-cabecera {
+    white-space: nowrap;
+}
+
+
+/* Menú para tablet y móvil */
+
+.menu-movil {
+    display: none;
+}
+
+.menu-movil summary {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 2.75rem;
+    height: 2.75rem;
+
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+
+    color: var(--color-primario);
+
+    list-style: none;
+    cursor: pointer;
+}
+
+.menu-movil summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu-movil summary:hover {
+    background-color: var(--color-suave);
+}
+
+.menu-movil[open] summary {
+    background-color: var(--color-suave);
+}
+
+
+/* Contenido del menú desplegable */
+
+.menu-movil nav {
+    position: absolute;
+    z-index: 10;
+
+    top: 100%;
+    right: 0;
+
+    width: min(90vw, 20rem);
+
+    padding: 1rem 1.25rem;
+
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+
+    background-color: var(--color-blanco);
+
+    box-shadow: 0 6px 24px rgba(16, 57, 75, 0.15);
+}
+
+.menu-movil li:not(:last-child) {
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.menu-movil a {
+    padding: 0.75rem 0;
+}
+
+
+/* Hero 1 y Hero 2: portada y campaña promocional */
 
 .portada,
 .promocion {
@@ -329,8 +500,11 @@ img {
 }
 
 .portada .boton:hover,
-.promocion .boton:hover {
+.portada .boton:focus-visible,
+.promocion .boton:hover,
+.promocion .boton:focus-visible {
     background-color: var(--color-blanco);
+    color: var(--color-primario);
 }
 
 .portada a:focus-visible,
@@ -345,6 +519,7 @@ img {
     background-color: var(--color-blanco);
 }
 
+
 /* Formulario */
 
 .formulario {
@@ -353,6 +528,7 @@ img {
 
 .campo {
     margin-bottom: 1rem;
+
     min-width: 0;
 }
 
@@ -382,7 +558,8 @@ textarea {
 }
 
 input:focus,
-select:focus {
+select:focus,
+textarea:focus {
     border-color: var(--color-boton);
 }
 
@@ -394,6 +571,8 @@ fieldset {
     margin: 0;
     padding: 0;
 
+    min-width: 0;
+
     border: 0;
 }
 
@@ -404,7 +583,7 @@ legend {
 }
 
 
-/*Tarjetas o cards*/
+/* Tarjetas o cards */
 
 .tarjeta-viaje,
 .tarjeta-destino,
@@ -424,7 +603,7 @@ legend {
 }
 
 
-/* Etiqueta de los viajes */
+/* Etiquetas de los viajes */
 
 .etiqueta {
     display: inline-block;
@@ -441,7 +620,7 @@ legend {
 }
 
 
-/*Precio*/
+/* Precio */
 
 .precio {
     color: var(--color-primario);
@@ -453,7 +632,7 @@ legend {
 }
 
 
-/* Destinos y contacto*/
+/* Destinos y contacto */
 
 .destinos,
 .contacto {
@@ -494,6 +673,7 @@ legend {
 
 .pie ul {
     padding: 0;
+
     list-style: none;
 }
 
@@ -508,9 +688,56 @@ legend {
 .pie a:hover,
 .pie a:focus-visible {
     color: var(--color-acento);
+
     text-decoration: underline;
 }
 
 .pie a:focus-visible {
     outline-color: var(--color-acento);
+}
+
+
+/* Cabecera adaptada para tablet */
+
+@media (max-width: 64rem) {
+
+    .navegacion,
+    .boton-cabecera {
+        display: none;
+    }
+
+    .menu-movil {
+        display: block;
+    }
+
+}
+
+
+/* Cabecera adaptada para móvil */
+
+@media (max-width: 40rem) {
+
+    .franja-interior {
+        justify-content: center;
+
+        text-align: center;
+    }
+
+    .franja-atencion a {
+        display: none;
+    }
+
+    .cabecera-interior {
+        min-height: 4.2rem;
+    }
+
+    .marca {
+        font-size: 1.4rem;
+    }
+
+    .marca-icono {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
 }
