@@ -56,6 +56,7 @@ h3 {
     margin: 0 0 0.75rem;
 
     color: var(--color-primario);
+
     font-family: var(--fuente-titulos);
     line-height: 1.25;
 }
@@ -225,6 +226,7 @@ img {
     justify-content: space-between;
 
     padding: 0.35rem 0;
+
     gap: 1rem;
 }
 
@@ -248,6 +250,7 @@ img {
     align-items: center;
 
     min-height: 5.125rem;
+
     gap: 1rem;
 }
 
@@ -258,12 +261,15 @@ img {
     display: inline-flex;
 
     align-items: center;
+
     gap: 0.6rem;
 
     color: var(--color-primario);
+
     font-family: var(--fuente-titulos);
     font-size: 1.65rem;
     font-weight: 800;
+
     line-height: 1.1;
 
     flex-shrink: 0;
@@ -352,6 +358,7 @@ img {
 
     align-items: center;
     justify-content: center;
+
     gap: 0.5rem;
 
     padding: 0.8rem 1.3rem;
@@ -365,6 +372,7 @@ img {
     font-family: var(--fuente-texto);
     font-size: 1rem;
     font-weight: 600;
+
     line-height: 1.4;
 
     text-align: center;
@@ -418,6 +426,7 @@ img {
     color: var(--color-primario);
 
     list-style: none;
+
     cursor: pointer;
 }
 
@@ -438,6 +447,7 @@ img {
 
 .menu-movil nav {
     position: absolute;
+
     z-index: 10;
 
     top: 100%;
@@ -481,27 +491,39 @@ img {
     padding: 4rem 0;
 }
 
-/* Distribuición de Hero 1 */
+
+/* Distribución de Hero 1 */
 
 .portada-inicio {
     display: grid;
 
-    grid-template-columns: minmax(0, 48fr) minmax(0, 52fr);
+    grid-template-columns:
+        minmax(0, 48fr)
+        minmax(0, 52fr);
+
     grid-template-areas: "contenido imagen";
 
     min-height: 29.375rem;
+
     padding: 0;
 }
+
 
 /* Contenido de la portada Hero 1 */
 
 .portada-contenido {
     grid-area: contenido;
+
     align-self: center;
+
     min-width: 0;
+
     padding: 3.5rem 2rem 5.5rem;
-    padding-left: max(4vw,
-            calc((100vw - var(--ancho-maximo))/2));
+
+    padding-left: max(
+        4vw,
+        calc((100vw - var(--ancho-maximo)) / 2)
+    );
 }
 
 .portada-inicio h1 {
@@ -512,10 +534,12 @@ img {
     max-width: 36rem;
 }
 
+
 /* Imagen principal del Hero */
 
 .portada-imagen {
     grid-area: imagen;
+
     position: relative;
 
     min-width: 0;
@@ -526,6 +550,7 @@ img {
 
 .portada-imagen img {
     position: absolute;
+
     inset: 0;
 
     width: 100%;
@@ -539,11 +564,14 @@ img {
     position: absolute;
 
     inset: 0;
+
     content: "";
 
-    background: linear-gradient(90deg,
-            rgba(16, 57, 75, 0.25),
-            transparent 30%);
+    background: linear-gradient(
+        90deg,
+        rgba(16, 57, 75, 0.25),
+        transparent 30%
+    );
 
     pointer-events: none;
 }
@@ -590,14 +618,16 @@ img {
 
 .buscador {
     position: relative;
+
     z-index: 1;
 
     margin-top: -3.5rem;
+
     padding-bottom: 1.5rem;
 }
 
-/* Panel del buscador */
 
+/* Panel del buscador */
 
 .panel-buscador {
     padding: clamp(1rem, 2vw, 1.5rem);
@@ -612,8 +642,10 @@ img {
 
 .panel-buscador h2 {
     margin-bottom: 1rem;
+
     font-size: 1.25rem;
 }
+
 
 /* Estado hover */
 
@@ -621,17 +653,20 @@ img {
     background-color: var(--color-suave);
 }
 
-/* Categoría a seleccionar */
 
-.opcion-viaje input:checked+span {
+/* Categoría seleccionada */
+
+.opcion-viaje input:checked + span {
     background-color: var(--color-primario);
     color: var(--color-blanco);
 
     border-color: var(--color-primario);
 }
 
+
 /* Navegación con teclado */
-.opcion-viaje input:focus-visible+span {
+
+.opcion-viaje input:focus-visible + span {
     outline: 3px solid var(--color-primario);
     outline-offset: 3px;
 }
@@ -699,8 +734,8 @@ legend {
     font-weight: 600;
 }
 
-/* Ancho específico del formulario de búsqueda */
 
+/* Ancho específico del formulario de búsqueda */
 
 .formulario.formulario-buscador {
     max-width: none;
@@ -710,27 +745,36 @@ legend {
     margin-bottom: 1.25rem;
 }
 
-/* Distribución de Cabeceras de Producto */
+
+/* Distribución de cabeceras de producto */
 
 .opciones-viaje {
     display: flex;
+
     flex-wrap: wrap;
+
     gap: 0.5rem;
 }
 
 .opcion-viaje {
     position: relative;
+
     margin: 0;
+
     min-width: 0;
+
     cursor: pointer;
 }
 
-/* Ocultar visualmente el radio nativo o por defecto */
+
+/* Ocultar visualmente el radio nativo */
+
 .opcion-viaje input {
     position: absolute;
 
     width: 1px;
     height: 1px;
+
     opacity: 0;
 }
 
@@ -739,7 +783,9 @@ legend {
 
     align-items: center;
     justify-content: center;
+
     min-height: 2.75rem;
+
     padding: 0.45rem 0.8rem;
 
     background-color: var(--color-fondo);
@@ -752,19 +798,27 @@ legend {
     font-weight: 600;
 
     text-align: center;
+
     transition: background-color 0.2s ease;
 }
 
 
+/* Distribución de los campos del buscador */
+
 .campos-buscador {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr)) auto;
+
     align-items: end;
+
     gap: 1rem;
 }
 
 .campos-buscador .campo {
     margin-bottom: 0;
+
     min-width: 0;
 }
 
@@ -781,6 +835,7 @@ legend {
 
 .campos-buscador .boton {
     width: 100%;
+
     min-height: 3rem;
 }
 
@@ -788,7 +843,8 @@ legend {
     margin: 1rem 0 0;
 }
 
-/* Tarjetas o cards */
+
+/* Tarjetas o cards: estilos comunes */
 
 .tarjeta-viaje,
 .tarjeta-destino,
@@ -805,6 +861,166 @@ legend {
     border-radius: var(--radio);
 
     box-shadow: 0 3px 12px rgba(16, 57, 75, 0.06);
+}
+
+
+/* =========================================
+   SESIÓN 03.5 - CATÁLOGO DE VIAJES
+   ========================================= */
+
+
+/* Distribución del catálogo mediante Grid */
+
+.coleccion-viajes {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 1.25rem;
+}
+
+
+/* Tarjeta individual de viaje */
+
+.tarjeta-viaje {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+    max-width: none;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* Estado de foco de la tarjeta */
+
+.tarjeta-viaje:focus-within {
+    box-shadow: 0 8px 24px rgba(16, 57, 75, 0.16);
+}
+
+
+/* Imagen de la tarjeta */
+
+.tarjeta-imagen {
+    display: block;
+
+    flex-shrink: 0;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Contenido interior de la tarjeta */
+
+.tarjeta-contenido {
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 1.25rem;
+}
+
+
+/* Etiqueta de categoría dentro de la tarjeta */
+
+.tarjeta-contenido .etiqueta {
+    align-self: flex-start;
+
+    margin-bottom: 0.75rem;
+}
+
+
+/* Título del viaje */
+
+.tarjeta-contenido h3 {
+    margin-bottom: 0.5rem;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Localización del viaje */
+
+.ubicacion-viaje {
+    color: var(--color-texto-secundario);
+
+    font-size: 0.9rem;
+
+    margin-bottom: 0.75rem;
+}
+
+
+/* Duración del viaje */
+
+.duracion-viaje {
+    display: flex;
+
+    align-items: center;
+
+    gap: 0.4rem;
+
+    color: var(--color-texto-secundario);
+
+    font-size: 0.9rem;
+}
+
+.duracion-viaje .material-symbols-outlined {
+    color: var(--color-boton);
+
+    font-size: 1.2rem;
+}
+
+
+/* Descripción del producto turístico */
+
+.descripcion-viaje {
+    font-size: 0.95rem;
+
+    margin-bottom: 1.25rem;
+}
+
+
+/* Precio alineado en la parte inferior */
+
+.tarjeta-contenido .precio {
+    margin-top: auto;
+    margin-bottom: 1rem;
+}
+
+
+/* Botón de consulta del viaje */
+
+.tarjeta-contenido .boton {
+    width: 100%;
+
+    min-height: 2.75rem;
+}
+
+
+/* Nota situada después del catálogo */
+
+.coleccion-viajes + .nota {
+    margin-top: 1.25rem;
 }
 
 
@@ -836,12 +1052,180 @@ legend {
     font-weight: 700;
 }
 
-
 /* Destinos y contacto */
 
 .destinos,
 .contacto {
     background-color: var(--color-blanco);
+}
+
+
+/* Colección de destinos destacados */
+
+.coleccion-destinos {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 1.25rem;
+
+    margin-top: 1.5rem;
+}
+
+
+/* Tarjeta individual de destino */
+
+.tarjeta-destino {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+    max-width: none;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+}
+
+
+/* Posicionamiento del enlace en la tarjeta */
+
+.destino-enlace {
+    position: relative;
+
+    isolation: isolate;
+
+    display: flex;
+
+    flex: 1;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    min-height: 15rem;
+
+    padding: 1.25rem;
+
+    overflow: hidden;
+
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+
+/* Imagen de fondo del destino */
+
+.destino-imagen {
+    position: absolute;
+
+    z-index: 0;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Degradado de la imagen del destino */
+
+.destino-enlace::after {
+    content: "";
+
+    position: absolute;
+
+    z-index: 1;
+
+    inset: 0;
+
+    background: linear-gradient(
+        0deg,
+        rgba(16, 57, 75, 0.98) 0%,
+        rgba(16, 57, 75, 0.88) 45%,
+        rgba(16, 57, 75, 0.28) 100%
+    );
+
+    pointer-events: none;
+}
+
+
+/* Contenido superpuesto del destino */
+
+.destino-contenido {
+    position: relative;
+
+    z-index: 2;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Título del destino */
+
+.destino-contenido h3 {
+    color: var(--color-blanco);
+
+    font-size: 1.4rem;
+
+    margin-bottom: 0.5rem;
+}
+
+
+/* Descripción del destino */
+
+.destino-contenido p {
+    color: var(--color-blanco);
+
+    font-size: 0.9rem;
+
+    margin-bottom: 0.75rem;
+}
+
+
+/* Enlace para consultar la propuesta */
+
+.destino-accion {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 0.35rem;
+
+    color: var(--color-acento);
+
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.destino-accion .material-symbols-outlined {
+    font-size: 1.2rem;
+}
+
+
+/* Estados de interacción del destino */
+
+.destino-enlace:hover,
+.destino-enlace:focus-visible {
+    color: var(--color-blanco);
+
+    text-decoration: none;
+}
+
+.destino-enlace:hover h3,
+.destino-enlace:focus-visible h3 {
+    text-decoration: underline;
+}
+
+.destino-enlace:focus-visible {
+    outline: 3px solid var(--color-acento);
+    outline-offset: -5px;
 }
 
 
@@ -851,6 +1235,7 @@ legend {
     margin-bottom: 0.75rem;
 
     color: var(--color-boton);
+
     font-size: 2rem;
 }
 
@@ -902,10 +1287,16 @@ legend {
 }
 
 
-/* Cabecera adaptada para tablet */
-/* Adaptación para tablet */
+/* =========================================
+   MEDIA QUERIES - TABLET
+   ========================================= */
+
+
+/* Adaptación para tablet: hasta 1024px */
 
 @media (max-width: 64rem) {
+
+    /* Cabecera */
 
     .navegacion,
     .boton-cabecera {
@@ -947,12 +1338,39 @@ legend {
             repeat(2, minmax(0, 1fr));
     }
 
+
+    /* Catálogo de viajes: dos columnas */
+
+    .coleccion-viajes {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    /* Catálogo de destinos: dos columnas */
+
+    .coleccion-destinos {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .destino-enlace {
+        min-height: 13.5rem;
+    }
+
 }
 
 
-/* Cabecera adaptada para móvil */
+/* =========================================
+   MEDIA QUERIES - MÓVIL
+   ========================================= */
+
+
+/* Adaptación para móvil: hasta 640px */
 
 @media (max-width: 40rem) {
+
+    /* Cabecera */
 
     .franja-interior {
         justify-content: center;
@@ -977,12 +1395,15 @@ legend {
         height: 2.5rem;
     }
 
-    /* Portada que pasa a 1 columna */
+
+    /* Portada que pasa a una columna */
 
     .portada-inicio {
         grid-template-columns: minmax(0, 1fr);
 
-        grid-template-areas: "imagen" "contenido";
+        grid-template-areas:
+            "imagen"
+            "contenido";
 
         min-height: 0;
     }
@@ -1000,15 +1421,19 @@ legend {
     }
 
     .portada-imagen::after {
-        background: linear-gradient(0deg,
-                rgba(16, 57, 75, 0.2),
-                transparent 40%);
+        background: linear-gradient(
+            0deg,
+            rgba(16, 57, 75, 0.2),
+            transparent 40%
+        );
     }
+
 
     /* Adaptación del buscador */
 
     .buscador {
         margin-top: -1.5rem;
+
         padding-bottom: 1rem;
     }
 
@@ -1022,18 +1447,98 @@ legend {
 
     .opciones-viaje {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
         gap: 0.5rem;
     }
 
     .opcion-viaje span {
         font-size: 0.85rem;
+
         padding: 0.4rem;
     }
 
     .campos-buscador {
         grid-template-columns: minmax(0, 1fr);
+
         gap: 0.85rem;
+    }
+
+
+    /* Adaptación del catálogo de viajes */
+
+    .coleccion-viajes {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 1rem;
+    }
+
+    .tarjeta-contenido {
+        padding: 1rem;
+    }
+
+
+    /* Adaptación del catálogo de destinos */
+
+    .coleccion-destinos {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 0.75rem;
+    }
+
+    .destino-enlace {
+        min-height: 12rem;
+
+        padding: 0.75rem;
+    }
+
+    .destino-enlace::after {
+        background: linear-gradient(
+            0deg,
+            rgba(16, 57, 75, 0.98),
+            rgba(16, 57, 75, 0.72)
+        );
+    }
+
+    .destino-contenido h3 {
+        font-size: 1.1rem;
+    }
+
+    .destino-contenido p,
+    .destino-accion {
+        font-size: 0.85rem;
+    }
+
+}
+
+
+/* Interacción de las tarjetas con ratón */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .tarjeta-viaje:hover {
+        transform: translateY(-0.25rem);
+
+        box-shadow: 0 8px 24px rgba(16, 57, 75, 0.16);
+    }
+
+}
+
+
+/* Accesibilidad: movimiento reducido en el catálogo */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tarjeta-viaje,
+    .tarjeta-contenido .boton {
+        transition: none;
+    }
+
+    .tarjeta-viaje:hover {
+        transform: none;
     }
 
 }
