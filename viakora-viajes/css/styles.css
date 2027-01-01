@@ -481,6 +481,76 @@ img {
     padding: 4rem 0;
 }
 
+/* Distribuición de Hero 1 */
+
+.portada-inicio {
+    display: grid;
+
+    grid-template-columns: minmax(0, 48fr) minmax(0, 52fr);
+    grid-template-areas: "contenido imagen";
+    min-height: 29.375rem;
+    padding: 0;
+}
+
+/* Contenido de la portada Hero 1 */
+
+.portada-contenido {
+    grid-area: contenido;
+    align-self: center;
+    min-width: 0;
+    padding: 3.5rem 2rem 5.5rem;
+    padding-left: max(
+        4vw,
+        calc((10vw - var(--ancho-maximo))/2)
+    );
+}
+
+.portada-inicio h1 {
+    max-width: 38rem;
+}
+
+.portada-inicio .descripcion-portada {
+    max-width: 36rem;
+}
+
+/* Imagen principal del Hero */
+
+.portada-imagen {
+    grid-area: imagen;
+    position: relative;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+.portada-imagen img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+.portada-imagen::after {
+    position: absolute;
+
+    inset: 0;
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        rgba(16, 57, 75, 0.25),
+        transparent 30%
+    );
+
+    pointer-events: none;
+}
+
 .portada h1,
 .promocion h2 {
     color: var(--color-blanco);
@@ -716,6 +786,21 @@ legend {
         display: block;
     }
 
+    /* Distribuición de la Portada */
+
+    .portada-inicio {
+        grid-template-columns: minmax(0, 53fr) min(0, 47fr);
+    }
+
+    .portada-contenido {
+        padding-top: 3rem;
+        padding-right: 1.5rem;
+        padding-bottom: 4.5rem;
+    }
+
+    .portada-inicio .descripcion-portada {
+        font-size: 1rem;
+    }
 }
 
 
@@ -746,4 +831,33 @@ legend {
         height: 2.5rem;
     }
 
+    /* Portada que pasa a 1 columna */
+
+    .portada-inicio {
+        grid-template-columns: minmax(0, 1fr);
+
+        grid-template-areas: "imagen" "contenido";
+
+        min-height: 0;
+    }
+
+    .portada-imagen {
+        min-height: 15.625rem;
+    }
+
+    .portada-contenido {
+        padding: 2rem 4vw 3.5rem;
+    }
+
+    .portada-inicio h1 {
+        font-size: clamp(2rem, 8vw, 2.5rem);
+    }
+
+    .portada-imagen::after {
+        background: linear-gradient(
+            0deg,
+            rgba(16, 57, 75, 0.2),
+            transparent 40%
+        );
+    }
 }
