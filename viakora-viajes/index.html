@@ -5,10 +5,11 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="ViaKora Viajes. Descubre destinos,
-        circuitos y experiencias para tu próximo viaje.">
+    <meta name="description"
+        content="ViaKora Viajes. Descubre destinos, circuitos y experiencias para tu próximo viaje.">
 
     <title>ViaKora Viajes | El mundo te está esperando</title>
 
@@ -52,7 +53,8 @@
 
             <!-- Marca de ViaKora -->
 
-            <a class="marca" href="#inicio" aria-label="ViaKora Viajes, inicio">
+            <a class="marca" href="#inicio"
+                aria-label="ViaKora Viajes, inicio">
 
                 <span class="marca-icono" aria-hidden="true">
                     V
@@ -68,7 +70,8 @@
 
             <!-- Menú de escritorio -->
 
-            <nav class="navegacion" aria-label="Navegación principal">
+            <nav class="navegacion"
+                aria-label="Navegación principal">
 
                 <ul>
 
@@ -114,7 +117,8 @@
 
                 <summary aria-label="Menú de navegación">
 
-                    <span class="material-symbols-outlined" aria-hidden="true">
+                    <span class="material-symbols-outlined"
+                        aria-hidden="true">
                         menu
                     </span>
 
@@ -165,15 +169,20 @@
     </header>
 
 
+    <!-- Contenido principal -->
+
     <main id="contenido" tabindex="-1">
 
-        <!-- Hero Principal -->
 
-        <section class="portada portada-inicio" aria-labelledby="titulo-portada">
+        <!-- Hero principal -->
+
+        <section class="portada portada-inicio"
+            aria-labelledby="titulo-portada">
 
             <!-- Contenido de la portada -->
 
             <div class="portada-contenido">
+
                 <p class="sobretitulo">
                     Viajes que dejan huella
                 </p>
@@ -183,81 +192,151 @@
                 </h1>
 
                 <p class="descripcion-portada">
-                    Explora nuevos destinos, crea recuerdos y viaja con la tranquilidad de contar con expertos.
+                    y viaja con la tranquilidad de contar
+                    con expertos.
+                    Explora nuevos destinos, crea recuerdos
                 </p>
 
                 <a class="boton" href="#buscador">
+
                     Explorar viajes
 
-                    <span class="material-symbols-outlined" aria-hidden="true">
-                        arrow_forward</span>
+                    <span class="material-symbols-outlined"
+                        aria-hidden="true">
+                        arrow_forward
+                    </span>
+
                 </a>
-            
+
             </div>
+
 
             <!-- Imagen principal -->
+
             <div class="portada-imagen">
+
                 <img src="img/caribe.jpg"
-                alt="Vista aérea de una playa del caribe con palmeras"
-                width="3000"
-                height="1688" 
-            
+                    alt="Vista aérea de una playa del Caribe con palmeras"
+                    width="3000"
+                    height="1688">
+
             </div>
 
-            </section>
+        </section>
 
-            <!-- Buscador de viajes -->
 
-            <section id="buscador" class="seccion buscador">
+        <!-- Buscador de viajes -->
 
-                <div class="contenedor">
+        <section id="buscador" class="buscador"
+            aria-labelledby="titulo-buscador">
 
-                    <h2>Encuentra tu próximo viaje</h2>
+            <div class="contenedor panel-buscador">
 
-                    <form class="formulario" action="index.html#viajes" method="get">
+                <h2 id="titulo-buscador">
+                    Encuentra tu próximo viaje
+                </h2>
 
-                        <div class="campo">
 
-                            <label for="tipo-viaje">
-                                Tipo de viaje
+                <form class="formulario formulario-buscador"
+                    action="index.html#viajes"
+                    method="get">
+
+
+                    <!-- Selección del tipo de viaje -->
+
+                    <fieldset class="tipos-viaje">
+
+                        <legend>Tipo de viaje</legend>
+
+                        <div class="opciones-viaje">
+
+                            <label class="opcion-viaje">
+
+                                <input type="radio"
+                                    name="tipo"
+                                    value="paquetes"
+                                    checked>
+
+                                <span>Paquetes</span>
+
                             </label>
 
-                            <select id="tipo-viaje" name="tipo">
 
-                                <option value="paquetes">
-                                    Paquetes
-                                </option>
+                            <label class="opcion-viaje">
 
-                                <option value="vuelos">
-                                    Vuelos
-                                </option>
+                                <input type="radio"
+                                    name="tipo"
+                                    value="vuelos">
 
-                                <option value="hoteles">
-                                    Hoteles
-                                </option>
+                                <span>Vuelos</span>
 
-                                <option value="vuelo-hotel">
-                                    Vuelo + hotel
-                                </option>
+                            </label>
 
-                                <option value="circuitos">
-                                    Circuitos
-                                </option>
 
-                                <option value="actividades">
-                                    Actividades
-                                </option>
+                            <label class="opcion-viaje">
 
-                            </select>
+                                <input type="radio"
+                                    name="tipo"
+                                    value="hoteles">
+
+                                <span>Hoteles</span>
+
+                            </label>
+
+
+                            <label class="opcion-viaje">
+
+                                <input type="radio"
+                                    name="tipo"
+                                    value="vuelo-hotel">
+
+                                <span>Vuelo + hotel</span>
+
+                            </label>
+
+
+                            <label class="opcion-viaje">
+
+                                <input type="radio"
+                                    name="tipo"
+                                    value="circuitos">
+
+                                <span>Circuitos</span>
+
+                            </label>
+
+
+                            <label class="opcion-viaje">
+
+                                <input type="radio"
+                                    name="tipo"
+                                    value="actividades">
+
+                                <span>Actividades</span>
+
+                            </label>
 
                         </div>
 
+                    </fieldset>
+
+
+                    <!-- Campos principales del buscador -->
+
+                    <div class="campos-buscador">
+
+
+                        <!-- Destino -->
 
                         <div class="campo">
 
-                            <label for="destino">Destino</label>
+                            <label for="destino">
+                                Destino
+                            </label>
 
-                            <select id="destino" name="destino" required>
+                            <select id="destino"
+                                name="destino"
+                                required>
 
                                 <option value="">
                                     Elige un destino
@@ -284,20 +363,28 @@
                         </div>
 
 
+                        <!-- Fecha de salida -->
+
                         <div class="campo">
 
                             <label for="fecha">
                                 Fecha de salida
                             </label>
 
-                            <input type="date" id="fecha" name="fecha">
+                            <input type="date"
+                                id="fecha"
+                                name="fecha">
 
                         </div>
 
 
+                        <!-- Número de viajeros -->
+
                         <div class="campo">
 
-                            <label for="viajeros">Viajeros</label>
+                            <label for="viajeros">
+                                Viajeros
+                            </label>
 
                             <select id="viajeros" name="viajeros">
 
@@ -322,9 +409,12 @@
                         </div>
 
 
+                        <!-- Botón de búsqueda -->
+
                         <button class="boton" type="submit">
 
-                            <span class="material-symbols-outlined" aria-hidden="true">
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
                                 search
                             </span>
 
@@ -332,431 +422,446 @@
 
                         </button>
 
-                        <p class="nota">
-                            Buscador de demostración.
-                            El catálogo todavía no aplica filtros.
+                    </div>
+
+
+                    <p class="nota">
+                        Buscador de demostración.
+                        El catálogo todavía no aplica filtros.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- Selección de viajes destacados -->
+
+        <section id="viajes" class="seccion">
+
+            <div class="contenedor">
+
+                <p class="sobretitulo">
+                    Selección ViaKora
+                </p>
+
+                <h2>Viajes destacados</h2>
+
+                <p class="introduccion">
+                    Descubre nuestras propuestas
+                    para tu próxima aventura.
+                </p>
+
+
+                <div class="coleccion-viajes">
+
+
+                    <!-- Viaje a Punta Cana -->
+
+                    <article class="tarjeta-viaje">
+
+                        <p class="etiqueta">Caribe</p>
+
+                        <h3>Punta Cana, sin prisas</h3>
+
+                        <p>República Dominicana</p>
+
+                        <p>
+
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
+                                calendar_month
+                            </span>
+
+                            8 días / 7 noches
+
                         </p>
 
-                    </form>
+                        <p>
+                            Playas de arena blanca,
+                            aguas turquesas y descanso
+                            junto al mar.
+                        </p>
 
-                </div>
+                        <p class="precio">
+                            Desde <strong>899 €</strong>
+                        </p>
 
-            </section>
+                        <a class="boton" href="#contacto">
+                            Consultar viaje
+                        </a>
 
+                    </article>
 
-            <!-- Selección de viajes destacados -->
 
-            <section id="viajes" class="seccion">
+                    <!-- Viaje a Grecia -->
 
-                <div class="contenedor">
+                    <article class="tarjeta-viaje">
 
-                    <p class="sobretitulo">
-                        Selección ViaKora
-                    </p>
+                        <p class="etiqueta">Europa</p>
 
-                    <h2>Viajes destacados</h2>
+                        <h3>Islas griegas</h3>
 
-                    <p class="introduccion">
-                        Descubre nuestras propuestas
-                        para tu próxima aventura.
-                    </p>
+                        <p>Grecia</p>
 
+                        <p>
 
-                    <div class="coleccion-viajes">
-
-                        <!-- Viaje a Punta Cana -->
-
-                        <article class="tarjeta-viaje">
-
-                            <p class="etiqueta">Caribe</p>
-
-                            <h3>Punta Cana, sin prisas</h3>
-
-                            <p>República Dominicana</p>
-
-                            <p>
-
-                                <span class="material-symbols-outlined" aria-hidden="true">
-                                    calendar_month
-                                </span>
-
-                                8 días / 7 noches
-
-                            </p>
-
-                            <p>
-                                Playas de arena blanca,
-                                aguas turquesas y descanso
-                                junto al mar.
-                            </p>
-
-                            <p class="precio">
-                                Desde <strong>899 €</strong>
-                            </p>
-
-                            <a class="boton" href="#contacto">
-                                Consultar viaje
-                            </a>
-
-                        </article>
-
-
-                        <!-- Viaje a Grecia -->
-
-                        <article class="tarjeta-viaje">
-
-                            <p class="etiqueta">Europa</p>
-
-                            <h3>Islas griegas</h3>
-
-                            <p>Grecia</p>
-
-                            <p>
-
-                                <span class="material-symbols-outlined" aria-hidden="true">
-                                    calendar_month
-                                </span>
-
-                                8 días / 7 noches
-
-                            </p>
-
-                            <p>
-                                Pueblos blancos, paisajes
-                                mediterráneos y atardeceres
-                                inolvidables.
-                            </p>
-
-                            <p class="precio">
-                                Desde <strong>749 €</strong>
-                            </p>
-
-                            <a class="boton" href="#contacto">
-                                Consultar viaje
-                            </a>
-
-                        </article>
-
-
-                        <!-- Viaje a Japón -->
-
-                        <article class="tarjeta-viaje">
-
-                            <p class="etiqueta">Asia</p>
-
-                            <h3>Japón esencial</h3>
-
-                            <p>Japón</p>
-
-                            <p>
-
-                                <span class="material-symbols-outlined" aria-hidden="true">
-                                    calendar_month
-                                </span>
-
-                                11 días / 9 noches
-
-                            </p>
-
-                            <p>
-                                Un recorrido entre templos,
-                                ciudades modernas y la tradición
-                                japonesa.
-                            </p>
-
-                            <p class="precio">
-                                Desde <strong>2.190 €</strong>
-                            </p>
-
-                            <a class="boton" href="#contacto">
-                                Consultar viaje
-                            </a>
-
-                        </article>
-
-
-                        <!-- Viaje a Marruecos -->
-
-                        <article class="tarjeta-viaje">
-
-                            <p class="etiqueta">África</p>
-
-                            <h3>Marruecos, rutas y dunas</h3>
-
-                            <p>Marruecos</p>
-
-                            <p>
-
-                                <span class="material-symbols-outlined" aria-hidden="true">
-                                    calendar_month
-                                </span>
-
-                                7 días / 6 noches
-
-                            </p>
-
-                            <p>
-                                Ciudades imperiales,
-                                mercados tradicionales y
-                                paisajes del desierto.
-                            </p>
-
-                            <p class="precio">
-                                Desde <strong>649 €</strong>
-                            </p>
-
-                            <a class="boton" href="#contacto">
-                                Consultar viaje
-                            </a>
-
-                        </article>
-
-                    </div>
-
-
-                    <p class="nota">
-                        Productos y precios ilustrativos
-                        utilizados para esta práctica académica.
-                    </p>
-
-                </div>
-
-            </section>
-
-
-            <!-- Destinos -->
-
-            <section id="destinos" class="seccion destinos">
-
-                <div class="contenedor">
-
-                    <p class="sobretitulo">
-                        Descubre el mundo
-                    </p>
-
-                    <h2>¿A dónde quieres viajar?</h2>
-
-
-                    <div class="coleccion-destinos">
-
-                        <article class="tarjeta-destino">
-
-                            <h3>Caribe</h3>
-
-                            <p>
-                                Playas, naturaleza y descanso.
-                            </p>
-
-                        </article>
-
-
-                        <article class="tarjeta-destino">
-
-                            <h3>Europa</h3>
-
-                            <p>
-                                Historia, cultura y gastronomía.
-                            </p>
-
-                        </article>
-
-
-                        <article class="tarjeta-destino">
-
-                            <h3>Asia</h3>
-
-                            <p>
-                                Tradición y nuevas experiencias.
-                            </p>
-
-                        </article>
-
-
-                        <article class="tarjeta-destino">
-
-                            <h3>África</h3>
-
-                            <p>
-                                Naturaleza y paisajes únicos.
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-
-            <!-- Campaña promocional -->
-
-            <section id="ofertas" class="seccion promocion">
-
-                <div class="contenedor">
-
-                    <p class="sobretitulo">
-                        Inspiración viajera
-                    </p>
-
-                    <h2>Islandia, una aventura diferente</h2>
-
-                    <p>
-                        Descubre cascadas, glaciares,
-                        volcanes y paisajes que parecen
-                        de otro planeta.
-                    </p>
-
-                    <a class="boton" href="#contacto">
-                        Descubrir Islandia
-                    </a>
-
-                </div>
-
-            </section>
-
-
-            <!-- Ventajas de viajar con ViaKora -->
-
-            <section id="nosotros" class="seccion">
-
-                <div class="contenedor">
-
-                    <p class="sobretitulo">
-                        Viaja con nosotros
-                    </p>
-
-                    <h2>¿Por qué elegir ViaKora?</h2>
-
-
-                    <div class="ventajas">
-
-                        <article class="ventaja">
-
-                            <span class="material-symbols-outlined" aria-hidden="true">
-                                support_agent
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
+                                calendar_month
                             </span>
 
-                            <h3>Atención personalizada</h3>
+                            8 días / 7 noches
 
-                            <p>
-                                Te ayudamos a encontrar
-                                el viaje que mejor se adapta
-                                a tus necesidades.
-                            </p>
+                        </p>
 
-                        </article>
+                        <p>
+                            Pueblos blancos, paisajes
+                            mediterráneos y atardeceres
+                            inolvidables.
+                        </p>
+
+                        <p class="precio">
+                            Desde <strong>749 €</strong>
+                        </p>
+
+                        <a class="boton" href="#contacto">
+                            Consultar viaje
+                        </a>
+
+                    </article>
 
 
-                        <article class="ventaja">
+                    <!-- Viaje a Japón -->
 
-                            <span class="material-symbols-outlined" aria-hidden="true">
-                                travel_explore
+                    <article class="tarjeta-viaje">
+
+                        <p class="etiqueta">Asia</p>
+
+                        <h3>Japón esencial</h3>
+
+                        <p>Japón</p>
+
+                        <p>
+
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
+                                calendar_month
                             </span>
 
-                            <h3>Experiencia viajera</h3>
+                            11 días / 9 noches
 
-                            <p>
-                                Seleccionamos destinos
-                                y experiencias pensando
-                                en cada viajero.
-                            </p>
+                        </p>
 
-                        </article>
+                        <p>
+                            Un recorrido entre templos,
+                            ciudades modernas y la tradición
+                            japonesa.
+                        </p>
+
+                        <p class="precio">
+                            Desde <strong>2.190 €</strong>
+                        </p>
+
+                        <a class="boton" href="#contacto">
+                            Consultar viaje
+                        </a>
+
+                    </article>
 
 
-                        <article class="ventaja">
+                    <!-- Viaje a Marruecos -->
 
-                            <span class="material-symbols-outlined" aria-hidden="true">
-                                verified_user
+                    <article class="tarjeta-viaje">
+
+                        <p class="etiqueta">África</p>
+
+                        <h3>Marruecos, rutas y dunas</h3>
+
+                        <p>Marruecos</p>
+
+                        <p>
+
+                            <span class="material-symbols-outlined"
+                                aria-hidden="true">
+                                calendar_month
                             </span>
 
-                            <h3>Acompañamiento</h3>
+                            7 días / 6 noches
 
-                            <p>
-                                Antes, durante y después
-                                de tu viaje.
-                            </p>
+                        </p>
 
-                        </article>
+                        <p>
+                            Ciudades imperiales,
+                            mercados tradicionales y
+                            paisajes del desierto.
+                        </p>
 
-                    </div>
+                        <p class="precio">
+                            Desde <strong>649 €</strong>
+                        </p>
 
-                </div>
+                        <a class="boton" href="#contacto">
+                            Consultar viaje
+                        </a>
 
-            </section>
-
-
-            <!-- Contacto -->
-
-            <section id="contacto" class="seccion contacto">
-
-                <div class="contenedor">
-
-                    <h2>Planifica tu próxima aventura</h2>
-
-                    <p>
-                        Cuéntanos qué tipo de viaje
-                        tienes en mente.
-                    </p>
-
-                    <p class="nota">
-                        El formulario de solicitud de presupuesto
-                        estará disponible en una próxima sesión.
-                    </p>
+                    </article>
 
                 </div>
 
-            </section>
+
+                <p class="nota">
+                    Productos y precios ilustrativos
+                    utilizados para esta práctica académica.
+                </p>
+
+            </div>
+
+        </section>
 
 
-            <!-- Newsletter -->
+        <!-- Destinos -->
 
-            <section class="seccion newsletter" aria-labelledby="titulo-newsletter">
+        <section id="destinos" class="seccion destinos">
 
-                <div class="contenedor">
+            <div class="contenedor">
 
-                    <h2 id="titulo-newsletter">
-                        Recibe inspiración para viajar
-                    </h2>
+                <p class="sobretitulo">
+                    Descubre el mundo
+                </p>
 
-                    <p>
-                        Descubre novedades, destinos
-                        y experiencias ViaKora.
-                    </p>
+                <h2>¿A dónde quieres viajar?</h2>
 
 
-                    <form class="formulario">
+                <div class="coleccion-destinos">
 
-                        <fieldset disabled>
+                    <article class="tarjeta-destino">
 
-                            <legend>Suscripción</legend>
+                        <h3>Caribe</h3>
 
-                            <div class="campo">
+                        <p>
+                            Playas, naturaleza y descanso.
+                        </p>
 
-                                <label for="correo">
-                                    Correo electrónico
-                                </label>
+                    </article>
 
-                                <input type="email" id="correo" name="correo" placeholder="tu@email.com">
 
-                            </div>
+                    <article class="tarjeta-destino">
 
-                            <button class="boton" type="submit">
-                                Suscribirme
-                            </button>
+                        <h3>Europa</h3>
 
-                        </fieldset>
+                        <p>
+                            Historia, cultura y gastronomía.
+                        </p>
 
-                    </form>
+                    </article>
 
-                    <p class="nota">
-                        Suscripción pendiente de implementación.
-                    </p>
+
+                    <article class="tarjeta-destino">
+
+                        <h3>Asia</h3>
+
+                        <p>
+                            Tradición y nuevas experiencias.
+                        </p>
+
+                    </article>
+
+
+                    <article class="tarjeta-destino">
+
+                        <h3>África</h3>
+
+                        <p>
+                            Naturaleza y paisajes únicos.
+                        </p>
+
+                    </article>
 
                 </div>
 
-            </section>
+            </div>
+
+        </section>
+
+
+        <!-- Campaña promocional -->
+
+        <section id="ofertas" class="seccion promocion">
+
+            <div class="contenedor">
+
+                <p class="sobretitulo">
+                    Inspiración viajera
+                </p>
+
+                <h2>Islandia, una aventura diferente</h2>
+
+                <p>
+                    Descubre cascadas, glaciares,
+                    volcanes y paisajes que parecen
+                    de otro planeta.
+                </p>
+
+                <a class="boton" href="#contacto">
+                    Descubrir Islandia
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Ventajas de viajar con ViaKora -->
+
+        <section id="nosotros" class="seccion">
+
+            <div class="contenedor">
+
+                <p class="sobretitulo">
+                    Viaja con nosotros
+                </p>
+
+                <h2>¿Por qué elegir ViaKora?</h2>
+
+
+                <div class="ventajas">
+
+                    <article class="ventaja">
+
+                        <span class="material-symbols-outlined"
+                            aria-hidden="true">
+                            support_agent
+                        </span>
+
+                        <h3>Atención personalizada</h3>
+
+                        <p>
+                            Te ayudamos a encontrar
+                            el viaje que mejor se adapta
+                            a tus necesidades.
+                        </p>
+
+                    </article>
+
+
+                    <article class="ventaja">
+
+                        <span class="material-symbols-outlined"
+                            aria-hidden="true">
+                            travel_explore
+                        </span>
+
+                        <h3>Experiencia viajera</h3>
+
+                        <p>
+                            Seleccionamos destinos
+                            y experiencias pensando
+                            en cada viajero.
+                        </p>
+
+                    </article>
+
+
+                    <article class="ventaja">
+
+                        <span class="material-symbols-outlined"
+                            aria-hidden="true">
+                            verified_user
+                        </span>
+
+                        <h3>Acompañamiento</h3>
+
+                        <p>
+                            Antes, durante y después
+                            de tu viaje.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contacto -->
+
+        <section id="contacto" class="seccion contacto">
+
+            <div class="contenedor">
+
+                <h2>Planifica tu próxima aventura</h2>
+
+                <p>
+                    Cuéntanos qué tipo de viaje
+                    tienes en mente.
+                </p>
+
+                <p class="nota">
+                    El formulario de solicitud de presupuesto
+                    estará disponible en una próxima sesión.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Newsletter -->
+
+        <section class="seccion newsletter"
+            aria-labelledby="titulo-newsletter">
+
+            <div class="contenedor">
+
+                <h2 id="titulo-newsletter">
+                    Recibe inspiración para viajar
+                </h2>
+
+                <p>
+                    Descubre novedades, destinos
+                    y experiencias ViaKora.
+                </p>
+
+
+                <form class="formulario">
+
+                    <fieldset disabled>
+
+                        <legend>Suscripción</legend>
+
+                        <div class="campo">
+
+                            <label for="correo">
+                                Correo electrónico
+                            </label>
+
+                            <input type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="tu@email.com">
+
+                        </div>
+
+                        <button class="boton" type="submit">
+                            Suscribirme
+                        </button>
+
+                    </fieldset>
+
+                </form>
+
+                <p class="nota">
+                    Suscripción pendiente de implementación.
+                </p>
+
+            </div>
+
+        </section>
 
     </main>
 
