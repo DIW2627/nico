@@ -482,7 +482,7 @@ img {
 /* Hero 1 y Hero 2: portada y campaña promocional */
 
 .portada,
-.promocion {
+.promocion-panel {
     background-color: var(--color-primario);
     color: var(--color-blanco);
 }
@@ -498,8 +498,7 @@ img {
     display: grid;
 
     grid-template-columns:
-        minmax(0, 48fr)
-        minmax(0, 52fr);
+        minmax(0, 48fr) minmax(0, 52fr);
 
     grid-template-areas: "contenido imagen";
 
@@ -520,10 +519,8 @@ img {
 
     padding: 3.5rem 2rem 5.5rem;
 
-    padding-left: max(
-        4vw,
-        calc((100vw - var(--ancho-maximo)) / 2)
-    );
+    padding-left: max(4vw,
+            calc((100vw - var(--ancho-maximo)) / 2));
 }
 
 .portada-inicio h1 {
@@ -567,11 +564,9 @@ img {
 
     content: "";
 
-    background: linear-gradient(
-        90deg,
-        rgba(16, 57, 75, 0.25),
-        transparent 30%
-    );
+    background: linear-gradient(90deg,
+            rgba(16, 57, 75, 0.25),
+            transparent 30%);
 
     pointer-events: none;
 }
@@ -656,7 +651,7 @@ img {
 
 /* Categoría seleccionada */
 
-.opcion-viaje input:checked + span {
+.opcion-viaje input:checked+span {
     background-color: var(--color-primario);
     color: var(--color-blanco);
 
@@ -666,7 +661,7 @@ img {
 
 /* Navegación con teclado */
 
-.opcion-viaje input:focus-visible + span {
+.opcion-viaje input:focus-visible+span {
     outline: 3px solid var(--color-primario);
     outline-offset: 3px;
 }
@@ -863,12 +858,6 @@ legend {
     box-shadow: 0 3px 12px rgba(16, 57, 75, 0.06);
 }
 
-
-/* =========================================
-   SESIÓN 03.5 - CATÁLOGO DE VIAJES
-   ========================================= */
-
-
 /* Distribución del catálogo mediante Grid */
 
 .coleccion-viajes {
@@ -1019,7 +1008,7 @@ legend {
 
 /* Nota situada después del catálogo */
 
-.coleccion-viajes + .nota {
+.coleccion-viajes+.nota {
     margin-top: 1.25rem;
 }
 
@@ -1145,12 +1134,10 @@ legend {
 
     inset: 0;
 
-    background: linear-gradient(
-        0deg,
-        rgba(16, 57, 75, 0.98) 0%,
-        rgba(16, 57, 75, 0.88) 45%,
-        rgba(16, 57, 75, 0.28) 100%
-    );
+    background: linear-gradient(0deg,
+            rgba(16, 57, 75, 0.98) 0%,
+            rgba(16, 57, 75, 0.88) 45%,
+            rgba(16, 57, 75, 0.28) 100%);
 
     pointer-events: none;
 }
@@ -1229,6 +1216,85 @@ legend {
 }
 
 
+/* Distribuicón campaña promocional */
+
+.promocion-panel {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 49fr) minmax(0, 51fr);
+
+    grid-template-areas: "imagen contenido";
+
+    max-width: 82rem;
+    min-height: 19.375rem;
+
+    border-radius: 0.875rem;
+
+    overflow: hidden;
+}
+
+
+/* Imagen de la campaña promocionalk */
+
+.promocion-imagen {
+    grid-area: imagen;
+    min-width: 0;
+    background-image: url("../img/islandia.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Distribuición contenido de la campaña */
+
+.promocion-contenido {
+    grid-area: contenido;
+
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+
+    min-width: 0;
+    padding: 1.75rem;
+
+}
+
+/* Etiqueta de la campaña */
+
+.promocion-contenido .sobretitulo {
+    font-size: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+/* Titulo principal de la campaña */
+.promocion-contenido h2 {
+    font-size: clamp(1.7rem, 2.4vw, 2.125rem);
+    margin-bottom: 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+/* Descripción de la campaña */
+
+.promocion-descripcion {
+    font-size: 0.9375rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Botón CTA */
+
+.promocion-contenido .boton {
+    align-self: flex-start;
+
+    width: min(100%, 12.5rem);
+    min-height: 2.875rem;
+
+    border-radius: 0.5rem;
+    font-size: 0.9375rem;
+}
+
 /* Ventajas de la agencia */
 
 .ventaja .material-symbols-outlined {
@@ -1238,7 +1304,6 @@ legend {
 
     font-size: 2rem;
 }
-
 
 /* Newsletter */
 
@@ -1312,8 +1377,7 @@ legend {
 
     .portada-inicio {
         grid-template-columns:
-            minmax(0, 53fr)
-            minmax(0, 47fr);
+            minmax(0, 53fr) minmax(0, 47fr);
     }
 
     .portada-contenido {
@@ -1356,6 +1420,18 @@ legend {
 
     .destino-enlace {
         min-height: 13.5rem;
+    }
+
+    /* Campaña promocional - tablet */
+
+    .promocion-panel {
+        width: calc(100% - 3.5rem);
+
+        min-height: 17.5rem;
+    }
+
+    .promocion-contenido h2 {
+        font-size: 1.6875rem;
     }
 
 }
@@ -1421,11 +1497,9 @@ legend {
     }
 
     .portada-imagen::after {
-        background: linear-gradient(
-            0deg,
-            rgba(16, 57, 75, 0.2),
-            transparent 40%
-        );
+        background: linear-gradient(0deg,
+                rgba(16, 57, 75, 0.2),
+                transparent 40%);
     }
 
 
@@ -1496,11 +1570,9 @@ legend {
     }
 
     .destino-enlace::after {
-        background: linear-gradient(
-            0deg,
-            rgba(16, 57, 75, 0.98),
-            rgba(16, 57, 75, 0.72)
-        );
+        background: linear-gradient(0deg,
+                rgba(16, 57, 75, 0.98),
+                rgba(16, 57, 75, 0.72));
     }
 
     .destino-contenido h3 {
@@ -1515,6 +1587,51 @@ legend {
 }
 
 
+/* Campaña promocional - móvil */
+
+.promocion-panel {
+    width: calc(100% - 2.5rem);
+
+    grid-template-columns: minmax(0, 1fr);
+
+    grid-template-areas:
+        "imagen"
+        "contenido";
+
+    min-height: 0;
+}
+
+
+/* altura fotografía */
+
+.promocion-imagen {
+    min-height: 9.75rem;
+}
+
+/* Espaciado interior */
+
+.promocion-contenido {
+    padding: 1.125rem;
+}
+
+/* Tamaño del título */
+
+.promocion-contenido h2 {
+    font-size: 1.5625rem;
+}
+
+/* Tamaño de la descripción */
+.promocion-descripcion {
+    font-size: 0.875rem;
+}
+
+/* Botón adaptado a la pantalla */
+.promocion-contenido .boton {
+    width: 100%;
+
+    min-height: 2.75rem;
+}
+
 /* Interacción de las tarjetas con ratón */
 
 @media (hover: hover) and (pointer: fine) {
@@ -1526,7 +1643,6 @@ legend {
     }
 
 }
-
 
 /* Accesibilidad: movimiento reducido en el catálogo */
 
@@ -1540,5 +1656,4 @@ legend {
     .tarjeta-viaje:hover {
         transform: none;
     }
-
 }
