@@ -576,6 +576,9 @@ img {
     pointer-events: none;
 }
 
+
+/* Encabezados y contenido de las portadas */
+
 .portada h1,
 .promocion h2 {
     color: var(--color-blanco);
@@ -647,7 +650,7 @@ img {
 }
 
 
-/* Estado hover */
+/* Estado hover de las opciones */
 
 .opcion-viaje:hover span {
     background-color: var(--color-suave);
@@ -999,6 +1002,7 @@ legend {
 
 .tarjeta-contenido .precio {
     margin-top: auto;
+
     margin-bottom: 1rem;
 }
 
@@ -1234,6 +1238,7 @@ legend {
     grid-template-areas: "imagen contenido";
 
     max-width: 82rem;
+
     min-height: 19.375rem;
 
     border-radius: 0.875rem;
@@ -1308,6 +1313,7 @@ legend {
     align-self: flex-start;
 
     width: min(100%, 12.5rem);
+
     min-height: 2.875rem;
 
     border-radius: 0.5rem;
@@ -1316,7 +1322,7 @@ legend {
 }
 
 
-/* Ventajasd de la agencia */
+/* Ventajas de la agencia */
 
 
 /* Contenedor de la sección */
@@ -1444,16 +1450,19 @@ legend {
 }
 
 
-/* Newsletter */
+/*  Newsletter  */
+
 
 /* Fondo y espaciado de sección */
 
 .newsletter {
     padding: 1.75rem 0;
+
     background-color: var(--color-suave);
 }
 
-/* Distribuición mediante grid */
+
+/* Distribución mediante Grid */
 
 .newsletter-contenedor {
     display: grid;
@@ -1466,17 +1475,23 @@ legend {
     gap: 2rem;
 
     width: calc(100% - 8rem);
+
     max-width: 82rem;
 
     min-height: 7.375rem;
+
     margin-inline: auto;
 }
+
 
 /* Contenido de la newsletter */
 
 .newsletter-contenido {
     min-width: 0;
 }
+
+
+/* Título de la newsletter */
 
 .newsletter-contenido h2 {
     color: var(--color-primario);
@@ -1485,27 +1500,38 @@ legend {
     font-weight: 700;
 
     line-height: 1.25;
+
     margin-bottom: 0.625rem;
+
     overflow-wrap: break-word;
 }
 
+
+/* Descripción de la newsletter */
+
 .newsletter-contenido p {
     color: var(--color-texto-secundario);
+
     font-size: 0.9375rem;
     line-height: 1.4;
+
     margin-bottom: 0;
 }
+
 
 /* Formulario de suscripción */
 
 .formulario.newsletter-formulario {
     width: 100%;
+
     max-width: none;
     min-width: 0;
+
     margin: 0;
 }
 
-/* Distribuición de los campos */
+
+/* Distribución de los campos */
 
 .newsletter-campos {
     display: grid;
@@ -1514,15 +1540,18 @@ legend {
         minmax(0, 1fr) 9.75rem;
 
     align-items: center;
+
     gap: 2.125rem;
-    
+
     width: 100%;
     min-width: 0;
 
     margin: 0;
     padding: 0;
+
     border: 0;
 }
+
 
 /* Contenedor del correo electrónico */
 
@@ -1537,6 +1566,7 @@ legend {
         "correo icono";
 
     align-items: center;
+
     column-gap: 0.5rem;
 
     width: 100%;
@@ -1548,7 +1578,7 @@ legend {
 
     background-color: var(--color-blanco);
 
-    border: 1px solid var(--color-blanco);
+    border: 1px solid var(--color-borde);
     border-radius: 0.5rem;
 }
 
@@ -1566,8 +1596,10 @@ legend {
     font-weight: 600;
 
     line-height: 1.2;
+
     text-transform: uppercase;
 }
+
 
 /* Campo del correo electrónico */
 
@@ -1593,21 +1625,30 @@ legend {
     line-height: 1.4;
 }
 
+
+/* Texto de ejemplo del correo */
+
 .newsletter-correo input::placeholder {
     color: var(--color-texto-secundario);
 
     opacity: 1;
 }
 
+
 /* Icono del correo */
 
 .newsletter-correo .material-symbols-outlined {
     grid-area: icono;
+
     align-self: center;
+
     color: var(--color-boton);
+
     font-size: 1.375rem;
+
     pointer-events: none;
 }
+
 
 /* Estado de foco del campo */
 
@@ -1616,48 +1657,169 @@ legend {
     outline-offset: 3px;
 }
 
+
+/* Indicador de foco en el contenedor */
+
 .newsletter-correo input:focus-visible {
     outline: none;
 }
+
 
 /* Botón de suscripción */
 
 .newsletter-boton {
     width: 100%;
+
     min-width: 0;
     min-height: 3rem;
+
     padding: 0.75rem 1rem;
+
     border-radius: 0.5rem;
+
     font-size: 0.9375rem;
     font-weight: 600;
 }
 
+
 /* Pie de página */
 
+/* Fondo y espaciado del footer */
+
 .pie {
-    padding: 2.5rem 0;
+    padding: 1.5rem 0 1.75rem;
 
     background-color: var(--color-primario);
     color: var(--color-blanco);
 }
 
-.pie h2,
-.pie h3 {
+/* Contenedor principal del footer */
+
+.pie-contenedor {
+    width: calc(100% - 8rem);
+    max-width: 82rem;
+    margin-inline: auto;
+}
+
+
+/* Distribuición superior con grid */
+
+.pie-superior {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.4fr) repeat(3, min(0, 1fr));
+
+    align-items: start;
+    gap: 1rem;
+    min-height: 10.5rem;
+}
+
+/* Identidad Visual Footer */
+
+.pie-marca {
+    min-width: 0;
+}
+
+.pie .marca {
     color: var(--color-blanco);
+    font-size: 1.75rem;
+    min-height: 3rem;
+    gap: 0.625rem;
 }
 
-.pie ul {
-    padding: 0;
+.pie .marca-texto small {
+    color: var(--color-acento);
 
+    font-size: 0.625rem;
+
+    letter-spacing: 0.18em;
+}
+
+/* Simbolo de la marca en el footer */
+
+.pie .marca-icono {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    border-radius: 0;
+    background-color: transparent;
+    color: var(--color-primario);
+    font-size: 1.3125rem;
+}
+
+.pie .marca-icono::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    width: 2rem;
+    height: 2rem;
+
+    background-color: var(--color-acento);
+    border-radius: 0.45rem;
+    transform: rotate(45deg);
+}
+
+/* Lema footer */
+
+.pie-lema {
+    margin: 0.75rem 0 0;
+    color: var(--color-blanco);
+    font-size: 0.9375rem;
+}
+
+/* Grupos de Navegación */
+
+.pie-grupo {
+    min-width: 0;
+    padding-top: 1.625rem;
+}
+
+/* Encabezados de los grupos */
+
+.pie-grupo h2 {
+    color: var(--color-blanco);
+
+    font-family: var(--fuente-texto);
+    font-size: 0.875rem;
+    font-weight: 600;
+
+    line-height: 1.25rem;
+
+    margin-bottom: 1.25rem;
+}
+
+/* Listas del footer */
+
+.pie-grupo ul {
     list-style: none;
+
+    margin: 0;
+    padding: 0;
 }
 
-.pie li {
-    margin-bottom: 0.5rem;
+.pie-grupo li {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.25;
+
+    overflow-wrap: anywhere;
 }
+
+
+/* Enlazado del footer */
 
 .pie a {
     color: var(--color-blanco);
+
+    text-decoration: none;
 }
 
 .pie a:hover,
@@ -1671,6 +1833,44 @@ legend {
     outline-color: var(--color-acento);
 }
 
+/* Interacción de la marca */
+
+.pie .marca:hover {
+    color: var(--color-suave);
+}
+
+.pie .pie-solo-movil {
+    display: none;
+}
+
+/* Distribuición inferior del footer */
+
+.pie-inferior {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 0.75rem;
+
+    padding-top: 1.125rem;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+
+    font-size: 0.75rem;
+    line-height: 1.3;
+}
+
+/* Copyright */
+
+.pie-inferior p {
+    margin: 0;
+}
+
+
+
 
 /* =========================================
    MEDIA QUERIES - TABLET
@@ -1680,6 +1880,7 @@ legend {
 /* Adaptación para tablet: hasta 1024px */
 
 @media (max-width: 64rem) {
+
 
     /* Cabecera */
 
@@ -1769,23 +1970,45 @@ legend {
         gap: 1rem;
     }
 
-    /* Adaptación newsletter a tablet */
+
+    /* Adaptación de la newsletter a tablet */
 
     .newsletter-contenedor {
         width: calc(100% - 3.5rem);
 
-        grid-template-columns: minmax(0 , 1fr);
+        grid-template-columns: minmax(0, 1fr);
+
         gap: 1.125rem;
+
         min-height: 0;
     }
 
-    /* Distribuición del formulario en tablet */
+
+    /* Distribución del formulario en tablet */
 
     .newsletter-campos {
         grid-template-columns:
             minmax(0, 1fr) 9.75rem;
 
-            gap: 0.875rem;
+        gap: 0.875rem;
+    }
+
+    /* Contenedor del footer */
+
+    .pie-contenedor {
+        width: calc(100% - 3.5rem);
+    }
+
+    /* Distribuición superior */
+
+    .pie-superior {
+        grid-template-columns: 
+            minmax(0, 13.25rem)
+            repeat(3, minmax(0, 1fr));
+
+        gap: 1rem;
+
+        min-height: 12.75rem;
     }
 
 }
@@ -1799,6 +2022,7 @@ legend {
 /* Adaptación para móvil: hasta 640px */
 
 @media (max-width: 40rem) {
+
 
     /* Cabecera */
 
@@ -2031,12 +2255,17 @@ legend {
         font-size: 1rem;
     }
 
+
     /* Adaptación de la newsletter a móvil */
 
     .newsletter-contenedor {
         width: calc(100% - 2.5rem);
+
+        grid-template-columns: minmax(0, 1fr);
+
         gap: 1rem;
     }
+
 
     /* Encabezado de la newsletter */
 
@@ -2044,12 +2273,15 @@ legend {
         font-size: 1.5rem;
     }
 
-    /* Formulario con única columna */
+
+    /* Formulario con una única columna */
 
     .newsletter-campos {
-        grid-template-columns: minmax(0 , 1fr);
+        grid-template-columns: minmax(0, 1fr);
+
         gap: 0.5rem;
     }
+
 
     /* Campo de correo electrónico */
 
@@ -2057,13 +2289,103 @@ legend {
         min-height: 3.125rem;
     }
 
+
     /* Botón adaptado a dispositivos táctiles */
 
     .newsletter-boton {
         width: 100%;
+
         min-height: 2.75rem;
     }
+
+    /* Contenedor del footer */
+
+    .pie-contenedor {
+        width: calc(100% - 2.5rem);
+    }
+
+    /* Distribuición en una única columna */
+
+    .pie-superior {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: start;
+        gap: 0.25rem;
+        min-height: 19rem;
+    }
+
+
+    /* Espaciado de la marca */
+    .pie-marca {
+        margin-bottom: 0.75rem;
+    }
+
+    /* Tamaño de la marca */
+
+    .pie .marca {
+        font-size: 1.575rem;
+    }
+
+    .pie .marca-iconoÇ::before {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    /* Grupos del footer */
+
+    .pie-grupo {
+        padding-top: 0;
+    }
+
+    /* Ocultar visualmente los encabezados */
+
+    .pie-grupo ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 0.5rem;
+    }
+
+    /* Elementos de las listas */
+
+    .pie-grupo li {
+        display: flex;
+        align-items: center;
+        min-height: 2.75rem;
+        margin: 0;
+    } 
+
+    /* Enlaces adaptados a dispositivos táctiles */
+
+    .pie-grupo a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+    }
+
+    /* Ocultar enlaces de escritorio */
+
+    .pie .pie-solo-escritorio {
+        display: none;
+    }
+
+    /* Separación visual entre enlaces */
+
+    .pie-separador::before {
+        content: ".";
+
+        margin-right: 0.5rem;
+        color: var(--color-blanco);
+    }
+
+    /* Distribuición inferior del footer */
+
+    .pie-inferior {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
 }
+
 
 /* Interacción de las tarjetas con ratón */
 
@@ -2076,6 +2398,7 @@ legend {
     }
 
 }
+
 
 /* Accesibilidad: movimiento reducido en el catálogo */
 

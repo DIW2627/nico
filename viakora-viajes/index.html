@@ -19,6 +19,7 @@
         Saltar al contenido
     </a>
 
+
     <!-- Cabecera y menú principal -->
 
     <header class="cabecera">
@@ -39,6 +40,7 @@
 
         </div>
 
+
         <!-- Contenido principal de la cabecera -->
 
         <div class="contenedor cabecera-interior">
@@ -56,6 +58,7 @@
 
             </a>
 
+
             <!-- Menú de escritorio -->
 
             <nav class="navegacion" aria-label="Navegación principal">
@@ -71,11 +74,13 @@
 
             </nav>
 
+
             <!-- Botón de presupuesto -->
 
             <a class="boton boton-cabecera" href="#contacto">
                 Solicitar presupuesto
             </a>
+
 
             <!-- Menú de tablet y móvil -->
 
@@ -98,8 +103,11 @@
                         <li><a href="#ofertas">Ofertas</a></li>
                         <li><a href="#nosotros">Nosotros</a></li>
                         <li><a href="#contacto">Contacto</a></li>
+
                         <li>
-                            <a href="#contacto">Solicitar presupuesto</a>
+                            <a href="#contacto">
+                                Solicitar presupuesto
+                            </a>
                         </li>
                     </ul>
 
@@ -115,6 +123,7 @@
     <!-- Contenido principal -->
 
     <main id="contenido" tabindex="-1">
+
 
         <!-- Hero principal -->
 
@@ -150,6 +159,7 @@
 
             </div>
 
+
             <!-- Imagen principal -->
 
             <div class="portada-imagen">
@@ -174,6 +184,7 @@
 
                 <form class="formulario formulario-buscador" action="index.html#viajes" method="get">
 
+
                     <!-- Selección del tipo de viaje -->
 
                     <fieldset class="tipos-viaje">
@@ -183,33 +194,51 @@
                         <div class="opciones-viaje">
 
                             <label class="opcion-viaje">
+
                                 <input type="radio" name="tipo" value="paquetes" checked>
+
                                 <span>Paquetes</span>
+
                             </label>
 
                             <label class="opcion-viaje">
+
                                 <input type="radio" name="tipo" value="vuelos">
+
                                 <span>Vuelos</span>
+
                             </label>
 
                             <label class="opcion-viaje">
+
                                 <input type="radio" name="tipo" value="hoteles">
+
                                 <span>Hoteles</span>
+
                             </label>
 
                             <label class="opcion-viaje">
+
                                 <input type="radio" name="tipo" value="vuelo-hotel">
+
                                 <span>Vuelo + hotel</span>
+
                             </label>
 
                             <label class="opcion-viaje">
+
                                 <input type="radio" name="tipo" value="circuitos">
+
                                 <span>Circuitos</span>
+
                             </label>
 
                             <label class="opcion-viaje">
+
                                 <input type="radio" name="tipo" value="actividades">
+
                                 <span>Actividades</span>
+
                             </label>
 
                         </div>
@@ -228,14 +257,17 @@
                             <label for="destino">Destino</label>
 
                             <select id="destino" name="destino" required>
+
                                 <option value="">Elige un destino</option>
                                 <option value="caribe">Caribe</option>
                                 <option value="europa">Europa</option>
                                 <option value="asia">Asia</option>
                                 <option value="africa">África</option>
+
                             </select>
 
                         </div>
+
 
                         <!-- Fecha de salida -->
 
@@ -247,6 +279,7 @@
 
                         </div>
 
+
                         <!-- Número de viajeros -->
 
                         <div class="campo">
@@ -254,13 +287,16 @@
                             <label for="viajeros">Viajeros</label>
 
                             <select id="viajeros" name="viajeros">
+
                                 <option value="1">1 viajero</option>
                                 <option value="2" selected>2 viajeros</option>
                                 <option value="3">3 viajeros</option>
                                 <option value="4">4 viajeros</option>
+
                             </select>
 
                         </div>
+
 
                         <!-- Botón de búsqueda -->
 
@@ -311,6 +347,7 @@
                 <!-- Colección de productos turísticos -->
 
                 <div class="coleccion-viajes">
+
 
                     <!-- Viaje a Punta Cana -->
 
@@ -546,9 +583,11 @@
                     ¿A dónde quieres viajar?
                 </h2>
 
+
                 <!-- Colección de destinos -->
 
                 <div class="coleccion-destinos">
+
 
                     <!-- Caribe -->
 
@@ -690,9 +729,11 @@
 
             <div class="contenedor promocion-panel">
 
+
                 <!-- Imagen de la campaña -->
 
-                <div class="promocion-imagen" aria-hidden="true"></div>
+                <div class="promocion-imagen" aria-hidden="true">
+                </div>
 
 
                 <!-- Contenido de la campaña -->
@@ -735,6 +776,7 @@
 
             <div class="contenedor ventajas-contenedor">
 
+
                 <!-- Encabezado de la sección -->
 
                 <header class="ventajas-cabecera">
@@ -753,6 +795,7 @@
                 <!-- Colección de ventajas -->
 
                 <div class="ventajas">
+
 
                     <!-- Ventaja 1: Atención personalizada -->
 
@@ -852,6 +895,7 @@
 
             <div class="contenedor newsletter-contenedor">
 
+
                 <!-- Encabezado de la newsletter -->
 
                 <div class="newsletter-contenido">
@@ -863,17 +907,18 @@
                     <p>
                         Ofertas, ideas y novedades para viajeros.
                     </p>
+
                 </div>
+
 
                 <!-- Formulario de suscripción -->
 
-                <form class="formulario newsletter-formulario"
-                    aria-label="Suscripción a la newsletter"
-                    aria-describedby="nota-newsletter">
+                <form class="formulario newsletter-formulario" aria-label="Suscripción a la newsletter">
 
                     <fieldset class="newsletter-campos" disabled>
 
-                        <!-- Campo de correo electrónico-->
+
+                        <!-- Campo de correo electrónico -->
 
                         <div class="newsletter-correo">
 
@@ -881,12 +926,22 @@
                                 Correo electrónico
                             </label>
 
-                            <input type="email" id="correo" name="correo" placeholder="tu@email.com" autocomplete="email">
+                            <input type="email" id="correo-newsletter" name="correo" placeholder="tu@email.com"
+                                autocomplete="email" required>
+
+                            <span class="material-symbols-outlined" aria-hidden="true">
+                                mail
+                            </span>
 
                         </div>
 
-                        <button class="boton" type="submit">
+
+                        <!-- Botón de suscripción -->
+
+                        <button class="boton newsletter-boton" type="submit">
+
                             Suscribirme
+
                         </button>
 
                     </fieldset>
@@ -900,50 +955,192 @@
     </main>
 
 
-    <!-- Pie de página -->
+    <!-- Pie de página  - Footer -->
 
     <footer class="pie">
 
-        <div class="contenedor">
+        <div class="contenedor pie-contenedor">
 
-            <h2>ViaKora Viajes</h2>
+            <!-- Distribuición superior del footer-->
 
-            <p>El mundo te está esperando.</p>
+            <div class="pie-superior">
 
-            <p>
-                Proyecto académico de Diseño
-                de Interfaces Web.
-            </p>
+                <!-- Identidad Visual de ViaKora -->
 
-            <nav aria-label="Navegación del pie">
+                <div class="pie-marca">
 
-                <ul>
+                    <a class="marca" href="#inicio" aria-label="ViaKora Viajes, volver al inicio">
 
-                    <li>
-                        <a href="#inicio">
-                            Volver al inicio
-                        </a>
-                    </li>
+                        <span class="marca-icono" aria-hidden="true">
+                            V
+                        </span>
 
-                    <li>
-                        <a href="#contacto">
-                            Contacto
-                        </a>
-                    </li>
+                        <span class="marca-texto">
+                            ViaKora
+                            <small>VIAJES</small>
+                        </span>
+                    </a>
 
-                    <li>
-                        <a href="proceso.html">
-                            Diario de desarrollo
-                        </a>
-                    </li>
+                    <p class="pie-lema">
+                        Viaja. Descubre. Conecta.
+                    </p>
 
-                </ul>
+                </div>
 
-            </nav>
+                <!-- Navegación de Viajes y destinos -->
 
-            <p>&copy; 2026 ViaKora Viajes</p>
+                <nav class="pie-grupo" aria-labelledby="pie-titulo-viajes">
 
-        </div>
+                    <h2 id= "pie-titulo-viajes">
+                        Viajes y destinos
+                    </h2>
+
+                    <ul>
+
+                        <!-- Enlaces para desktop y tablet -->
+
+                        <li class="pie-solo-escritorio">
+                            <a href="#buscador" aria-label="Circuitos, consultar en el buscador">Circuitos
+
+                            </a>
+
+                        </li>
+
+                        </li>
+
+                        <li class="pie-solo-escritorio">
+
+                            <a href="#buscador" aria-label="Hoteles, consultar en el buscador">
+                                Hoteles
+                            </a>
+                        </li>
+
+                        <li class="pie-solo-escritorio">
+
+                            <a href="#buscador" aria-label="Vuelos, consultar en el buscador">
+                                Vuelos
+                            </a>
+                        </li>
+
+                        <!-- Enlaces para móvil -->
+
+                        <li class="pie-solo-movil">
+
+                            <a href="#viajes">
+                                Viajes
+                            </a>
+
+                        </li>
+
+                        <li class="pie-solo-movil pie-separador">
+
+                            <a href="destinos">
+                                Destinos
+                            </a>
+
+                        </li>
+
+                        <li class="pie-solo-movil pie-separador">
+
+                            <a href="#ofertas">
+                                Ofertas
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+                <!-- Navegación de Ayuda y Contacto -->
+
+                <nav class="pie-grupo" aria-labelledby="pie-titulo-ayuda">
+
+                    <h2 id="pie-titulo-ayuda">
+                        Ayuda y contacto
+                    </h2>
+
+                    <ul>
+
+                        <!-- Mi reserva: (pendiente a implementar)-->
+
+                        <li class="pie-solo-escritorio">
+
+                            <span class="pie-pendiente">
+                                Mi reserva
+                            </span>
+                        </li>
+
+
+                        <!-- Nosotros Versión Móvil -->
+
+                        <li class="pie-solo-movil">
+                            <a href="#nosotros">
+                                Nosotros
+                            </a>
+                        </li>
+
+                        <!-- Enlace de contacto -->
+
+                        <li class="pie-separador">
+                            <a href="#contacto">
+                                Contacto
+                            </a>
+                        </li>
+
+                        <!-- Preguntas Frecuentes-->
+
+                        <li class="pie-solo-escritorio">
+                            <span class="pie-pendiente">
+                                Preguntas Frecuentes (FAQs)
+                            </span>
+                        </li>
+                    </ul>
+
+                </nav>
+
+
+                <!-- Información Legal y Privacidad -->
+
+                <section class="pie-grupo" aria-labelledby="pie-titulo-legal">
+
+                    <h2 id="pie-titulo-legal">
+                        Legal y privacidad
+                    </h2>
+                    <ul>
+                        <li>
+                            <span class="pie-pendiente">
+                                Aviso legal
+                            </span>
+                        </li>
+
+                        <li class="pie-separador">
+                            <span class="pie-pendiente">
+                                Privacidad
+                            </span>
+                        </li>
+
+                        <li class="pie-separador">
+                            <span class="pie-pendiente">
+                                Cookies
+                            </span>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Distribuición inferior del footer-->
+
+            <div class="pie-inferior">
+                <p>
+                    &copy; 2026 ViaKora Viajes</p>
+                </p>
+
+                <a href="proceso.html">
+                    Documentación y Evidencias del Desarrolo
+                </a>
+
+            </div>
 
     </footer>
 
