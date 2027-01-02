@@ -498,8 +498,7 @@ img {
     display: grid;
 
     grid-template-columns:
-        minmax(0, 48fr)
-        minmax(0, 52fr);
+        minmax(0, 48fr) minmax(0, 52fr);
 
     grid-template-areas: "contenido imagen";
 
@@ -520,10 +519,8 @@ img {
 
     padding: 3.5rem 2rem 5.5rem;
 
-    padding-left: max(
-        4vw,
-        calc((100vw - var(--ancho-maximo)) / 2)
-    );
+    padding-left: max(4vw,
+            calc((100vw - var(--ancho-maximo)) / 2));
 }
 
 .portada-inicio h1 {
@@ -567,11 +564,9 @@ img {
 
     content: "";
 
-    background: linear-gradient(
-        90deg,
-        rgba(16, 57, 75, 0.25),
-        transparent 30%
-    );
+    background: linear-gradient(90deg,
+            rgba(16, 57, 75, 0.25),
+            transparent 30%);
 
     pointer-events: none;
 }
@@ -656,7 +651,7 @@ img {
 
 /* Categoría seleccionada */
 
-.opcion-viaje input:checked + span {
+.opcion-viaje input:checked+span {
     background-color: var(--color-primario);
     color: var(--color-blanco);
 
@@ -666,7 +661,7 @@ img {
 
 /* Navegación con teclado */
 
-.opcion-viaje input:focus-visible + span {
+.opcion-viaje input:focus-visible+span {
     outline: 3px solid var(--color-primario);
     outline-offset: 3px;
 }
@@ -1014,7 +1009,7 @@ legend {
 
 /* Nota situada después del catálogo */
 
-.coleccion-viajes + .nota {
+.coleccion-viajes+.nota {
     margin-top: 1.25rem;
 }
 
@@ -1141,12 +1136,10 @@ legend {
 
     inset: 0;
 
-    background: linear-gradient(
-        0deg,
-        rgba(16, 57, 75, 0.98) 0%,
-        rgba(16, 57, 75, 0.88) 45%,
-        rgba(16, 57, 75, 0.28) 100%
-    );
+    background: linear-gradient(0deg,
+            rgba(16, 57, 75, 0.98) 0%,
+            rgba(16, 57, 75, 0.88) 45%,
+            rgba(16, 57, 75, 0.28) 100%);
 
     pointer-events: none;
 }
@@ -1231,8 +1224,7 @@ legend {
     display: grid;
 
     grid-template-columns:
-        minmax(0, 49fr)
-        minmax(0, 51fr);
+        minmax(0, 49fr) minmax(0, 51fr);
 
     grid-template-areas: "imagen contenido";
 
@@ -1321,12 +1313,107 @@ legend {
 
 /* Ventajas de la agencia */
 
-.ventaja .material-symbols-outlined {
-    margin-bottom: 0.75rem;
+/* Contenedor de la sección */
 
+.ventajas-contenedor {
+    max-width: 82rem;
+}
+
+/* Encabezado de la sección */
+
+.ventajas-cabecera {
+    margin-bottom: 1.125rem;
+}
+
+.ventajas-cabecera h2 {
+    font-size: 1.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.ventajas-cabecera p {
+    color: var(--color-texto-secundario);
+
+    font-size: 0.9375;
+    line-height: 1.4;
+    margin-bottom: 0;
+}
+
+/* Distribuición ventajas a través de Grid */
+
+.ventajas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* Tarjeta individual de ventaja */
+
+.ventaja {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+
+    min-width: 0;
+    max-width: none;
+
+    min-height: 8.5rem;
+
+    margin: 0;
+    padding: 1rem;
+
+    background-color: var(--color-blanco);
+
+    border: 0;
+    border-radius: var(--radio);
+
+    box-shadow: none;
+}
+
+/* Iconos de las ventajas */
+
+.ventaja .material-symbols-outlined {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 1.875rem;
+    height: 1.875rem;
+
+    border-radius: 0.5rem;
+
+    background-color: var(--color-suave);
     color: var(--color-boton);
 
-    font-size: 2rem;
+    font-size: 1.5rem;
+}
+
+/* Contenido de la ventaja */
+
+.ventaja-contenido {
+    flex: 1;
+    min-height: 0;
+}
+
+/* Titulo de la ventaja */
+
+.ventaja-contenido h2 {
+    color: var(--color-primario);
+
+    font-size: 1.0625rem;
+    font-weight: 700;
+
+    margin-bottom: 0.375rem;
+    overflow-wrap: anywhere;
+}
+
+/* Descripción de la ventaja */
+
+.ventaja-contenido p {
+    color: var(--color-texto-secundario);
+
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    margin-bottom: 0;
 }
 
 
@@ -1402,8 +1489,7 @@ legend {
 
     .portada-inicio {
         grid-template-columns:
-            minmax(0, 53fr)
-            minmax(0, 47fr);
+            minmax(0, 53fr) minmax(0, 47fr);
     }
 
     .portada-contenido {
@@ -1459,6 +1545,18 @@ legend {
 
     .promocion-contenido h2 {
         font-size: 1.6875rem;
+    }
+
+    /* Adaptación de las ventajas a tablet */
+
+    .ventajas-contenedor {
+        width: calc(100% - 3.5rem);
+    }
+
+    .ventajas {
+        grid-template-columns: (3, minmax(0, 1fr));
+
+        gap: 1rem;
     }
 
 }
@@ -1524,11 +1622,9 @@ legend {
     }
 
     .portada-imagen::after {
-        background: linear-gradient(
-            0deg,
-            rgba(16, 57, 75, 0.2),
-            transparent 40%
-        );
+        background: linear-gradient(0deg,
+                rgba(16, 57, 75, 0.2),
+                transparent 40%);
     }
 
 
@@ -1599,11 +1695,9 @@ legend {
     }
 
     .destino-enlace::after {
-        background: linear-gradient(
-            0deg,
-            rgba(16, 57, 75, 0.98),
-            rgba(16, 57, 75, 0.72)
-        );
+        background: linear-gradient(0deg,
+                rgba(16, 57, 75, 0.98),
+                rgba(16, 57, 75, 0.72));
     }
 
     .destino-contenido h3 {
@@ -1667,6 +1761,37 @@ legend {
         min-height: 2.75rem;
     }
 
+    /* Adaptación de ventajas en móvil */
+
+    .ventajas-contenedor {
+        width: calc(100% - 2.5rem);
+    }
+
+    /* Encabezado de las ventajas */
+
+    .ventajas-cabecera {
+        margin-bottom: 1.5rem;
+    }
+
+    .ventajas-cabecera h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Ventajas en una única columna */
+    .ventajas {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.8125rem;
+    }
+
+    /* Altura de las tarjetas */
+    .ventaja {
+        min-height: 6.4375rem;
+    }
+
+    /* Tamaño del título */
+    .ventaja-contenido h2 {
+        font-size: 1rem;
+    }
 }
 
 
@@ -1680,20 +1805,17 @@ legend {
         box-shadow: 0 8px 24px rgba(16, 57, 75, 0.16);
     }
 
-}
+    /* Accesibilidad: movimiento reducido en el catálogo */
 
+    @media (prefers-reduced-motion: reduce) {
 
-/* Accesibilidad: movimiento reducido en el catálogo */
+        .tarjeta-viaje,
+        .tarjeta-contenido .boton {
+            transition: none;
+        }
 
-@media (prefers-reduced-motion: reduce) {
-
-    .tarjeta-viaje,
-    .tarjeta-contenido .boton {
-        transition: none;
+        .tarjeta-viaje:hover {
+            transform: none;
+        }
     }
-
-    .tarjeta-viaje:hover {
-        transform: none;
-    }
-
 }
